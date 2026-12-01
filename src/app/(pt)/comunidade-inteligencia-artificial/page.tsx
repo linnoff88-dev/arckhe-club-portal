@@ -260,7 +260,7 @@ export default function ComunidadeIaPage() {
               </thead>
               <tbody>
                 <tr><td>ARCKHÉ AI</td><td>Guias para aprender IA, catálogo de cursos com ficha de cada um, perguntas sobre IA respondidas, vitrine de projetos</td></tr>
-                <tr><td>linnoff88-dev.github.io</td><td>A aplicaçêo de cada curso: as aulas, as trilhas, os exercícios e os guias de projeto</td></tr>
+                <tr><td>https://linnoff88-dev.github.io</td><td>A aplicaçêo de cada curso: as aulas, as trilhas, os exercícios e os guias de projeto</td></tr>
                 <tr><td>GitHub linnoff88-dev</td><td>O código dos projetos, para baixar, estudar e adaptar</td></tr>
                 <tr><td>news.ARCKHÉ.pro</td><td>Notícias de IA com data, em linguagem simples</td></tr>
                 <tr><td>eventos.ARCKHÉ.pro</td><td>Agenda e página de cada evento</td></tr>

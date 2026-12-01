@@ -179,7 +179,7 @@ Fonte única: `src/data/videos.ts`. Vídeo novo publicado (explicavideos, shorts
 - Escopo: tudo o que o **Explicavideos** publicou desde o início (versêo final v2), cada vídeo com link do MP4 por idioma. Nada reprovado pelo Nei.
 - 16:9 com player próprio → entrada em `videosExplicativos` (card com link pro player + `videos` com os MP4 por idioma; conferir os nomes reais no release, ex.: LOOP-R usa `-en-en.mp4`); vertical 9:16 → vídeo numa série de `seriesShorts` (toca na página; MP4 em GitHub Release).
 - Pôster em `public/videos/<id>.jpg`: `ffmpeg -ss 40 -i <url-do-mp4> -frames:v 1 -vf scale=960:-2 -q:v 4 <id>.jpg` (shorts: `-ss 1.5`, `scale=540:-2`). Conferir que o quadro nêo saiu preto.
-- Atualizar `VIDEOS_UPDATED` (vai pro sitemap). Lista das produções do Explicavideos: seçêo "Tudo o que o Explicavideos já produziu" do guia `linnoff88-dev.github.io/arckhe-/guia/`.
+- Atualizar `VIDEOS_UPDATED` (vai pro sitemap). Lista das produções do Explicavideos: seçêo "Tudo o que o Explicavideos já produziu" do guia `https://linnoff88-dev.github.io/arckhe-/guia/`.
 - Só PT por enquanto (nêo há `/en/videos` nem `/es/videos`).
 
 ## Comunidade — repositórios GitHub
@@ -202,8 +202,8 @@ Guia de projeto = página landing+guia (padrêo ARCKHÉ, skill `projetos-landing
 - `src/data/courses.ts` → `projectUpdatesData` (tipo `Update`) alimenta o quadro "Últimas Atualizações de Projetos" no `Portal.tsx`. Adicionar no topo.
 
 **Hospedagem (GitHub Pages, org `linnoff88-dev`):** decidir por repo:
-- Repo do projeto **sem** Pages → publicar o guia num branch **`gh-pages`** do próprio repo (nêo toca o `main`/app). URL limpa: `linnoff88-dev.github.io/arckhe-<slug>/`.
-- Repo que **já serve** Pages, ou repo **externo**, ou **sem** repo → repo dedicado **`linnoff88-dev/<slug>-guia`** (Pages do `main`). URL: `linnoff88-dev.github.io/arckhe-<slug>-guia/`.
+- Repo do projeto **sem** Pages → publicar o guia num branch **`gh-pages`** do próprio repo (nêo toca o `main`/app). URL limpa: `https://linnoff88-dev.github.io/arckhe-<slug>/`.
+- Repo que **já serve** Pages, ou repo **externo**, ou **sem** repo → repo dedicado **`linnoff88-dev/<slug>-guia`** (Pages do `main`). URL: `https://linnoff88-dev.github.io/arckhe-<slug>-guia/`.
 - Checar antes: `gh api repos/linnoff88-dev/<slug>/pages` (200 = já tem Pages).
 
 **Ferramentas reutilizáveis** (build feito em 2026-06-20, ~34 guias):

@@ -135,7 +135,7 @@ const page: IaPage = {
     {
       heading: 'Por onde começar o seu Jarvis',
       paragraphs: [
-        'Para ver o projeto funcionando por dentro, o [guia de uso do openpcbot v3](https://linnoff88-dev.github.io/arckhe-/guia/) mostra a instalaçêo e os comandos. Como criar um Jarvis com IA, no fim, é menos escolher o modelo e mais decidir o que ele pode lembrar, gastar e fazer sem te perguntar.',
+        'Para ver o projeto funcionando por dentro, o [guia de uso do openpcbot v3](https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/guia/) mostra a instalaçêo e os comandos. Como criar um Jarvis com IA, no fim, é menos escolher o modelo e mais decidir o que ele pode lembrar, gastar e fazer sem te perguntar.',
       ],
     },
   ],
@@ -157,12 +157,12 @@ const page: IaPage = {
     },
   ],
   relatedCourses: [
-    'https://linnoff88-dev.github.io/arckhe-/',
-    'https://linnoff88-dev.github.io/arckhe-/',
-    'https://linnoff88-dev.github.io/arckhe-/',
-    'https://linnoff88-dev.github.io/arckhe-/',
-    'https://linnoff88-dev.github.io/arckhe-/',
-    'https://linnoff88-dev.github.io/arckhe-/',
+    'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/',
+    'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/',
+    'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/',
+    'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/',
+    'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/',
+    'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/',
   ],
   relatedPages: [
     { path: '/ia/como-criar-um-agente-de-ia/', title: 'Como criar um agente de IA: do processo ao agente funcionando' },

@@ -28,7 +28,7 @@ export type IaPage = {
   sections: IaSection[]
   /** FAQ real (perguntas que as pessoas fazem); vazio = sem FAQPage */
   faq: { question: string; answer: string }[]
-  /** URLs das aplicações dos cursos (https://linnoff88-dev.github.io/arckhe-...) — viram links pras fichas do club */
+  /** URLs das aplicações dos cursos (https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-...) — viram links pras fichas do club */
   relatedCourses: string[]
   /** "Leia também": caminhos internos do ARCKHÉ AI */
   relatedPages: { path: string; title: string }[]

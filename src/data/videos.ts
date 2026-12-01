@@ -50,7 +50,7 @@ export const videosExplicativos: VideoExplicativo[] = [
     title: 'LOOP-R em vídeo',
     description: 'O método em cinco letras, trilha a trilha, com animaçêo explicativa.',
     meta: '15 vídeos · 5 trilhas · ~17 min cada · PT, EN, ES',
-    playerUrl: 'https://linnoff88-dev.github.io/arckhe-/videos/',
+    playerUrl: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/videos/',
     videos: loopR.map(([n, nome]) => ({
       label: `Trilha ${n} · ${nome}`,
       mp4: {
@@ -65,7 +65,7 @@ export const videosExplicativos: VideoExplicativo[] = [
     title: 'OSWork v6.2: vídeo-aulas',
     description: 'Do chat ao seu ambiente de agentes, módulo por módulo.',
     meta: '21 vídeos · 8 módulos · ~16 min cada · PT, EN, ES',
-    playerUrl: 'https://linnoff88-dev.github.io/arckhe-/videos/',
+    playerUrl: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/videos/',
     videos: osworkV62.map(([n, idiomas]) => ({
       label: `Módulo ${n}`,
       mp4: Object.fromEntries(idiomas.map((l) => [l, `${OSWORK_V62}oswork-v62-m${n}-${l}-v2.mp4`])),
@@ -76,7 +76,7 @@ export const videosExplicativos: VideoExplicativo[] = [
     title: 'OSWork completo',
     description: 'O curso inteiro em um vídeo, com capítulos para pular direto ao ponto.',
     meta: '1 vídeo · 66 min · PT',
-    playerUrl: 'https://linnoff88-dev.github.io/arckhe-/videos/',
+    playerUrl: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/videos/',
     videos: [{ label: 'Curso completo', mp4: { pt: `${rel('oswork', 'video-v2.0.0')}oswork-completo-pt.mp4` } }],
   },
   {
@@ -84,7 +84,7 @@ export const videosExplicativos: VideoExplicativo[] = [
     title: 'OSWork Quick: as sete aulas',
     description: 'A versêo rápida do OSWork: contexto, tarefa e verificaçêo em sete aulas.',
     meta: '3 vídeos · 7 aulas · ~30 min · PT, EN, ES',
-    playerUrl: 'https://linnoff88-dev.github.io/arckhe-/videos/',
+    playerUrl: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/videos/',
     videos: [{
       label: 'As sete aulas',
       mp4: Object.fromEntries((['pt', 'en', 'es'] as Idioma[]).map((l) => [l, `${rel('oswork-quick', 'v1.1.0')}oswork-quick-${l}.mp4`])),
@@ -95,7 +95,7 @@ export const videosExplicativos: VideoExplicativo[] = [
     title: 'Astra Básico: controle de tokens',
     description: 'Entenda o consumo, escolha os recursos e confira o resultado.',
     meta: '3 vídeos · ~17 min · PT, EN, ES',
-    playerUrl: 'https://linnoff88-dev.github.io/arckhe-/guia/',
+    playerUrl: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/guia/',
     videos: [{
       label: 'Controle de tokens, na prática',
       mp4: Object.fromEntries((['pt', 'en', 'es'] as Idioma[]).map((l) => [l, `${rel('astrabasico', 'v1.1.0')}astra-basico-${l}.mp4`])),
@@ -106,7 +106,7 @@ export const videosExplicativos: VideoExplicativo[] = [
     title: 'IA Cultivada',
     description: 'Nêo se programa, se cultiva: por que a sua IA repete o mesmo erro e como ela melhora.',
     meta: '1 vídeo · 10 min · PT',
-    playerUrl: 'https://linnoff88-dev.github.io/arckhe-/videos/',
+    playerUrl: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/videos/',
     videos: [{ label: 'IA Cultivada', mp4: { pt: `${rel('iacultivada', 'video-v2.0.0')}iacultivada-pt.mp4` } }],
   },
   {
@@ -114,7 +114,7 @@ export const videosExplicativos: VideoExplicativo[] = [
     title: 'Codex + Claude: um planeja, o outro critica',
     description: 'Os seis níveis do Use Both, quem faz o quê e os cursos e kits abertos do ARCKHÉ.',
     meta: '2 vídeos 16:9 + reel · PT',
-    playerUrl: 'https://linnoff88-dev.github.io/arckhe-/videos/',
+    playerUrl: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/videos/',
     videos: [
       { label: 'Completo · 6 min', mp4: { pt: `${rel('codex-claude-video', 'video-v2.0.0')}codex-claude-completo-16x9.mp4` } },
       { label: 'Essencial · 3 min', mp4: { pt: `${rel('codex-claude-video', 'video-v2.0.0')}codex-claude-essencial-16x9.mp4` } },
@@ -186,7 +186,7 @@ export const seriesShorts: SerieShorts[] = [
         duration: '1 min 31 s',
         mp4: 'https://github.com/linnoff88-dev/codex-claude-video/releases/download/video-v2.0.0/codex-claude-reel-9x16.mp4',
         poster: '/videos/codex-claude-reel.jpg',
-        link: { href: 'https://linnoff88-dev.github.io/arckhe-/videos/', label: 'Ver o vídeo completo' },
+        link: { href: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/videos/', label: 'Ver o vídeo completo' },
       },
     ],
   },

@@ -63,7 +63,7 @@ export default function VideosPage() {
         <h2 id="explicativos">Vídeo-aulas com o Nei</h2>
         <p style={{ margin: 0 }}>
           {totalVideosExplicativos} vídeos em 16:9, em {videosExplicativos.length} produções feitas com o{' '}
-          <a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener noreferrer">Explicavideos</a>.
+          <a href="https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/guia/" target="_blank" rel="noopener noreferrer">Explicavideos</a>.
           Abra o player com capítulos ou o MP4 de cada vídeo no idioma que quiser.
         </p>
         <ul style={grid('300px')}>

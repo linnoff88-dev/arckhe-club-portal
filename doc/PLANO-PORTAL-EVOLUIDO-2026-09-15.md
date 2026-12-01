@@ -96,7 +96,7 @@ estático no GitHub Pages, só ganhando schema, analytics e um JSON público da 
 - **Tipografia:** display *Bricolage Grotesque*; corpo *Atkinson Hyperlegible* a 19px, linha 1,6,
   máximo 68 caracteres por linha. Escolha deliberada pra leitor 40+.
 - **Paleta:** a do eventos.ARCKHÉ.pro (fundo `#0a0b0d`, painel `#111317`, âmbar `#f5c04a`, ciano
-  `#38bdf8`), pra manter a mesma família visual.
+  `#697B93`), pra manter a mesma família visual.
 - **Hero = "primeira página de hoje":** data em destaque, três manchetes do briefing com horário,
   botêo "Ler a ediçêo de hoje" e o próximo evento ao lado. É o único elemento de impacto; o resto é
   quieto.

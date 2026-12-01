@@ -25,13 +25,13 @@ export const metadata: Metadata = {
 
 /** Cursos citados no corpo e na lista final. Cada item aponta pra ficha do club quando existe. */
 const RELATED_COURSES = [
-  'https://linnoff88-dev.github.io/arckhe-/',
-  'https://linnoff88-dev.github.io/arckhe-/',
-  'https://linnoff88-dev.github.io/arckhe-/',
-  'https://linnoff88-dev.github.io/arckhe-/',
-  'https://linnoff88-dev.github.io/arckhe-/',
-  'https://linnoff88-dev.github.io/arckhe-/',
-  'https://linnoff88-dev.github.io/arckhe-/',
+  'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/',
+  'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/',
+  'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/',
+  'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/',
+  'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/',
+  'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/',
+  'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/',
 ]
 
 /** Temas com mais cursos no catálogo (contagem por tag, calculada abaixo). */
@@ -260,7 +260,7 @@ export default function ComunidadeIaPage() {
               </thead>
               <tbody>
                 <tr><td>ARCKHÉ AI</td><td>Guias para aprender IA, catálogo de cursos com ficha de cada um, perguntas sobre IA respondidas, vitrine de projetos</td></tr>
-                <tr><td>https://linnoff88-dev.github.io</td><td>A aplicaçêo de cada curso: as aulas, as trilhas, os exercícios e os guias de projeto</td></tr>
+                <tr><td>https://linnoff88-dev.github.io/arckhe-arckheclub-portal</td><td>A aplicaçêo de cada curso: as aulas, as trilhas, os exercícios e os guias de projeto</td></tr>
                 <tr><td>GitHub linnoff88-dev</td><td>O código dos projetos, para baixar, estudar e adaptar</td></tr>
                 <tr><td>news.ARCKHÉ.pro</td><td>Notícias de IA com data, em linguagem simples</td></tr>
                 <tr><td>eventos.ARCKHÉ.pro</td><td>Agenda e página de cada evento</td></tr>
@@ -391,9 +391,9 @@ export default function ComunidadeIaPage() {
             (decisões de IA na prática), Gestêo de Agentes 2027, IA Cultivada, Claude → Codex agnóstico, AGI chegou,
             Content2Video, WebMCP e ARCKHÉ MUSICAVIDEO. Quase todo evento tem um curso ou projeto ligado: o evento OSWork
             conversa com o curso{' '}
-            <CourseLink url="https://linnoff88-dev.github.io/arckhe-/" fallback="OSWork — IA como sistema de trabalho" />, e o de
+            <CourseLink url="https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/" fallback="OSWork — IA como sistema de trabalho" />, e o de
             gestêo de agentes com o curso{' '}
-            <CourseLink url="https://linnoff88-dev.github.io/arckhe-/" fallback="Gestêo de Agentes de IA — os 7 Princípios" />.
+            <CourseLink url="https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/" fallback="Gestêo de Agentes de IA — os 7 Princípios" />.
           </p>
           <p>
             Além dos eventos, as lives do Nei acontecem no canal{' '}
@@ -434,7 +434,7 @@ export default function ComunidadeIaPage() {
             </li>
             <li>
               <strong>Sair da dependência de um único modelo.</strong> O curso{' '}
-              <CourseLink url="https://linnoff88-dev.github.io/arckhe-/" fallback="Claude → Codex" /> ensina a
+              <CourseLink url="https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/" fallback="Claude → Codex" /> ensina a
               separar o &quot;cérebro&quot; (contexto, instruções, skills) do modelo que roda por baixo, para trocar de
               fornecedor sem recomeçar do zero.
             </li>

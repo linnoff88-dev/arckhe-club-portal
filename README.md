@@ -1,43 +1,39 @@
-ï»¿# Portal ARCKHÉ
+[![arckhe-inemaclub-portal — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-inemaclub-portal/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+# Portal ARCKHÉ AI
 
-
-Portal centralizado de acesso a cursos e plataformas educacionais do ARCKHÉ.
+Portal centralizado de acesso a cursos e plataformas educacionais do ARCKHÉ AI.
 
 ## WebMCP Origin Trial
 
 - Cadastro oficial: https://developer.chrome.com/origintrials/#/view_trial/4163014905550602241
-- Em 30/08/2026, a mesma conta cadastrou `https://www.ARCKHÉ AI`,
-  `https://ARCKHÉ.pro` (com subdomêÂ­nios) e `https://ARCKHÉ.vip` (com subdomêÂ­nios).
-- Os trêÂªs tokens atuais expiram em 17/11/2026.
-- O token do ARCKHÉ AI foi emitido para `https://www.ARCKHÉ AI` com
-  Third-party matching e êÂ© entregue por `/api/webmcp-origin-trial/`.
-- O valor fica em `.env.local`/Vercel e nêÂ£o deve ser commitado.
+- Em 30/08/2026, a mesma conta cadastrou `https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-arckheclub-portal`,
+  `https://linnoff88-dev.github.io/arckhe-inemaclub-portal` (com subdomínios) e `https://arckhe.vip` (com subdomínios).
+- Os três tokens atuais expiram em 17/11/2026.
+- O token do ARCKHÉ AI.club foi emitido para `https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-arckheclub-portal` com
+  Third-party matching e é entregue por `/api/webmcp-origin-trial/`.
+- O valor fica em `.env.local`/Vercel e não deve ser commitado.
 
-## ê°Å¸Å¡â¬ CaracterêÂ­sticas
+## 🚀 Características
 
-- ê¢Åâ¦ **100% HTML/CSS/JS puro** - Sem dependêÂªncias
-- ê¢Åâ¦ **Responsivo** - Funciona em desktop, tablet e mobile
-- ê¢Åâ¦ **Busca em tempo real** - Filtre plataformas por nome, descriêÂ§êÂ£o ou tags
-- ê¢Åâ¦ **Design moderno** - Interface limpa e profissional
-- ê¢Åâ¦ **Pronto para GitHub Pages** - Deploy direto
+- ✅ **100% HTML/CSS/JS puro** - Sem dependências
+- ✅ **Responsivo** - Funciona em desktop, tablet e mobile
+- ✅ **Busca em tempo real** - Filtre plataformas por nome, descrição ou tags
+- ✅ **Design moderno** - Interface limpa e profissional
+- ✅ **Pronto para GitHub Pages** - Deploy direto
 
-## ê°Å¸âÂ Estrutura do Projeto
+## 📁 Estrutura do Projeto
 
 ```
 Portal/
-ê¢âÅê¢ââ¬ê¢ââ¬ index.html      # Estrutura principal do portal
-ê¢âÅê¢ââ¬ê¢ââ¬ styles.css      # Estilos e design responsivo
-ê¢âÅê¢ââ¬ê¢ââ¬ data.js         # Dados dos cursos e plataformas
-ê¢âÅê¢ââ¬ê¢ââ¬ script.js       # Interatividade e funcionalidades
-ê¢ââê¢ââ¬ê¢ââ¬ README.md       # Este arquivo
+├── index.html      # Estrutura principal do portal
+├── styles.css      # Estilos e design responsivo
+├── data.js         # Dados dos cursos e plataformas
+├── script.js       # Interatividade e funcionalidades
+└── README.md       # Este arquivo
 ```
 
-## ê°Å¸Å½Â¨ PersonalizaêÂ§êÂ£o
+## 🎨 Personalização
 
 ### Editar Plataformas
 
@@ -47,8 +43,8 @@ Abra o arquivo `data.js` e edite o array `platformsData`:
 {
     id: 1,
     title: "Nome da Plataforma",
-    description: "DescriêÂ§êÂ£o da plataforma...",
-    icon: "ê°Å¸âÅ¡",  // Emoji do card
+    description: "Descrição da plataforma...",
+    icon: "📚",  // Emoji do card
     tags: ["Tag1", "Tag2", "Tag3"],
     url: "https://url-da-plataforma.com"
 }
@@ -56,7 +52,7 @@ Abra o arquivo `data.js` e edite o array `platformsData`:
 
 ### Personalizar Cores
 
-Edite as variêÂ¡veis CSS no arquivo `styles.css`:
+Edite as variáveis CSS no arquivo `styles.css`:
 
 ```css
 :root {
@@ -66,28 +62,28 @@ Edite as variêÂ¡veis CSS no arquivo `styles.css`:
 }
 ```
 
-## ê°Å¸ÅÂ Deploy no GitHub Pages
+## 🌐 Deploy no GitHub Pages
 
-### MêÂ©todo 1: Usando a Interface Web
+### Método 1: Usando a Interface Web
 
-1. Crie um repositêÂ³rio no GitHub
-2. FaêÂ§a upload dos arquivos do portal
-3. VêÂ¡ em **Settings** > **Pages**
+1. Crie um repositório no GitHub
+2. Faça upload dos arquivos do portal
+3. Vá em **Settings** > **Pages**
 4. Em **Source**, selecione a branch `main` e a pasta `/root`
 5. Clique em **Save**
 6. Aguarde alguns minutos e acesse: `https://seu-usuario.github.io/nome-do-repo/`
 
-### MêÂ©todo 2: Usando Git (Linha de Comando)
+### Método 2: Usando Git (Linha de Comando)
 
 ```bash
-# Inicializar repositêÂ³rio
+# Inicializar repositório
 git init
 
 # Adicionar arquivos
 git add .
 
 # Fazer commit
-git commit -m "Initial commit: Portal ARCKHÉ"
+git commit -m "Initial commit: Portal ARCKHÉ AI"
 
 # Adicionar remote
 git remote add origin https://github.com/seu-usuario/nome-do-repo.git
@@ -97,9 +93,9 @@ git branch -M main
 git push -u origin main
 ```
 
-Depois, ative o GitHub Pages nas configuraêÂ§êÂµes do repositêÂ³rio.
+Depois, ative o GitHub Pages nas configurações do repositório.
 
-## ê°Å¸âÂ Funcionalidades
+## 🔍 Funcionalidades
 
 ### Busca
 - Digite no campo de busca para filtrar plataformas
@@ -107,20 +103,20 @@ Depois, ative o GitHub Pages nas configuraêÂ§êÂµes do repositêÂ³r
 - Pressione `ESC` para limpar a busca
 
 ### Cards Interativos
-- Hover para efeito de elevaêÂ§êÂ£o
+- Hover para efeito de elevação
 - Clique para acessar a plataforma
-- Tags coloridas para categorizaêÂ§êÂ£o
+- Tags coloridas para categorização
 
-## ê°Å¸âÂ± Responsividade
+## 📱 Responsividade
 
 O portal se adapta automaticamente a:
-- ê°Å¸âÂ± **Mobile** (< 480px)
-- ê°Å¸âÂ± **Tablet** (481px - 768px)
-- ê°Å¸âÂ» **Desktop** (> 768px)
+- 📱 **Mobile** (< 480px)
+- 📱 **Tablet** (481px - 768px)
+- 💻 **Desktop** (> 768px)
 
-## ê°Å¸âºÂ ê¯Â¸Â Desenvolvimento Local
+## 🛠️ Desenvolvimento Local
 
-Para testar localmente, vocêÂª pode:
+Para testar localmente, você pode:
 
 1. **Abrir diretamente no navegador**
    - Basta abrir o arquivo `index.html` no navegador
@@ -135,42 +131,35 @@ Para testar localmente, vocêÂª pode:
    ```
    Depois acesse: `http://localhost:8000`
 
-## ê¢ÅÂ¨ Recursos Adicionais
+## ✨ Recursos Adicionais
 
 ### Adicionar Novas Plataformas via Console
 
 Abra o console do navegador (F12) e use:
 
 ```javascript
-PortalARCKHÉ.addPlatform({
+PortalARCKHÉ AI.addPlatform({
     id: 13,
     title: "Nova Plataforma",
-    description: "DescriêÂ§êÂ£o...",
-    icon: "ê°Å¸Å½Â¯",
+    description: "Descrição...",
+    icon: "🎯",
     tags: ["Nova", "Tag"],
     url: "#"
 });
 ```
 
-## ê°Å¸ââ LicenêÂ§a
+## 📄 Licença
 
-Este projeto êÂ© de cêÂ³digo aberto para uso educacional.
+Este projeto é de código aberto para uso educacional.
 
-## ê°Å¸Â¤Â ContribuiêÂ§êÂµes
+## 🤝 Contribuições
 
-SugestêÂµes e melhorias sêÂ£o bem-vindas!
+Sugestões e melhorias são bem-vindas!
 
 ---
 
-**Portal ARCKHÉ** - Desenvolvido com ê¢ÂÂ¤ê¯Â¸Â para educaêÂ§êÂ£o
+**Portal ARCKHÉ AI** - Desenvolvido com ❤️ para educação
 
 ## Descoberta entre sistemas
 
 Ver [docs/DESCOBERTA-ECOSSISTEMA.md](docs/DESCOBERTA-ECOSSISTEMA.md).
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>

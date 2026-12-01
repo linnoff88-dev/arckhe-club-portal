@@ -34,7 +34,7 @@ export const novidadesData: Novidade[] = [
     "titulo": "curso de Video completo OSWork estilo de conteudo v2",
     "resumo": "",
     "grupo": "ARCKHÉ.VIP",
-    "url": "https://linnoff88-dev.github.io/arckhe-/videos/"
+    "url": "https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/videos/"
   },
   {
     "id": "2433384436/6720",
@@ -58,7 +58,7 @@ export const novidadesData: Novidade[] = [
     "titulo": "RSI Chegou - Quem nao acompanhar vai ser como mexer no chat enquanto outros  usam agentes. Ou seja esqueca Agentes...",
     "resumo": "",
     "grupo": "ARCKHÉ.VIP",
-    "url": "https://linnoff88-dev.github.io/arckhe-/guia/"
+    "url": "https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/guia/"
   },
   {
     "id": "vip/2026-09-25/este conteudo ficou muito bom,",
@@ -66,7 +66,7 @@ export const novidadesData: Novidade[] = [
     "titulo": "este conteudo ficou muito bom,",
     "resumo": "Olha o sistema usado pelo ExplicaVideos",
     "grupo": "ARCKHÉ.VIP",
-    "url": "https://linnoff88-dev.github.io/arckhe-/landing.html"
+    "url": "https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/landing.html"
   },
   {
     "id": "vip/2026-09-25/muito cuidado com isso",
@@ -146,7 +146,7 @@ export const novidadesData: Novidade[] = [
     "titulo": "no Club",
     "resumo": "",
     "grupo": "ARCKHÉ.VIP",
-    "url": "https://linnoff88-dev.github.io/arckhe-/guia/"
+    "url": "https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/guia/"
   },
   {
     "id": "vip/2026-09-22/Ganhos de eficiência Jev",
@@ -215,10 +215,10 @@ export const novidadesData: Novidade[] = [
   {
     "id": "vip/2026-09-16/12 Novas IAs — Outubro 2026 · rumores × versões atuais verif",
     "date": "2026-09-16",
-    "titulo": "12 Novas IAs — Outubro 2026 · rumores × versões atuais verificadas https://linnoff88-dev.github.io/arckhe-/guia/",
+    "titulo": "12 Novas IAs — Outubro 2026 · rumores × versões atuais verificadas https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/guia/",
     "resumo": "já divulguei aqui antes mas agora fui lá e construir um projeto com todas essas informações de como você pode se beneficiar",
     "grupo": "ARCKHÉ.VIP",
-    "url": "https://linnoff88-dev.github.io/arckhe-/guia/"
+    "url": "https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/guia/"
   },
   {
     "id": "vip/2026-09-16/Claude Session Kit — statusline com cota real + skills de se",
@@ -231,10 +231,10 @@ export const novidadesData: Novidade[] = [
   {
     "id": "vip/2026-09-16/agentes-fronteiros — migraçêo de agentes para generalista + ",
     "date": "2026-09-16",
-    "titulo": "agentes-fronteiros — migraçêo de agentes para generalista + skills https://linnoff88-dev.github.io/arckhe-/guia/",
+    "titulo": "agentes-fronteiros — migraçêo de agentes para generalista + skills https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/guia/",
     "resumo": "otimizando os Agentes",
     "grupo": "ARCKHÉ.VIP",
-    "url": "https://linnoff88-dev.github.io/arckhe-/guia/"
+    "url": "https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/guia/"
   },
   {
     "id": "vip/2026-09-16/IA Cultivada — nêo se programa, se cultiva https://share.goo",
@@ -250,6 +250,6 @@ export const novidadesData: Novidade[] = [
     "titulo": "`IA para quem decide · 6 aulas curtas`",
     "resumo": "**O chat responde. O __terminal__ executa**. Para executivos e profissionais liberais que já usam IA no navegador e ainda copiam e colam tudo. Entenda as quatro camadas de um sistema de IA, por que o terminal com agente é a que faz o trabalho, e como o harness faz ele trabalhar do seu jeito.",
     "grupo": "ARCKHÉ.VIP",
-    "url": "https://linnoff88-dev.github.io/arckhe-/guia"
+    "url": "https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/guia"
   }
 ];

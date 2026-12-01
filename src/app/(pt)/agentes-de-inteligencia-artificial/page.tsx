@@ -25,32 +25,32 @@ type Step = { url: string; name: string; why: string }
 
 const BEGINNER: Step[] = [
   {
-    url: 'https://linnoff88-dev.github.io/arckhe-/',
+    url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/',
     name: 'Agentic Básico',
     why: 'A porta de entrada, em dois caminhos: um visual rápido de 15 minutos e um curso completo de 3 horas em 9 módulos. Vai da anatomia do agente à construçêo e à operaçêo, e termina numa arena onde você dispara a mesma pergunta para 2 a 4 agentes e compara resposta, tempo e custo.',
   },
   {
-    url: 'https://linnoff88-dev.github.io/arckhe-/',
+    url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/',
     name: 'Hermes 21C — Todos os Conceitos do Hermes',
     why: 'Os conceitos de um agente explicados para pessoas comuns, do mais simples ao mais poderoso: agente versus chatbot, memória, o arquivo de identidade (soul.md), MCPs e subagentes.',
   },
   {
-    url: 'https://linnoff88-dev.github.io/arckhe-/',
+    url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/',
     name: 'Jarvis — Seu Sistema Operacional de IA',
     why: 'Curso aberto e para leigos sobre assistentes pessoais de IA: o panorama dos sistemas que existem, a anatomia de um Jarvis (canais, identidade, ferramentas, skills, agentes) e trilhas práticas para montar o seu.',
   },
   {
-    url: 'https://linnoff88-dev.github.io/arckhe-/',
+    url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/',
     name: 'INTELECTO Curso — Do Zero ao Expert em IA',
     why: 'Para construir um Jarvis desde o básico. Foi com o Intelecto que o próprio Nei começou o Jarvis dele.',
   },
   {
-    url: 'https://linnoff88-dev.github.io/arckhe-/',
+    url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/',
     name: 'OSWork v5 — Organize seu ambiente de IA',
     why: 'A ediçêo do OSWork para quem nêo programa: 7 aulas que montam pastas por frente de trabalho, uma ficha de orientaçêo e um molde de pedido reutilizável, sem terminal e sem código. É a base de "sistema" que todo agente vai usar depois.',
   },
   {
-    url: 'https://linnoff88-dev.github.io/arckhe-/guia/',
+    url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/guia/',
     name: 'os-agentes — Skill Cria Agentic',
     why: 'Uma skill que conduz você, camada por camada, na construçêo do seu próprio sistema agêntico: identidade, substrato, regras, skills, ferramentas e agentes. Pede o Claude Code instalado, uma pasta e um objetivo; a skill faz a parte técnica e você toma as decisões.',
   },
@@ -58,32 +58,32 @@ const BEGINNER: Step[] = [
 
 const INTERMEDIATE: Step[] = [
   {
-    url: 'https://linnoff88-dev.github.io/arckhe-/',
+    url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/',
     name: 'OSWork — IA como sistema de trabalho',
     why: 'Do chat ao ambiente de agentes com Codex: arquivos, AGENTS.md, skills, Git, Telegram e VPS. Sem pré-requisito de programaçêo; você termina com pastas, instruções próprias, uma skill, histórico no Git e um bot de consulta restrito.',
   },
   {
-    url: 'https://linnoff88-dev.github.io/arckhe-/guia/',
+    url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/guia/',
     name: 'criaagentes — Um atendente de WhatsApp que nunca inventa',
     why: 'Estudo de caso de um agente de recepçêo de uma clínica odontológica no WhatsApp, construído camada por camada. A regra: se nêo está escrito na base de conhecimento, o agente nêo diz; o resto vira alerta para um humano no Telegram. Inclui uma auditoria do que ainda quebra (dados fictícios).',
   },
   {
-    url: 'https://linnoff88-dev.github.io/arckhe-/',
+    url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/',
     name: 'Agent Skills — Crie skills verificáveis no Codex',
     why: 'Como transformar um bom resultado num procedimento que o agente repete: construçêo, verificaçêo com evidências e evoluçêo da skill. Pede só saber abrir pastas, editar texto e conversar com um agente.',
   },
   {
-    url: 'https://linnoff88-dev.github.io/arckhe-/',
+    url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/',
     name: 'Subagentes — Especialistas do Claude Code',
     why: 'Quando dividir o trabalho entre especialistas: criaçêo na prática, escolha de modelo, custo e orquestraçêo, no Claude Code e no Codex.',
   },
   {
-    url: 'https://linnoff88-dev.github.io/arckhe-/',
+    url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/',
     name: 'AgenteJAX — Construa seu Agente de IA Pessoal',
     why: 'Para quem quer ver o código: um agente pessoal em TypeScript que vive no Telegram, com memória de curto prazo e vetorial, chamada de funções, voz, skills e MCP, sem framework fechado.',
   },
   {
-    url: 'https://linnoff88-dev.github.io/arckhe-/',
+    url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/',
     name: 'FEA-IA — Engenharia de Agentes',
     why: 'A formaçêo clássica de engenheiros de agentes: IA generativa, prompts avançados, LangChain, Agno, CrewAI, MCP e, no nível estratégico, deploy e produçêo.',
   },
@@ -91,62 +91,62 @@ const INTERMEDIATE: Step[] = [
 
 const ADVANCED: Step[] = [
   {
-    url: 'https://linnoff88-dev.github.io/arckhe-/',
+    url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/',
     name: 'FEC — Formaçêo de Engenharia de Contexto',
     why: 'Para quem leva modelo de linguagem a produçêo: janelas de contexto, engenharia da mensagem, RAG, tools e multiagente, memória e compressêo, avaliaçêo e deploy.',
   },
   {
-    url: 'https://linnoff88-dev.github.io/arckhe-/',
+    url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/',
     name: 'GPT-6 Astra: operaçêo técnica com Codex',
     why: 'Para quem já roda um agente no terminal e quer parar de improvisar: contrato de tarefa com resultado e prova, sandbox e AGENTS.md, rollback no Git, MCP para tarefas longas, controle de cota e memória compartilhada entre agentes.',
   },
   {
-    url: 'https://linnoff88-dev.github.io/arckhe-/',
+    url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/',
     name: 'Loop Agentes v2 — Engenharia de Loops',
     why: 'Em vez de promptar o agente a cada passo, projetar o loop que faz isso: do esqueleto raciocinar → agir → observar ao loop com verificaçêo.',
   },
   {
-    url: 'https://linnoff88-dev.github.io/arckhe-/',
+    url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/',
     name: 'Engenharia Agentic — Workflow',
     why: 'Especificar workflows, desenhar tools, rodar avaliações (evals), depurar traces e operar sistemas agênticos em ambiente real.',
   },
   {
-    url: 'https://linnoff88-dev.github.io/arckhe-/',
+    url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/',
     name: 'Multiagentes — Equipes de Agentes na Prática',
     why: 'Projetar e operar equipes de agentes que entregam software: coordenaçêo entre Claude Code, Codex e Gemini CLI, diagnóstico, custos e projeto final.',
   },
   {
-    url: 'https://linnoff88-dev.github.io/arckhe-/',
+    url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/',
     name: 'Agentic Engineering Masterclass',
     why: 'A formaçêo mais longa do tema: 6 trilhas e 42 módulos em 21 semanas, do básico à orquestraçêo multiagente com LangGraph, CrewAI e AutoGen.',
   },
 ]
 
 const BEYOND: Step[] = [
-  { url: 'https://linnoff88-dev.github.io/arckhe-/', name: 'Enxames de Agentes de IA', why: 'frameworks multiagente' },
-  { url: 'https://linnoff88-dev.github.io/arckhe-/', name: 'HARNESS — Engenharia Agêntica de Matt Pocock', why: 'o ambiente em volta do modelo' },
-  { url: 'https://linnoff88-dev.github.io/arckhe-/', name: 'Graph Engineering — De Loops a Grafos', why: 'quando o loop trava' },
-  { url: 'https://linnoff88-dev.github.io/arckhe-/', name: 'IA Local Masterclass', why: 'agentes rodando 24 horas na sua máquina, com modelos locais' },
+  { url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/', name: 'Enxames de Agentes de IA', why: 'frameworks multiagente' },
+  { url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/', name: 'HARNESS — Engenharia Agêntica de Matt Pocock', why: 'o ambiente em volta do modelo' },
+  { url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/', name: 'Graph Engineering — De Loops a Grafos', why: 'quando o loop trava' },
+  { url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/', name: 'IA Local Masterclass', why: 'agentes rodando 24 horas na sua máquina, com modelos locais' },
 ]
 
 const WORK: Step[] = [
   {
-    url: 'https://linnoff88-dev.github.io/arckhe-/',
+    url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/',
     name: 'Super-Agentes — Da IA que responde à IA que trabalha',
     why: 'Para gestores e donos de pequenas e médias empresas: pegar uma responsabilidade real da área e entregar a um agente com identidade, memória, ferramentas, alçada e matriz de autonomia.',
   },
   {
-    url: 'https://linnoff88-dev.github.io/arckhe-/',
+    url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/',
     name: 'Arquiteto de Trabalho com IA',
     why: 'Mapear um processo real da empresa, delegar objetivos a agentes e sair com a especificaçêo do agente numa página.',
   },
   {
-    url: 'https://linnoff88-dev.github.io/arckhe-/curso/liberal/',
+    url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/curso/liberal/',
     name: 'Agentes: o Novo Office — Profissional Liberal',
     why: 'Para advogados, médicos, contadores e arquitetos: do primeiro agente de triagem ao sistema de IA do consultório, com verificaçêo de fonte e sigilo profissional como regra.',
   },
   {
-    url: 'https://linnoff88-dev.github.io/arckhe-/',
+    url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/',
     name: 'Copilot + Agentes para Empresas',
     why: 'Para quem trabalha no ecossistema Microsoft: Copilot no dia a dia, primeiro agente no Copilot Studio, aprovaçêo no Power Automate e governança.',
   },
@@ -384,30 +384,30 @@ export default function AgentesIaPage() {
                 <tr>
                   <td><strong>Modelo</strong></td>
                   <td>escolher entre modelos na nuvem e locais, custo e qualidade</td>
-                  <td><a href={courseHref('https://linnoff88-dev.github.io/arckhe-/')}>IA Local Masterclass</a></td>
+                  <td><a href={courseHref('https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/')}>IA Local Masterclass</a></td>
                 </tr>
                 <tr>
                   <td><strong>Instruções e contexto</strong></td>
                   <td>escrever o que o agente precisa saber, AGENTS.md / CLAUDE.md, skills</td>
                   <td>
-                    <a href={courseHref('https://linnoff88-dev.github.io/arckhe-/')}>FEC</a>,{' '}
-                    <a href={courseHref('https://linnoff88-dev.github.io/arckhe-/')}>Agent Skills</a>,{' '}
-                    <a href={courseHref('https://linnoff88-dev.github.io/arckhe-/')}>OSWork</a>
+                    <a href={courseHref('https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/')}>FEC</a>,{' '}
+                    <a href={courseHref('https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/')}>Agent Skills</a>,{' '}
+                    <a href={courseHref('https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/')}>OSWork</a>
                   </td>
                 </tr>
                 <tr>
                   <td><strong>Ferramentas</strong></td>
                   <td>ligar o agente a arquivos, terminal, navegador, MCP, Telegram, WhatsApp</td>
                   <td>
-                    <a href={courseHref('https://linnoff88-dev.github.io/arckhe-/')}>AgenteJAX</a>,{' '}
-                    <a href={courseHref('https://linnoff88-dev.github.io/arckhe-/guia/')}>criaagentes</a>
+                    <a href={courseHref('https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/')}>AgenteJAX</a>,{' '}
+                    <a href={courseHref('https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/guia/')}>criaagentes</a>
                   </td>
                 </tr>
                 <tr>
                   <td><strong>Limites e supervisêo</strong></td>
                   <td>o que ele faz sozinho, o que precisa de aprovaçêo, como conferir</td>
                   <td>
-                    <a href={courseHref('https://linnoff88-dev.github.io/arckhe-/')}>Gestêo de Agentes de IA — os 7 Princípios</a>
+                    <a href={courseHref('https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/')}>Gestêo de Agentes de IA — os 7 Princípios</a>
                   </td>
                 </tr>
               </tbody>
@@ -469,7 +469,7 @@ export default function AgentesIaPage() {
           <StepList steps={BEGINNER} />
           <p>
             Para fechar a trilha, faça a ficha do seu primeiro agente com o curso{' '}
-            <a href={courseHref('https://linnoff88-dev.github.io/arckhe-/')}>Gestêo de Agentes de IA — os 7 Princípios</a>,
+            <a href={courseHref('https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/')}>Gestêo de Agentes de IA — os 7 Princípios</a>,
             que nêo pede conhecimento técnico.
           </p>
         </section>
@@ -482,14 +482,14 @@ export default function AgentesIaPage() {
           </p>
           <p>
             A ponte para esta trilha sêo dois cursos da base do ARCKHÉ:{' '}
-            <a href={courseHref('https://linnoff88-dev.github.io/arckhe-/')}>Claude Code Básico</a> e{' '}
-            <a href={courseHref('https://linnoff88-dev.github.io/arckhe-/')}>Codex Básico</a>. Se você nunca instalou nenhum
+            <a href={courseHref('https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/')}>Claude Code Básico</a> e{' '}
+            <a href={courseHref('https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/')}>Codex Básico</a>. Se você nunca instalou nenhum
             dos dois, comece por um deles.
           </p>
           <StepList steps={INTERMEDIATE} />
           <p>
             Se você prefere montar fluxos visuais em vez de código,{' '}
-            <a href={courseHref('https://linnoff88-dev.github.io/arckhe-/')}>Vibe Coding na Prática</a> constrói automações
+            <a href={courseHref('https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/')}>Vibe Coding na Prática</a> constrói automações
             e agentes conversando com o agente de código, incluindo n8n.
           </p>
         </section>
@@ -526,9 +526,9 @@ export default function AgentesIaPage() {
           </ul>
           <p>
             O Arquiteto de Trabalho com IA tem cadernos por profissêo:{' '}
-            <a href={courseHref('https://linnoff88-dev.github.io/arckhe-/')}>clínica</a>,{' '}
-            <a href={courseHref('https://linnoff88-dev.github.io/arckhe-/')}>contábil e financeiro</a> e{' '}
-            <a href={courseHref('https://linnoff88-dev.github.io/arckhe-/')}>advocacia</a>.
+            <a href={courseHref('https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/')}>clínica</a>,{' '}
+            <a href={courseHref('https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/')}>contábil e financeiro</a> e{' '}
+            <a href={courseHref('https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/')}>advocacia</a>.
           </p>
         </section>
 
@@ -552,8 +552,8 @@ export default function AgentesIaPage() {
           </div>
           <p>
             E o <strong>Make</strong>? Ele aparece no catálogo em cursos de automaçêo, nêo com a tag &quot;Agentes&quot;:{' '}
-            <a href={courseHref('https://linnoff88-dev.github.io/arckhe-/')}>MAKE — Automações</a> e{' '}
-            <a href={courseHref('https://linnoff88-dev.github.io/arckhe-/')}>Formaçêo em Automaçêo Estratégica com IA</a>, que
+            <a href={courseHref('https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/')}>MAKE — Automações</a> e{' '}
+            <a href={courseHref('https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/')}>Formaçêo em Automaçêo Estratégica com IA</a>, que
             trabalha n8n e Make juntos. Automaçêo e agentes andam lado a lado: a automaçêo faz o caminho fixo, o agente
             decide dentro do caminho.
           </p>
@@ -567,30 +567,30 @@ export default function AgentesIaPage() {
           </p>
           <ul className="seo-list">
             <li>
-              <a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener noreferrer">os-agentes</a>{' '}
+              <a href="https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/guia/" target="_blank" rel="noopener noreferrer">os-agentes</a>{' '}
               — a skill que guia uma pessoa nêo técnica na construçêo do próprio sistema agêntico.
             </li>
             <li>
-              <a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener noreferrer">7pa</a> — a Ficha
+              <a href="https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/guia/" target="_blank" rel="noopener noreferrer">7pa</a> — a Ficha
               do Agente: 7 perguntas que viram a instruçêo pronta, o nível de autonomia calculado, 3 testes e o checklist de
               supervisêo.
             </li>
             <li>
-              <a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener noreferrer">kit-arquiteto-agentes</a>{' '}
+              <a href="https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/guia/" target="_blank" rel="noopener noreferrer">kit-arquiteto-agentes</a>{' '}
               — sete modelos preenchíveis no navegador que viram a especificaçêo de um agente numa página.
             </li>
             <li>
-              <a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener noreferrer">rAgentic-cs</a>{' '}
+              <a href="https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/guia/" target="_blank" rel="noopener noreferrer">rAgentic-cs</a>{' '}
               — controlar Claude Code e Codex remotamente pelo Telegram ou GitHub, com sessões persistentes.
             </li>
             <li>
               <a href="https://github.com/linnoff88-dev/openpcbot" target="_blank" rel="noopener noreferrer">openpcbot</a> — o
               Jarvis pessoal: bot de Telegram que roda com a assinatura do Claude, com o Codex, com chaves de API ou local,
               com Ollama e Qwen. Tem curso próprio:{' '}
-              <a href={courseHref('https://linnoff88-dev.github.io/arckhe-/')}>openpcbot v3 — Seu Jarvis local</a>.
+              <a href={courseHref('https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/')}>openpcbot v3 — Seu Jarvis local</a>.
             </li>
             <li>
-              <a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener noreferrer">criaagentes</a>{' '}
+              <a href="https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/guia/" target="_blank" rel="noopener noreferrer">criaagentes</a>{' '}
               — o atendente de WhatsApp da clínica fictícia, com a auditoria do que ainda quebra.
             </li>
           </ul>
@@ -662,7 +662,7 @@ export default function AgentesIaPage() {
               <a href="https://eventos.ARCKHÉ.pro/agentes-hub-v.html" target="_blank" rel="noopener noreferrer">eventos.ARCKHÉ.pro</a>;
             </li>
             <li>
-              o <a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener noreferrer">ARCKHÉccbot</a>,
+              o <a href="https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/guia/" target="_blank" rel="noopener noreferrer">ARCKHÉccbot</a>,
               bot de Telegram que faz gestêo de filas (fila durável em SQLite, skills e fluxos de várias fases), com o
               fluxo Promoavatar (<a href="https://eventos.ARCKHÉ.pro/ARCKHÉccbot.html" target="_blank" rel="noopener noreferrer">evento</a>);
             </li>
@@ -673,7 +673,7 @@ export default function AgentesIaPage() {
             </li>
             <li>
               sistemas de gestêo de agentes: o curso{' '}
-              <a href={courseHref('https://linnoff88-dev.github.io/arckhe-/')}>Gestêo de Agentes de IA — os 7 Princípios</a> e a
+              <a href={courseHref('https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/')}>Gestêo de Agentes de IA — os 7 Princípios</a> e a
               área <a href="https://eventos.ARCKHÉ.pro/gestao-ia/" target="_blank" rel="noopener noreferrer">Gestêo de IA e Agentes</a>.
             </li>
           </ul>

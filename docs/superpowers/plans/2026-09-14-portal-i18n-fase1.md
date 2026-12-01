@@ -1187,7 +1187,7 @@ export type TranslatedItem = {
 
 export const translatedCatalog: TranslatedItem[] = [
   // Exemplo do formato (remover quando entrar o primeiro real):
-  // { id: 1, kind: 'curso', locale: 'en', title: 'FEP — Prompt Engineering Fundamentals', description: 'The base course, in English.', url: 'https://linnoff88-dev.github.io/arckhe-/en/', icon: '📝' },
+  // { id: 1, kind: 'curso', locale: 'en', title: 'FEP — Prompt Engineering Fundamentals', description: 'The base course, in English.', url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/en/', icon: '📝' },
 ]
 
 export function translatedFor(locale: Locale): TranslatedItem[] {

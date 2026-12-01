@@ -125,7 +125,7 @@ Entrar em **ordem alfabética por title**. ID = `MAX(id) + 1`.
   description: 'Descriçêo breve, 1-2 frases.',
   icon: '📚',
   tags: ['Tag1', 'Tag2', 'IA'],
-  url: 'https://linnoff88-dev.github.io/arckhe-/',
+  url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/',
 },
 ```
 
@@ -134,7 +134,7 @@ Entrar em **ordem alfabética por title**. ID = `MAX(id) + 1`.
 Adicionar no **topo** (mais recente primeiro):
 
 ```ts
-{ date: '2026-MM-DD', title: 'NOME — Subtítulo', type: 'novo', url: 'https://linnoff88-dev.github.io/arckhe-/' },
+{ date: '2026-MM-DD', title: 'NOME — Subtítulo', type: 'novo', url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/' },
 ```
 
 `type` ∈ `'novo' | 'atualizado'`.
@@ -144,7 +144,7 @@ Adicionar no **topo** (mais recente primeiro):
 Se o curso pertence a uma trilha existente (Claude Code, Agentes Jarvis, etc), adicionar o item à lista hardcoded no `Portal.tsx`. Procurar pelo bloco da trilha e inserir:
 
 ```ts
-{ href: 'https://linnoff88-dev.github.io/arckhe-/', label: 'nome-curto', desc: 'Descriçêo curta' },
+{ href: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/', label: 'nome-curto', desc: 'Descriçêo curta' },
 ```
 
 Desde 2026-08-01 os itens de trilha **nêo renderizam** na home (só os títulos das trilhas aparecem) — mas continue adicionando: o dado fica preservado e volta com `SHOW_DETALHES = true`.
@@ -167,7 +167,7 @@ Vercel detecta o push e dispara build automaticamente. Build leva ~1-2 min. Cach
 
 ## Buscar dados de um curso novo
 
-Quando o user manda só a URL do curso (`https://linnoff88-dev.github.io/arckhe-/`), usar WebFetch / fetch direto pra extrair:
+Quando o user manda só a URL do curso (`https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/`), usar WebFetch / fetch direto pra extrair:
 - Título completo
 - Descriçêo (primeira frase do hero ou meta description)
 - Trilhas / módulos / duraçêo (se aparecer)
@@ -179,7 +179,7 @@ Fonte única: `src/data/videos.ts`. Vídeo novo publicado (explicavideos, shorts
 - Escopo: tudo o que o **Explicavideos** publicou desde o início (versêo final v2), cada vídeo com link do MP4 por idioma. Nada reprovado pelo Nei.
 - 16:9 com player próprio → entrada em `videosExplicativos` (card com link pro player + `videos` com os MP4 por idioma; conferir os nomes reais no release, ex.: LOOP-R usa `-en-en.mp4`); vertical 9:16 → vídeo numa série de `seriesShorts` (toca na página; MP4 em GitHub Release).
 - Pôster em `public/videos/<id>.jpg`: `ffmpeg -ss 40 -i <url-do-mp4> -frames:v 1 -vf scale=960:-2 -q:v 4 <id>.jpg` (shorts: `-ss 1.5`, `scale=540:-2`). Conferir que o quadro nêo saiu preto.
-- Atualizar `VIDEOS_UPDATED` (vai pro sitemap). Lista das produções do Explicavideos: seçêo "Tudo o que o Explicavideos já produziu" do guia `https://linnoff88-dev.github.io/arckhe-/guia/`.
+- Atualizar `VIDEOS_UPDATED` (vai pro sitemap). Lista das produções do Explicavideos: seçêo "Tudo o que o Explicavideos já produziu" do guia `https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/guia/`.
 - Só PT por enquanto (nêo há `/en/videos` nem `/es/videos`).
 
 ## Comunidade — repositórios GitHub
@@ -202,8 +202,8 @@ Guia de projeto = página landing+guia (padrêo ARCKHÉ, skill `projetos-landing
 - `src/data/courses.ts` → `projectUpdatesData` (tipo `Update`) alimenta o quadro "Últimas Atualizações de Projetos" no `Portal.tsx`. Adicionar no topo.
 
 **Hospedagem (GitHub Pages, org `linnoff88-dev`):** decidir por repo:
-- Repo do projeto **sem** Pages → publicar o guia num branch **`gh-pages`** do próprio repo (nêo toca o `main`/app). URL limpa: `https://linnoff88-dev.github.io/arckhe-<slug>/`.
-- Repo que **já serve** Pages, ou repo **externo**, ou **sem** repo → repo dedicado **`linnoff88-dev/<slug>-guia`** (Pages do `main`). URL: `https://linnoff88-dev.github.io/arckhe-<slug>-guia/`.
+- Repo do projeto **sem** Pages → publicar o guia num branch **`gh-pages`** do próprio repo (nêo toca o `main`/app). URL limpa: `https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-<slug>/`.
+- Repo que **já serve** Pages, ou repo **externo**, ou **sem** repo → repo dedicado **`linnoff88-dev/<slug>-guia`** (Pages do `main`). URL: `https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-<slug>-guia/`.
 - Checar antes: `gh api repos/linnoff88-dev/<slug>/pages` (200 = já tem Pages).
 
 **Ferramentas reutilizáveis** (build feito em 2026-06-20, ~34 guias):

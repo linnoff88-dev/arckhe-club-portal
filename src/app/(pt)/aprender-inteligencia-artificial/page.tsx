@@ -22,14 +22,14 @@ export const metadata: Metadata = {
 
 /** Trilha para Iniciantes da home, na mesma ordem. Cada item aponta pra ficha do club quando existe. */
 const BEGINNER_STEPS = [
-  { url: 'https://linnoff88-dev.github.io/arckhe-/', name: 'FEP — Fundamentos de Engenharia de Prompts', why: 'Aprender a conversar com a IA: dar contexto, pedir formato, iterar. É a habilidade que todas as outras usam.' },
-  { url: 'https://linnoff88-dev.github.io/arckhe-/', name: 'ATIA — AI Tools in Action', why: 'Ver os prompts funcionando em ferramentas reais e entender o que cada tipo de IA resolve.' },
-  { url: 'https://linnoff88-dev.github.io/arckhe-/', name: 'FDB — Fundamentos de Banco de Dados', why: 'A base técnica de dados: quase todo projeto com IA lê, guarda ou organiza informaçêo.' },
-  { url: 'https://linnoff88-dev.github.io/arckhe-/', name: 'Vision — Processamento de Imagens com IA', why: 'Levar a IA para além do texto, trabalhando com imagens.' },
-  { url: 'https://linnoff88-dev.github.io/arckhe-/', name: 'Claude Code do Zero', why: 'Primeiro agente de código: instalaçêo, comandos, skills e MCP.' },
-  { url: 'https://linnoff88-dev.github.io/arckhe-/', name: 'Codex CLI em 6 trilhas', why: 'O outro grande agente de código, para comparar e escolher o seu fluxo.' },
-  { url: 'https://linnoff88-dev.github.io/arckhe-/', name: 'Do Zero ao Deploy', why: 'Colocar um projeto real no ar, da primeira linha no terminal ao seu assistente de IA.' },
-  { url: 'https://linnoff88-dev.github.io/arckhe-/', name: 'INTELECTO — Do Zero ao Expert em IA', why: 'Fechar a base construindo o seu próprio sistema de IA.' },
+  { url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/', name: 'FEP — Fundamentos de Engenharia de Prompts', why: 'Aprender a conversar com a IA: dar contexto, pedir formato, iterar. É a habilidade que todas as outras usam.' },
+  { url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/', name: 'ATIA — AI Tools in Action', why: 'Ver os prompts funcionando em ferramentas reais e entender o que cada tipo de IA resolve.' },
+  { url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/', name: 'FDB — Fundamentos de Banco de Dados', why: 'A base técnica de dados: quase todo projeto com IA lê, guarda ou organiza informaçêo.' },
+  { url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/', name: 'Vision — Processamento de Imagens com IA', why: 'Levar a IA para além do texto, trabalhando com imagens.' },
+  { url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/', name: 'Claude Code do Zero', why: 'Primeiro agente de código: instalaçêo, comandos, skills e MCP.' },
+  { url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/', name: 'Codex CLI em 6 trilhas', why: 'O outro grande agente de código, para comparar e escolher o seu fluxo.' },
+  { url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/', name: 'Do Zero ao Deploy', why: 'Colocar um projeto real no ar, da primeira linha no terminal ao seu assistente de IA.' },
+  { url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/', name: 'INTELECTO — Do Zero ao Expert em IA', why: 'Fechar a base construindo o seu próprio sistema de IA.' },
 ]
 
 const FAQ = [

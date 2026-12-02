@@ -179,7 +179,7 @@
     {
       "id": 307,
       "title": "Áreas do ARCKHÉ Eventos — O que é cada área",
-      "description": "Curso rápido que explica as nove áreas do eventos.ARCKHÉ.pro (Gestêo de IA, AGI-ready, IA Cultivada, Claude → Codex, Codex + Claude, OSWork, RSI, JEV e WebMCP): para quem é cada uma e por onde começar.",
+      "description": "Curso rápido que explica as nove áreas do eventos.ARCKHÉ AI (Gestêo de IA, AGI-ready, IA Cultivada, Claude → Codex, Codex + Claude, OSWork, RSI, JEV e WebMCP): para quem é cada uma e por onde começar.",
       "icon": "🧭",
       "tags": [
         "Mapa",
@@ -1939,7 +1939,7 @@
     {
       "id": 246,
       "title": "Formaçêo WebMCP — Sites e Agentes do Zero ao Expert",
-      "description": "Transforme sites tradicionais em aplicações compreendidas e operadas por agentes de IA. Inclui diagnóstico de prontidêo em webmcp.ARCKHÉ.pro, quatro fases de formaçêo e projeto final.",
+      "description": "Transforme sites tradicionais em aplicações compreendidas e operadas por agentes de IA. Inclui diagnóstico de prontidêo em webmcp.ARCKHÉ AI, quatro fases de formaçêo e projeto final.",
       "icon": "🌐",
       "tags": [
         "WebMCP",
@@ -6147,7 +6147,7 @@
       "date": "2026-09-24",
       "title": "WebMCP Readiness — Annotations atualizadas na descoberta estática",
       "type": "atualizado",
-      "url": "https://webmcp.ARCKHÉ.pro/"
+      "url": "https://webmcp.ARCKHÉ AI/"
     },
     {
       "date": "2026-09-24",
@@ -6501,7 +6501,7 @@
       "date": "2026-08-30",
       "title": "WebMCP Readiness — Teste o seu SITE",
       "type": "novo",
-      "url": "https://webmcp.ARCKHÉ.pro/"
+      "url": "https://webmcp.ARCKHÉ AI/"
     },
     {
       "date": "2026-08-30",
@@ -7961,7 +7961,7 @@
       "icon": "🔎",
       "name": "webmcp-readiness",
       "desc": "Diagnóstico passivo de WebMCP, SEO, GEO e AEO com evidências, sugestões priorizadas e descoberta estática das quatro annotations do draft.",
-      "url": "https://webmcp.ARCKHÉ.pro/",
+      "url": "https://webmcp.ARCKHÉ AI/",
       "badge": "App"
     },
     {

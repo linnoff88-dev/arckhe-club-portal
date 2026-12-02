@@ -3,7 +3,7 @@
 Data: 2026-09-15. Autor: Claude (Fable 5.1) a pedido do Nei. Status: **proposta, nada construído.**
 
 **Pedido:** um portal de eventos, notícias e educaçêo mais evoluído que o ARCKHÉ AI de hoje,
-no estilo editorial do eventos.ARCKHÉ.pro, que seja base de conhecimento **e** promocional.
+no estilo editorial do eventos.ARCKHÉ AI, que seja base de conhecimento **e** promocional.
 Pesquisar o que pode viralizar e propor um plano viral e/ou pago.
 
 **Recomendaçêo em uma linha:** orgânico-primeiro, apoiado na fábrica de conteúdo que já existe,
@@ -11,7 +11,7 @@ com **um** teste pago pequeno e medido no mês 2. Detalhes na seçêo 7.
 
 **Decisões do Nei em 2026-09-15 (depois da 1ª versêo):**
 - O portal de conteúdo é **trilíngue (pt, es, en)** desde o primeiro dia.
-- Vive num domínio próprio, **news.ARCKHÉ.pro** (ou nome parecido). O **eventos.ARCKHÉ.pro fica só como
+- Vive num domínio próprio, **news.ARCKHÉ AI** (ou nome parecido). O **eventos.ARCKHÉ AI fica só como
   agenda de eventos**; tudo que hoje é repassado pra lá como conteúdo editorial passa a ir pro news.
 - Layout **impactante mas funcional, de leitura fácil**. Mockup navegável em
   `doc/mockup-portal-conteudo.html`; capturas desktop/celular nos 3 idiomas em
@@ -24,9 +24,9 @@ com **um** teste pago pequeno e medido no mês 2. Detalhes na seçêo 7.
 | Superfície | Estado | O que serve pro plano |
 |---|---|---|
 | **ARCKHÉ AI** (repo `portal`) | Next.js 16 + Supabase no Vercel. Home enxuta, i18n pt/en/es, `feed.xml`, `llms.txt`, contador de visitas no Supabase, seçêo "Últimas Novidades" alimentada automaticamente pelo tópico 306 do ARCKHÉ.VIP (parser sem LLM) | Base técnica pronta: banco, feed, idiomas, mediçêo. É aqui que o portal evoluído deve nascer |
-| **eventos.ARCKHÉ.pro** (repo `ARCKHÉeventos`) | HTML estático no GitHub Pages. Formato editorial longo por área (AGI-ready, WebMCP, Gestêo de IA 2027, Content2Video, Meridiano, imersões). Paleta dark `#0a0b0d` + âmbar + ciano, fonte mono | É o **estilo** pedido. Faltam: `ld+json` (0 na página), analytics (nenhum script), datas estruturadas de evento |
-| **pay.ARCKHÉ.pro / ARCKHÉ.vip** | Assinatura R$ 42/mês, R$ 327 ou R$ 300/ano (riscado R$ 67 / R$ 543) | Único produto pago. O portal é o topo desse funil |
-| **Comunidade (ARCKHÉ.pro, Telegram ARCKHÉ.VIP, t.me/apoioARCKHÉ)** | Curadoria diária do Nei no tópico 306 | Matéria-prima do "briefing diário" já existe, com custo zero |
+| **eventos.ARCKHÉ AI** (repo `ARCKHÉeventos`) | HTML estático no GitHub Pages. Formato editorial longo por área (AGI-ready, WebMCP, Gestêo de IA 2027, Content2Video, Meridiano, imersões). Paleta dark `#0a0b0d` + âmbar + ciano, fonte mono | É o **estilo** pedido. Faltam: `ld+json` (0 na página), analytics (nenhum script), datas estruturadas de evento |
+| **pay.ARCKHÉ AI / ARCKHÉ.vip** | Assinatura R$ 42/mês, R$ 327 ou R$ 300/ano (riscado R$ 67 / R$ 543) | Único produto pago. O portal é o topo desse funil |
+| **Comunidade (ARCKHÉ AI, Telegram ARCKHÉ.VIP, t.me/apoioARCKHÉ)** | Curadoria diária do Nei no tópico 306 | Matéria-prima do "briefing diário" já existe, com custo zero |
 | **Fábrica de conteúdo** | ARCKHÉccbot (fila durável, fluxos com portêo humano), ARCKHÉpromover (1 assunto → 11 reels por público → 11 canais YouTube lives21–31), content2video, musicavideo, ARCKHÉvox (TTS), HeyGen (avatar), Codex image_gen (banners), Agnes (vídeo a US$ 0) | Cada formato viral abaixo mapeia num pipeline que já roda. Vantagem que os concorrentes nêo têm |
 | **Público** | Primário: 40+ leigo (formato-curso-v5). Secundário: 11 personas do ARCKHÉpromover | Filtro pra escolher canal: WhatsApp, YouTube, e-mail, Facebook, nêo Threads/X |
 
@@ -45,12 +45,12 @@ antes de qualquer meta.
 - **Pago, benchmarks externos (nêo sêo dados ARCKHÉ):** CPL médio Meta Ads 2025 US$ 27,66; Google Ads US$ 70,11; Brasil é "tier 3" no Meta (CPM ~US$ 4,20) com 20 a 30% de tráfego suspeito de bot. **Nêo existe CPL confiável para "educaçêo/IA Brasil 40+"**: só medindo.
 - **Público 40+/60+ já está online:** 74,5% dos 60+ conectados, 65+ usam smartphone ~22 h/semana.
 
-## 3. Conceito: news.ARCKHÉ.pro, o portal de conteúdo
+## 3. Conceito: news.ARCKHÉ AI, o portal de conteúdo
 
-Um portal com três motores editoriais no formato longo do eventos.ARCKHÉ.pro, todos alimentados
+Um portal com três motores editoriais no formato longo do eventos.ARCKHÉ AI, todos alimentados
 pela fábrica atual:
 
-1. **Eventos** — a agenda continua no eventos.ARCKHÉ.pro; o news mostra os próximos e, para cada
+1. **Eventos** — a agenda continua no eventos.ARCKHÉ AI; o news mostra os próximos e, para cada
    evento, publica o artigo editorial (o que muda, tese, como aplicar, gravaçêo, oferta).
 2. **Notícias / Briefing de IA** — um "IA em 3 minutos" diário ou 3× por semana, escrito para leigo
    40+, com a mesma curadoria que o Nei já faz no tópico 306. Cada ediçêo vira: página no portal
@@ -64,11 +64,11 @@ pela fábrica atual:
 
 | Domínio | Papel | O que tem |
 |---|---|---|
-| **news.ARCKHÉ.pro** | portal de conteúdo | briefing diário, artigos longos no formato editorial, trilhas/educaçêo, quiz, certificado, captura de e-mail/WhatsApp |
-| **eventos.ARCKHÉ.pro** | agenda | calendário, página por evento com Event schema, inscriçêo, gravaçêo depois; cada evento linka o artigo correspondente no news |
+| **news.ARCKHÉ AI** | portal de conteúdo | briefing diário, artigos longos no formato editorial, trilhas/educaçêo, quiz, certificado, captura de e-mail/WhatsApp |
+| **eventos.ARCKHÉ AI** | agenda | calendário, página por evento com Event schema, inscriçêo, gravaçêo depois; cada evento linka o artigo correspondente no news |
 | **ARCKHÉ AI** | porta de entrada | home enxuta que já existe, apontando pros dois |
 
-Assunçêo de arquitetura: **news.ARCKHÉ.pro nasce como app Next.js no mesmo padrêo do repo `portal`**
+Assunçêo de arquitetura: **news.ARCKHÉ AI nasce como app Next.js no mesmo padrêo do repo `portal`**
 (rotas `/`, `/es/`, `/en/`, Supabase, feed, `llms.txt`), reaproveitando `src/i18n`, `RootShell` e
 `buildRootMetadata`. Pode ser o próprio repo `portal` com o domínio novo apontando pra um grupo de
 rotas, ou um repo irmêo `linnoff88-dev/news` copiando a base. Recomendo **repo irmêo**: o portal fica
@@ -77,7 +77,7 @@ estático no GitHub Pages, só ganhando schema, analytics e um JSON público da 
 
 ## 3.1 Três idiomas: como o conteúdo funciona
 
-- **Uma URL por idioma**, sem redirect automático, igual ao portal: `news.ARCKHÉ.pro/`, `/es/`, `/en/`.
+- **Uma URL por idioma**, sem redirect automático, igual ao portal: `news.ARCKHÉ AI/`, `/es/`, `/en/`.
   `hreflang` entre as três e `canonical` por idioma.
 - **Modelo de dados:** cada peça (ediçêo do briefing, artigo, evento, trilha) é um registro com
   `slug` fixo e três blocos de texto `{pt, es, en}`. Sem traduçêo pronta, a página mostra o PT com
@@ -95,7 +95,7 @@ estático no GitHub Pages, só ganhando schema, analytics e um JSON público da 
 
 - **Tipografia:** display *Bricolage Grotesque*; corpo *Atkinson Hyperlegible* a 19px, linha 1,6,
   máximo 68 caracteres por linha. Escolha deliberada pra leitor 40+.
-- **Paleta:** a do eventos.ARCKHÉ.pro (fundo `#0a0b0d`, painel `#111317`, âmbar `#f5c04a`, ciano
+- **Paleta:** a do eventos.ARCKHÉ AI (fundo `#0a0b0d`, painel `#111317`, âmbar `#f5c04a`, ciano
   `#697B93`), pra manter a mesma família visual.
 - **Hero = "primeira página de hoje":** data em destaque, três manchetes do briefing com horário,
   botêo "Ler a ediçêo de hoje" e o próximo evento ao lado. É o único elemento de impacto; o resto é
@@ -107,7 +107,7 @@ estático no GitHub Pages, só ganhando schema, analytics e um JSON público da 
 - Pendências do mockup: espaço vazio sob o card do próximo evento no desktop (candidato a banner
   da semana ou lista de edições), página de artigo e página de ediçêo ainda nêo desenhadas.
 
-Estrutura editorial de cada área, herdada do eventos.ARCKHÉ.pro:
+Estrutura editorial de cada área, herdada do eventos.ARCKHÉ AI:
 `o que muda → tese → competências/ideias → como aplicar (curso/guia) → acervo → oferta`.
 
 ## 4. Trilha orgânica (viral)
@@ -156,7 +156,7 @@ listagem paga de ferramentas no diretório programático, afiliados de ferrament
 - Publicar a 1ª ediçêo do "IA em 3 minutos" a partir do tópico 306.
 
 **Semanas 2 a 4 — o loop mínimo**
-- Rota `/hoje` (briefing) e `/eventos` no portal, no visual do eventos.ARCKHÉ.pro.
+- Rota `/hoje` (briefing) e `/eventos` no portal, no visual do eventos.ARCKHÉ AI.
 - Quiz de nível de IA com card compartilhável.
 - Referral do beehiiv ligado com as duas recompensas.
 - Ligar o briefing ao ARCKHÉpromover: cada ediçêo gera reels pros 11 canais.
@@ -164,7 +164,7 @@ listagem paga de ferramentas no diretório programático, afiliados de ferrament
 **Mês 2 — teste pago + certificado**
 - Piloto Meta Ads R$ 500 com 3 criativos em vídeo. Meta: CPL medido.
 - Certificado com nome ao concluir trilha para iniciantes.
-- Migrar o eventos.ARCKHÉ.pro pra dentro do portal (domínio aponta pra rota).
+- Migrar o eventos.ARCKHÉ AI pra dentro do portal (domínio aponta pra rota).
 
 **Mês 3 — escalar o que provou**
 - Se CPL ≤ R$ 15: subir pra R$ 2.000. Se nêo: seguir só orgânico e revisar criativo.
@@ -193,7 +193,7 @@ O que viraria a decisêo pra "pago-primeiro": um evento com data e capacidade a 
 | Eventos com rich result no Google | 0 | 100% | Search Console |
 | Tráfego Discover | 0 | existir | Search Console |
 | CPL Meta (piloto) | — | ≤ R$ 15 | Ads Manager |
-| Conversêo assinante → VIP | — | ≥ 1% | pay.ARCKHÉ.pro |
+| Conversêo assinante → VIP | — | ≥ 1% | pay.ARCKHÉ AI |
 
 ## 9. O que nêo verifiquei
 

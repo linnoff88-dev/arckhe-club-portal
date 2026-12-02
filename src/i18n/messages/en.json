@@ -4,7 +4,7 @@
   },
   "header": {
     "communityBadge": "Join the Community",
-    "proBadge": "Subscribe to ARCKHÉ.PRO",
+    "proBadge": "Subscribe to ARCKHÉ AI",
     "logo": "ARCKHÉ AI Portal ARCKHÉ",
     "tagline": "Learn Artificial Intelligence in practice: courses, agents, automation and community",
     "chipVisits": "visits",
@@ -23,7 +23,7 @@
     "projects": "🚀 Projects",
     "telegram": "💬 Telegram",
     "social": "📱 Social",
-    "pro": "⭐ ARCKHÉ.PRO (PT)"
+    "pro": "⭐ ARCKHÉ AI (PT)"
   },
   "hero": {
     "newsBadge": "LIVE",
@@ -142,12 +142,12 @@
     "gestorAlt": "Manager and Leader — lead better with AI"
   },
   "proBanner": {
-    "alt": "ARCKHÉ.PRO — The platform for people who want to use AI to grow in practice"
+    "alt": "ARCKHÉ AI — The platform for people who want to use AI to grow in practice"
   },
   "trails": {
-    "title": "ARCKHÉ.PRO Learning Paths",
-    "subtitle": "Choose your path and move forward with focus — the full content of each path is on ARCKHÉ.PRO",
-    "ctaButton": "🧭 Access the full learning paths on ARCKHÉ.PRO",
+    "title": "ARCKHÉ AI Learning Paths",
+    "subtitle": "Choose your path and move forward with focus — the full content of each path is on ARCKHÉ AI",
+    "ctaButton": "🧭 Access the full learning paths on ARCKHÉ AI",
     "names": {
       "Trilha Profissional com IA": "Professional Path with AI",
       "Trilha Vibe Code": "Vibe Code Path",
@@ -179,7 +179,7 @@
     "subtitle": "Projects built by ARCKHÉ — ready to download and use",
     "ctaLine": "projects ready to download and use",
     "ctaBody": "Apps, agents, skills and tools built by the ARCKHÉ community, with code and a usage guide.",
-    "ctaButton": "🚀 See the projects on ARCKHÉ.PRO"
+    "ctaButton": "🚀 See the projects on ARCKHÉ AI"
   },
   "translated": {
     "title": "Available in English",

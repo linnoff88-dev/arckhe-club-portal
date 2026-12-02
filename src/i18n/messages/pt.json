@@ -4,7 +4,7 @@
   },
   "header": {
     "communityBadge": "Participe da Comunidade",
-    "proBadge": "Assine o ARCKHÉ.PRO",
+    "proBadge": "Assine o ARCKHÉ AI",
     "logo": "ARCKHÉ AI Portal ARCKHÉ",
     "tagline": "Aprenda Inteligência Artificial na prática: cursos, agentes, automaçêo e comunidade",
     "chipVisits": "acessos",
@@ -23,7 +23,7 @@
     "projects": "🚀 Projetos",
     "telegram": "💬 Telegram",
     "social": "📱 Social",
-    "pro": "⭐ ARCKHÉ.PRO"
+    "pro": "⭐ ARCKHÉ AI"
   },
   "hero": {
     "newsBadge": "AO VIVO",
@@ -142,12 +142,12 @@
     "gestorAlt": "Gestor e Líder — lidere melhor com IA"
   },
   "proBanner": {
-    "alt": "ARCKHÉ.PRO — A plataforma para quem quer usar IA para crescer na prática"
+    "alt": "ARCKHÉ AI — A plataforma para quem quer usar IA para crescer na prática"
   },
   "trails": {
-    "title": "Trilhas de Aprendizado do ARCKHÉ.PRO",
-    "subtitle": "Escolha seu caminho e avance com foco — o conteúdo completo de cada trilha está no ARCKHÉ.PRO",
-    "ctaButton": "🧭 Acesse as trilhas completas no ARCKHÉ.PRO",
+    "title": "Trilhas de Aprendizado do ARCKHÉ AI",
+    "subtitle": "Escolha seu caminho e avance com foco — o conteúdo completo de cada trilha está no ARCKHÉ AI",
+    "ctaButton": "🧭 Acesse as trilhas completas no ARCKHÉ AI",
     "names": {
       "Trilha Profissional com IA": "Trilha Profissional com IA",
       "Trilha Vibe Code": "Trilha Vibe Code",
@@ -179,7 +179,7 @@
     "subtitle": "Projetos desenvolvidos pela ARCKHÉ — prontos para baixar e usar",
     "ctaLine": "projetos prontos para baixar e usar",
     "ctaBody": "Aplicativos, agentes, skills e ferramentas construídos pela comunidade ARCKHÉ, com código e guia de uso.",
-    "ctaButton": "🚀 Ver os projetos no ARCKHÉ.PRO"
+    "ctaButton": "🚀 Ver os projetos no ARCKHÉ AI"
   },
   "translated": {
     "title": "Disponível em português",

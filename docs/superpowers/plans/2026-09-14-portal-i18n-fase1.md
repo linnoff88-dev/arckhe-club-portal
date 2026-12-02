@@ -150,7 +150,7 @@ Os valores sêo os textos que hoje estêo hardcoded no `Portal.tsx` (linhas 428�
   "langSwitcher": { "label": "Idioma" },
   "header": {
     "communityBadge": "Participe da Comunidade",
-    "proBadge": "Assine o ARCKHÉ.PRO",
+    "proBadge": "Assine o ARCKHÉ AI",
     "logo": "ARCKHÉ AI Portal ARCKHÉ",
     "tagline": "Acesso centralizado aos seus cursos e plataformas",
     "chipVisits": "acessos",
@@ -165,7 +165,7 @@ Os valores sêo os textos que hoje estêo hardcoded no `Portal.tsx` (linhas 428�
     "projects": "🚀 Projetos",
     "telegram": "💬 Telegram",
     "social": "📱 Social",
-    "pro": "⭐ ARCKHÉ.PRO"
+    "pro": "⭐ ARCKHÉ AI"
   },
   "hero": {
     "imageAlt": "ARCKHÉ AI — Aprenda. Pratique. Evolua. O ecossistema para dominar IA na prática.",
@@ -223,10 +223,10 @@ Os valores sêo os textos que hoje estêo hardcoded no `Portal.tsx` (linhas 428�
     "liberalAlt": "Profissional Liberal Experiente com IA",
     "gestorAlt": "Gestor e Líder — lidere melhor com IA"
   },
-  "proBanner": { "alt": "ARCKHÉ.PRO — A plataforma para quem quer usar IA para crescer na prática" },
+  "proBanner": { "alt": "ARCKHÉ AI — A plataforma para quem quer usar IA para crescer na prática" },
   "trails": {
-    "title": "Trilhas de Aprendizado do ARCKHÉ.PRO",
-    "subtitle": "Escolha seu caminho e avance com foco — o conteúdo completo de cada trilha está no ARCKHÉ.PRO"
+    "title": "Trilhas de Aprendizado do ARCKHÉ AI",
+    "subtitle": "Escolha seu caminho e avance com foco — o conteúdo completo de cada trilha está no ARCKHÉ AI"
   },
   "projects": {
     "title": "Projetos",
@@ -270,7 +270,7 @@ Se, ao executar a Task 3, aparecer um texto visível em PT que nêo está aqui (
   "langSwitcher": { "label": "Language" },
   "header": {
     "communityBadge": "Join the Community",
-    "proBadge": "Subscribe to ARCKHÉ.PRO",
+    "proBadge": "Subscribe to ARCKHÉ AI",
     "logo": "ARCKHÉ AI Portal ARCKHÉ",
     "tagline": "One place for all your courses and platforms",
     "chipVisits": "visits",
@@ -285,7 +285,7 @@ Se, ao executar a Task 3, aparecer um texto visível em PT que nêo está aqui (
     "projects": "🚀 Projects",
     "telegram": "💬 Telegram",
     "social": "📱 Social",
-    "pro": "⭐ ARCKHÉ.PRO"
+    "pro": "⭐ ARCKHÉ AI"
   },
   "hero": {
     "imageAlt": "ARCKHÉ AI — Learn. Practice. Evolve. The ecosystem for mastering AI in practice.",
@@ -343,10 +343,10 @@ Se, ao executar a Task 3, aparecer um texto visível em PT que nêo está aqui (
     "liberalAlt": "Experienced Independent Professional with AI",
     "gestorAlt": "Manager and Leader — lead better with AI"
   },
-  "proBanner": { "alt": "ARCKHÉ.PRO — The platform for people who want to use AI to grow in practice" },
+  "proBanner": { "alt": "ARCKHÉ AI — The platform for people who want to use AI to grow in practice" },
   "trails": {
-    "title": "ARCKHÉ.PRO Learning Paths",
-    "subtitle": "Choose your path and move forward with focus — the full content of each path is on ARCKHÉ.PRO"
+    "title": "ARCKHÉ AI Learning Paths",
+    "subtitle": "Choose your path and move forward with focus — the full content of each path is on ARCKHÉ AI"
   },
   "projects": {
     "title": "Projects",
@@ -388,7 +388,7 @@ Se, ao executar a Task 3, aparecer um texto visível em PT que nêo está aqui (
   "langSwitcher": { "label": "Idioma" },
   "header": {
     "communityBadge": "Únete a la Comunidad",
-    "proBadge": "Suscríbete a ARCKHÉ.PRO",
+    "proBadge": "Suscríbete a ARCKHÉ AI",
     "logo": "ARCKHÉ AI Portal ARCKHÉ",
     "tagline": "Acceso centralizado a tus cursos y plataformas",
     "chipVisits": "accesos",
@@ -403,7 +403,7 @@ Se, ao executar a Task 3, aparecer um texto visível em PT que nêo está aqui (
     "projects": "🚀 Proyectos",
     "telegram": "💬 Telegram",
     "social": "📱 Social",
-    "pro": "⭐ ARCKHÉ.PRO"
+    "pro": "⭐ ARCKHÉ AI"
   },
   "hero": {
     "imageAlt": "ARCKHÉ AI — Aprende. Practica. Evoluciona. El ecosistema para dominar la IA en la práctica.",
@@ -461,10 +461,10 @@ Se, ao executar a Task 3, aparecer um texto visível em PT que nêo está aqui (
     "liberalAlt": "Profesional Independiente Experimentado con IA",
     "gestorAlt": "Gestor y Líder — lidera mejor con IA"
   },
-  "proBanner": { "alt": "ARCKHÉ.PRO — La plataforma para quienes quieren usar la IA para crecer en la práctica" },
+  "proBanner": { "alt": "ARCKHÉ AI — La plataforma para quienes quieren usar la IA para crecer en la práctica" },
   "trails": {
-    "title": "Rutas de Aprendizaje de ARCKHÉ.PRO",
-    "subtitle": "Elige tu camino y avanza con foco — el contenido completo de cada ruta está en ARCKHÉ.PRO"
+    "title": "Rutas de Aprendizaje de ARCKHÉ AI",
+    "subtitle": "Elige tu camino y avanza con foco — el contenido completo de cada ruta está en ARCKHÉ AI"
   },
   "projects": {
     "title": "Proyectos",
@@ -720,7 +720,7 @@ export function buildHomeJsonLd(locale: Locale) {
     areaServed: { '@type': 'Country', name: 'Brasil' },
     sameAs: OFFICIAL_PROFILES,
     subOrganization: [
-      { '@type': 'Organization', name: 'ARCKHÉ.pro', url: 'https://ARCKHÉ.pro/' },
+      { '@type': 'Organization', name: 'ARCKHÉ AI', url: 'https://ARCKHÉ AI/' },
       { '@type': 'Organization', name: 'ARCKHÉ.VIP', url: 'https://ARCKHÉ.vip/' },
     ],
     hasOfferCatalog: {
@@ -954,11 +954,11 @@ Mapa linha → chave (linhas de referência do arquivo em 2026-09-14; localizar 
 | Texto atual | Substituir por |
 |---|---|
 | `<span>Participe da Comunidade</span>` | `<span>{t.header.communityBadge}</span>` |
-| `<span>Assine o ARCKHÉ.PRO</span>` | `<span>{t.header.proBadge}</span>` |
+| `<span>Assine o ARCKHÉ AI</span>` | `<span>{t.header.proBadge}</span>` |
 | `<h1 className="logo">ARCKHÉ AI Portal ARCKHÉ</h1>` | `<h1 className="logo">{t.header.logo}</h1>` |
 | `<p className="tagline">Acesso centralizado…</p>` | `<p className="tagline">{t.header.tagline}</p>` |
 | `title="acessos"` / `"visitantes únicos"` / `"logados"` | `title={t.header.chipVisits}` / `{t.header.chipUnique}` / `{t.header.chipLogged}` |
-| `🔍 Buscas` … `⭐ ARCKHÉ.PRO` (8 links da section-nav) | `{t.nav.search}`, `{t.nav.beginners}`, `{t.nav.courses}`, `{t.nav.trails}`, `{t.nav.projects}`, `{t.nav.telegram}`, `{t.nav.social}`, `{t.nav.pro}` |
+| `🔍 Buscas` … `⭐ ARCKHÉ AI` (8 links da section-nav) | `{t.nav.search}`, `{t.nav.beginners}`, `{t.nav.courses}`, `{t.nav.trails}`, `{t.nav.projects}`, `{t.nav.telegram}`, `{t.nav.social}`, `{t.nav.pro}` |
 
 Os `label` passados ao `trackClick(...)` **nêo mudam** (sêo chaves de analytics, ficam em PT).
 
@@ -1022,9 +1022,9 @@ Os `<h4>` e `<p>` desses cards (nomes e subtítulos dos cursos) **nêo mudam**.
 | `alt="Empreendedor Estratégico com IA"` | `alt={t.perfis.empreendedorAlt}` |
 | `alt="Profissional Liberal Experiente com IA"` | `alt={t.perfis.liberalAlt}` |
 | `alt="Gestor e Líder — …"` | `alt={t.perfis.gestorAlt}` |
-| `alt="ARCKHÉ.PRO — A plataforma…"` | `alt={t.proBanner.alt}` |
+| `alt="ARCKHÉ AI — A plataforma…"` | `alt={t.proBanner.alt}` |
 | `alt="ARCKHÉ AI"` (hero-banner ARCKHÉc2.jpg) | `alt={t.banners.clubAlt}` |
-| `<h3>Trilhas de Aprendizado do ARCKHÉ.PRO</h3>` | `<h3>{t.trails.title}</h3>` |
+| `<h3>Trilhas de Aprendizado do ARCKHÉ AI</h3>` | `<h3>{t.trails.title}</h3>` |
 | `<p>Escolha seu caminho…</p>` | `<p>{t.trails.subtitle}</p>` |
 | `<h3>Projetos</h3>` | `<h3>{t.projects.title}</h3>` |
 | `<p>Projetos desenvolvidos pela ARCKHÉ…</p>` | `<p>{t.projects.subtitle}</p>` |
@@ -1041,7 +1041,7 @@ Os `<h4>` e `<p>` desses cards (nomes e subtítulos dos cursos) **nêo mudam**.
 | `<p>Siga-nos nas principais plataformas</p>` | `<p>{t.social.subtitle}</p>` |
 | `<p>&copy; 2025 Portal ARCKHÉ. Todos os direitos reservados.</p>` | `<p>{t.footer.copyright}</p>` |
 
-Os títulos das oito trilhas na grade `#trilhas` (ex.: "Trilha Profissional com IA"), os nomes dos grupos Telegram, os handles sociais e o botêo da seçêo Projetos que aponta para o `ARCKHÉ.pro` ficam como estêo. Se o botêo de Projetos tiver texto PT visível, criar a chave `projects.ctaButton` nos três JSON e usar.
+Os títulos das oito trilhas na grade `#trilhas` (ex.: "Trilha Profissional com IA"), os nomes dos grupos Telegram, os handles sociais e o botêo da seçêo Projetos que aponta para o `ARCKHÉ AI` ficam como estêo. Se o botêo de Projetos tiver texto PT visível, criar a chave `projects.ctaButton` nos três JSON e usar.
 
 - [ ] **Step 7: Varredura final por texto PT fora dos blocos `SHOW_DETALHES`**
 

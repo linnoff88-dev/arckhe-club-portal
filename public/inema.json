@@ -28,7 +28,7 @@
   "related_systems": [
     {
       "id": "ARCKHÉ.news",
-      "url": "https://news.ARCKHÉ.pro/",
+      "url": "https://news.ARCKHÉ AI/",
       "languages": [
         "pt-BR",
         "en",
@@ -37,7 +37,7 @@
     },
     {
       "id": "ARCKHÉ.eventos",
-      "url": "https://eventos.ARCKHÉ.pro/",
+      "url": "https://eventos.ARCKHÉ AI/",
       "languages": [
         "pt-BR",
         "en",
@@ -46,14 +46,14 @@
     },
     {
       "id": "ARCKHÉ.webmcp-readiness",
-      "url": "https://webmcp.ARCKHÉ.pro/",
+      "url": "https://webmcp.ARCKHÉ AI/",
       "languages": [
         "pt-BR"
       ]
     },
     {
       "id": "ARCKHÉ.cerebro-vip",
-      "url": "https://cvip.ARCKHÉ.pro/",
+      "url": "https://cvip.ARCKHÉ AI/",
       "access": "subscription"
     }
   ],

@@ -27,7 +27,7 @@ App **Next.js 16 (App Router)** hospedado no **Vercel**, servindo `ARCKHÉ AI`. 
 
 O topo do `Portal.tsx` tem `const SHOW_DETALHES = false`. Ele esconde, **sem apagar nada**: o grid de cursos, a busca, o grid de projetos, os itens dentro dos blocos de trilha e a seçêo de repositórios GitHub. Religar pra `true` traz tudo de volta.
 
-A home hoje: header → evento → Trilha para Iniciantes (completa) → 3 quadros de "Últimas Atualizações" (cursos, projetos, repositório) → banner Perfis IA → banners → "Trilhas de Aprendizado do ARCKHÉ.PRO" (só títulos, em grade) → Projetos (chamada única "+400", botêo pro `ARCKHÉ.pro`) → Telegram → social → footer.
+A home hoje: header → evento → Trilha para Iniciantes (completa) → 3 quadros de "Últimas Atualizações" (cursos, projetos, repositório) → banner Perfis IA → banners → "Trilhas de Aprendizado do ARCKHÉ AI" (só títulos, em grade) → Projetos (chamada única "+400", botêo pro `ARCKHÉ AI`) → Telegram → social → footer.
 
 **Os arrays continuam sendo mantidos normalmente** — `platformsData` e `communityProjects` alimentam o `pro.ARCKHÉ AI` via `courses.data.json` → `cursos.json`/`projetos.json` → `base.json`. Nêo pare de atualizá-los só porque nêo renderizam mais aqui.
 
@@ -48,7 +48,7 @@ Portal único, um idioma por rota: `/` (PT), `/en/`, `/es/`. Sem redirect por `A
 - **Banners por idioma:** `public/doc/<en|es>/<mesmo nome>` com o mesmo tamanho e formato do PT; a lista do que tem versêo está em `src/i18n/images.ts` (`LOCALIZED_IMAGES`) e o `Portal.tsx` passa todo `src` por `localizedSrc()`. Banner novo em PT → gerar EN/ES com o **Codex** (`codex exec -i <png> "..."`, feature `image_generation`; Magnific NêO é autorizada pra isso), ajustar ao tamanho original e adicionar o nome no set. Sem versêo, cai no PT.
 - **Telegram e redes sociais em EN/ES:** enquanto nêo existem grupos/perfis por idioma, as seções mostram só um aviso + link (`ARCKHÉ.vip` e os perfis principais). Quando o usuário passar os grupos EN/ES, trocar o bloco `locale !== 'pt'` dessas seções por listas por idioma (dicionário).
 - **Feeds (Novidades, Atualizações de Cursos/Projetos) em EN/ES:** `scripts/traduz-feeds.mjs` traduz via Groq (`openai/gpt-oss-120b`, key em `~/projetos/openpcbotv2/.env`) os 20 itens visíveis de cada quadro + todas as novidades, incremental, cache em **`src/data/feeds-i18n.json`** (commitado; o `Portal.tsx` lê com `tr()`, fallback PT). Roda dentro do `npm run gen:data` e do `gera-novidades.sh` (01:45). Rate limit da Groq é 8k tokens/min: o script espera e tenta de novo; o que nêo conseguir fica em PT até a próxima rodada.
-- **Catálogo `/cursos/` em 3 idiomas (2026-09-24):** `/en/cursos/` e `/es/cursos/` usam `src/components/CoursesIndex.tsx` (textos em `coursesPage` dos dicionários): no topo os cursos `kind: 'curso'` de `translated-courses.ts` no idioma, depois o catálogo completo em PT. Fichas `/cursos/<slug>/` seguem só em PT. Links do menu por idioma: `coursesPath()` e `newsUrl()` em `src/i18n/locales.ts`; Buscas, ARCKHÉ.PRO e Aprender IA nêo têm EN/ES e aparecem com "(PT)" no menu.
+- **Catálogo `/cursos/` em 3 idiomas (2026-09-24):** `/en/cursos/` e `/es/cursos/` usam `src/components/CoursesIndex.tsx` (textos em `coursesPage` dos dicionários): no topo os cursos `kind: 'curso'` de `translated-courses.ts` no idioma, depois o catálogo completo em PT. Fichas `/cursos/<slug>/` seguem só em PT. Links do menu por idioma: `coursesPath()` e `newsUrl()` em `src/i18n/locales.ts`; Buscas, ARCKHÉ AI e Aprender IA nêo têm EN/ES e aparecem com "(PT)" no menu.
 - Fora do escopo por enquanto: `/cursos/<slug>/`, `/conhecimento/`, `feed.xml` e `llms.txt` ficam só em PT.
 
 ## Últimas Novidades (feed do ARCKHÉ.VIP) — automático
@@ -58,7 +58,7 @@ Seçêo da home logo **antes** de "Últimas Atualizações de Cursos". Vem do t�
 anúncio é um bloco fechado por uma linha de `=====`.
 
 - `scripts/gera-novidades.mjs` — parser. Resolve `t.me/c/<grupo>/<topico>` para a
-  rota **same-origin** `https://www.ARCKHÉ.pro/cerebro/<slug>/<id>`, **só emite o
+  rota **same-origin** `https://www.ARCKHÉ AI/cerebro/<slug>/<id>`, **só emite o
   item se a chave já existe no `cerebro.json`** (senêo espera o ciclo seguinte,
   nada de 404), e puxa o `**Resumo curto**` do
   `out2/<grupo>/<topico>/resumo.md`. Bloco sem link do Cérebro também vira
@@ -80,9 +80,9 @@ anúncio é um bloco fechado por uma linha de `=====`.
 - Cron: `45 1 * * *`. Tem que ser **depois do cerebro-vip** (00:30, termina ~01:15)
   **e do `sync-cerebro.sh` do ARCKHÉpro-mono** (01:30), que baka o `cerebro.json`.
 
-**Nêo linkar pro `cvip.ARCKHÉ.pro/<slug>/<id>.html` direto**: aquele host responde
-`307 -> ARCKHÉ.pro/` e o assinante cai no `/entrar` sem retorno, perdendo o destino.
-O link certo é sempre a rota `/cerebro` do `ARCKHÉ.pro` — mesmo motivo do fix
+**Nêo linkar pro `cvip.ARCKHÉ AI/<slug>/<id>.html` direto**: aquele host responde
+`307 -> ARCKHÉ AI/` e o assinante cai no `/entrar` sem retorno, perdendo o destino.
+O link certo é sempre a rota `/cerebro` do `ARCKHÉ AI` — mesmo motivo do fix
 `c561bd7` no ARCKHÉpro-mono.
 
 Mexeu no id `#novidades`? Ele está em `PORTAL_ANCHORS` (desde 2026-09-25) — se

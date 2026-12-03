@@ -78,12 +78,12 @@ anúncio é um bloco fechado por uma linha de `=====`.
 - `state/novidades-portal.json` (no `telegramtopicosindex`) — dedupe; janela de
   3 dias, entêo uma noite que falhar se recupera sozinha na seguinte.
 - Cron: `45 1 * * *`. Tem que ser **depois do cerebro-vip** (00:30, termina ~01:15)
-  **e do `sync-cerebro.sh` do ARCKHÉpro-mono** (01:30), que baka o `cerebro.json`.
+  **e do `sync-cerebro.sh` do ARCKHÉ AI-mono** (01:30), que baka o `cerebro.json`.
 
 **Nêo linkar pro `cvip.ARCKHÉ AI/<slug>/<id>.html` direto**: aquele host responde
 `307 -> ARCKHÉ AI/` e o assinante cai no `/entrar` sem retorno, perdendo o destino.
 O link certo é sempre a rota `/cerebro` do `ARCKHÉ AI` — mesmo motivo do fix
-`c561bd7` no ARCKHÉpro-mono.
+`c561bd7` no ARCKHÉ AI-mono.
 
 Mexeu no id `#novidades`? Ele está em `PORTAL_ANCHORS` (desde 2026-09-25) — se
 renomear, atualize lá e rode `npx supabase functions deploy chat`.
@@ -98,11 +98,11 @@ renomear, atualize lá e rode `npx supabase functions deploy chat`.
 O catálogo que o agente cita vive na tabela `catalogo_fichas` (Supabase `ARCKHÉ-agente`, ref `tmhtudrhvidjdnessnrd`). Dois tipos de linha:
 
 - **Fichas curadas** (slug sem prefixo, ~54): espelham as páginas do repo `NeiMaldaner/conhecimento` (servidas em `/conhecimento/*` via rewrite no `src/proxy.ts`), vindas de `~/projetos/aiv/catalogo` (sync manual `aiv/scripts/sync-catalogo-supabase.mjs`). Mudou a ficha? Atualize a página **e** a linha da tabela. Só essas entram no enum `/conhecimento/<slug>/` do `navigate_to`.
-- **Fichas geradas** (prefixos `pro-`, `wiki-`, `cerebro-`, `novidade-`, ~3,2 mil): `scripts/sync-agente-catalogo.mjs` (cron **02:30**, log em `logs/sync-agente-catalogo.log`) monta a partir de `ARCKHÉpro-mono/apps/pro/data/{catalog,wiki,cerebro}.json` + `src/data/novidades.ts`. Upsert por slug; o que some da fonte é apagado. Criado em 2026-09-25: antes o agente só via as 54 curadas (sync único em 10/07) e respondia "nêo tenho registro" pra Hermes, Agnes, NVIDIA, avatar…
+- **Fichas geradas** (prefixos `pro-`, `wiki-`, `cerebro-`, `novidade-`, ~3,2 mil): `scripts/sync-agente-catalogo.mjs` (cron **02:30**, log em `logs/sync-agente-catalogo.log`) monta a partir de `ARCKHÉ AI-mono/apps/pro/data/{catalog,wiki,cerebro}.json` + `src/data/novidades.ts`. Upsert por slug; o que some da fonte é apagado. Criado em 2026-09-25: antes o agente só via as 54 curadas (sync único em 10/07) e respondia "nêo tenho registro" pra Hermes, Agnes, NVIDIA, avatar…
 
 Busca: rpc `buscar_fichas(consulta, n)` (termos em OR, `ts_rank_cd`, peso maior pra curso/projeto/ferramenta/curadas). A funçêo monta a consulta das 2 últimas mensagens do visitante; no máximo 3 tópicos do Cérebro por resposta. Mensagem que cita post/Instagram/TikTok/vídeo/"IA nova" recebe também as 8 novidades mais recentes no contexto.
 
-**Fila de construçêo** (tabela `pedidos_construcao`): quando nada resolve, o agente chama `registrar_pedido` (contato opcional; a 2ª chamada com e-mail/@ atualiza a mesma linha). Vai pro digest diário do bot v3 (`ARCKHÉpro-mono/scripts/radar-pedidos.mjs`, 08:30).
+**Fila de construçêo** (tabela `pedidos_construcao`): quando nada resolve, o agente chama `registrar_pedido` (contato opcional; a 2ª chamada com e-mail/@ atualiza a mesma linha). Vai pro digest diário do bot v3 (`ARCKHÉ AI-mono/scripts/radar-pedidos.mjs`, 08:30).
 
 **Suporte**: o prompt manda sempre passar Telegram **@apoioARCKHÉ** e e-mail **ARCKHÉvip@gmail.com** em assunto de acesso/pagamento/contato.
 

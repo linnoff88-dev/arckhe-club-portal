@@ -221,7 +221,7 @@ html {
 }
 
 /* ARCKHÉ AI Banner Link */
-.ARCKHÉpro-banner {
+.ARCKHÉ AI-banner {
     display: block;
     margin-top: 1.5rem;
     border-radius: 16px;
@@ -231,25 +231,25 @@ html {
     transition: all 0.3s ease;
 }
 
-.ARCKHÉpro-banner:hover {
+.ARCKHÉ AI-banner:hover {
     transform: translateY(-4px);
     box-shadow: var(--shadow-hover);
     border-color: var(--primary-color);
 }
 
-.ARCKHÉpro-banner img {
+.ARCKHÉ AI-banner img {
     width: 100%;
     height: auto;
     display: block;
 }
 
-.ARCKHÉpro-banner--wide {
+.ARCKHÉ AI-banner--wide {
     max-width: 1100px;
     margin-left: auto;
     margin-right: auto;
 }
 
-.ARCKHÉpro-banner-section {
+.ARCKHÉ AI-banner-section {
     background: var(--bg-color);
     padding: 2rem 0;
     border-bottom: 1px solid var(--border-color);

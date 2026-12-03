@@ -43,7 +43,7 @@ export const organizationNode = {
   areaServed: { '@type': 'Country', name: 'Brasil' },
   sameAs: ORG_PROFILES,
   subOrganization: [
-    { '@type': 'Organization', name: 'ARCKHÉ.pro', url: 'https://ARCKHÉ.pro/' },
+    { '@type': 'Organization', name: 'ARCKHÉ AI', url: 'https://ARCKHÉ.pro/' },
     { '@type': 'Organization', name: 'ARCKHÉ.VIP', url: 'https://ARCKHÉ.vip/' },
   ],
   hasOfferCatalog: {

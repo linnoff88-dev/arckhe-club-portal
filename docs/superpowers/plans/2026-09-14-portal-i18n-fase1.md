@@ -171,7 +171,7 @@ Os valores sêo os textos que hoje estêo hardcoded no `Portal.tsx` (linhas 428�
     "imageAlt": "ARCKHÉ AI — Aprenda. Pratique. Evolua. O ecossistema para dominar IA na prática.",
     "caption": "Aprenda. Pratique. Evolua. — uma base sólida de conhecimento em IA, para aplicar no trabalho, nos projetos e na carreira.",
     "title": "Construa uma base sólida de conhecimento em IA.",
-    "body": "O ARCKHÉ Club é um ecossistema de aprendizado prático para quem quer dominar inteligência artificial e aplicar IA no trabalho, nos projetos e na carreira. A ideia central é simples: aprender, praticar e evoluir com IA de forma contínua."
+    "body": "O ARCKHÉ AI é um ecossistema de aprendizado prático para quem quer dominar inteligência artificial e aplicar IA no trabalho, nos projetos e na carreira. A ideia central é simples: aprender, praticar e evoluir com IA de forma contínua."
   },
   "search": {
     "title": "O que você quer aprender hoje?",
@@ -291,7 +291,7 @@ Se, ao executar a Task 3, aparecer um texto visível em PT que nêo está aqui (
     "imageAlt": "ARCKHÉ AI — Learn. Practice. Evolve. The ecosystem for mastering AI in practice.",
     "caption": "Learn. Practice. Evolve. — a solid AI knowledge base to apply at work, in projects and in your career.",
     "title": "Build a solid foundation of AI knowledge.",
-    "body": "ARCKHÉ Club is a hands-on learning ecosystem for people who want to master artificial intelligence and apply it at work, in projects and in their careers. The core idea is simple: learn, practice and evolve with AI continuously."
+    "body": "ARCKHÉ AI is a hands-on learning ecosystem for people who want to master artificial intelligence and apply it at work, in projects and in their careers. The core idea is simple: learn, practice and evolve with AI continuously."
   },
   "search": {
     "title": "What do you want to learn today?",
@@ -409,7 +409,7 @@ Se, ao executar a Task 3, aparecer um texto visível em PT que nêo está aqui (
     "imageAlt": "ARCKHÉ AI — Aprende. Practica. Evoluciona. El ecosistema para dominar la IA en la práctica.",
     "caption": "Aprende. Practica. Evoluciona. — una base sólida de conocimiento en IA para aplicar en el trabajo, en los proyectos y en la carrera.",
     "title": "Construye una base sólida de conocimiento en IA.",
-    "body": "ARCKHÉ Club es un ecosistema de aprendizaje práctico para quienes quieren dominar la inteligencia artificial y aplicarla en el trabajo, en los proyectos y en la carrera. La idea central es simple: aprender, practicar y evolucionar con IA de forma continua."
+    "body": "ARCKHÉ AI es un ecosistema de aprendizaje práctico para quienes quieren dominar la inteligencia artificial y aplicarla en el trabajo, en los proyectos y en la carrera. La idea central es simple: aprender, practicar y evolucionar con IA de forma continua."
   },
   "search": {
     "title": "¿Qué quieres aprender hoy?",
@@ -969,7 +969,7 @@ Os `label` passados ao `trackClick(...)` **nêo mudam** (sêo chaves de analytic
 | `alt="ARCKHÉ AI — Aprenda. Pratique. Evolua. …"` (hero) | `alt={t.hero.imageAlt}` |
 | `<strong>Aprenda. Pratique. Evolua. — uma base sólida…</strong>` | `<strong>{t.hero.caption}</strong>` |
 | `<h2>Construa uma base sólida de conhecimento em IA.</h2>` | `<h2>{t.hero.title}</h2>` |
-| `<p>O ARCKHÉ Club é um ecossistema…</p>` | `<p>{t.hero.body}</p>` |
+| `<p>O ARCKHÉ AI é um ecossistema…</p>` | `<p>{t.hero.body}</p>` |
 | `<h2 id="webmcp-course-search-title">O que você quer aprender hoje?</h2>` | `<h2 id="webmcp-course-search-title">{t.search.title}</h2>` |
 | `<p>Pesquise os cursos públicos…</p>` | `<p>{t.search.body}{locale !== 'pt' && <> {t.search.catalogNote}</>}</p>` |
 | `<label htmlFor="home-course-search">Tema ou objetivo</label>` | `<label htmlFor="home-course-search">{t.search.label}</label>` |

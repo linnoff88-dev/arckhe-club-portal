@@ -1,6 +1,6 @@
 // GERADO POR scripts/gera-novidades.mjs — NêO EDITAR À MêO.
 // Fonte: tópico 306 do grupo ARCKHÉ.VIP no Telegram, todo dia às 01:45.
-// Cada item linka pra rota /cerebro do ARCKHÉ.pro (área do assinante).
+// Cada item linka pra rota /cerebro do ARCKHÉ AI (área do assinante).
 
 export type Novidade = {
   id: string;

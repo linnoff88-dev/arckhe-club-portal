@@ -1,4 +1,4 @@
-[![arckhe-inemaclub-portal — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-inemaclub-portal/)
+[![arckhe-ARCKHÉ AI-portal — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-inemaclub-portal/)
 
 # Portal ARCKHÉ AI
 

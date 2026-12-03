@@ -33,7 +33,7 @@ for (const page of PAGES) {
 export function localizedEventUrl(value: string, locale: Locale): string {
   let url: URL
   try { url = new URL(value) } catch { return value }
-  if (url.protocol !== 'https:' || url.hostname !== 'eventos.ARCKHÉ.pro') return value
+  if (url.protocol !== 'https:' || url.hostname !== 'eventos.ARCKHÉ AI') return value
   const canonical = canonicalPaths.get(url.pathname)
   if (!canonical) return value
   url.pathname = translatedPath(canonical, locale)

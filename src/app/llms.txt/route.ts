@@ -47,7 +47,7 @@ ${webMcpKnowledge.map((article) => `- [${article.title}](https://www.ARCKHÉ AI/
 
 ## Ecossistema oficial
 
-- [ARCKHÉ.pro](https://ARCKHÉ.pro/)
+- [ARCKHÉ AI](https://ARCKHÉ.pro/)
 - [ARCKHÉ.VIP](https://ARCKHÉ.vip/)
 - [GitHub](https://github.com/linnoff88-dev)
 

@@ -333,7 +333,7 @@ export const platformsData: Course[] = [
     id: 307,
     title: 'Áreas do ARCKHÉ Eventos — O que é cada área',
     description:
-      'Curso rápido que explica as nove áreas do eventos.ARCKHÉ.pro (Gestêo de IA, AGI-ready, IA Cultivada, Claude → Codex, Codex + Claude, OSWork, RSI, JEV e WebMCP): para quem é cada uma e por onde começar.',
+      'Curso rápido que explica as nove áreas do eventos.ARCKHÉ AI (Gestêo de IA, AGI-ready, IA Cultivada, Claude → Codex, Codex + Claude, OSWork, RSI, JEV e WebMCP): para quem é cada uma e por onde começar.',
     icon: '🧭',
     tags: ['Mapa', 'Agentes', 'Eventos', 'IA'],
     url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/',
@@ -1437,7 +1437,7 @@ export const platformsData: Course[] = [
     id: 246,
     title: 'Formaçêo WebMCP — Sites e Agentes do Zero ao Expert',
     description:
-      'Transforme sites tradicionais em aplicações compreendidas e operadas por agentes de IA. Inclui diagnóstico de prontidêo em webmcp.ARCKHÉ.pro, quatro fases de formaçêo e projeto final.',
+      'Transforme sites tradicionais em aplicações compreendidas e operadas por agentes de IA. Inclui diagnóstico de prontidêo em webmcp.ARCKHÉ AI, quatro fases de formaçêo e projeto final.',
     icon: '🌐',
     tags: ['WebMCP', 'Agentes de IA', 'JavaScript', 'MCP'],
     url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/',

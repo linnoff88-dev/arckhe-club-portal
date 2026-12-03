@@ -220,7 +220,7 @@ html {
     object-fit: cover;
 }
 
-/* ARCKHÉ.PRO Banner Link */
+/* ARCKHÉ AI Banner Link */
 .ARCKHÉpro-banner {
     display: block;
     margin-top: 1.5rem;
@@ -469,7 +469,7 @@ html {
     gap: 1.5rem;
 }
 
-/* Banner NEWS.ARCKHÉ.pro acima da imagem do hero */
+/* Banner NEWS.ARCKHÉ AI acima da imagem do hero */
 .news-banner {
     display: flex;
     align-items: center;
@@ -1880,7 +1880,7 @@ html {
 
 /* ===== Últimas Novidades (feed do ARCKHÉ.VIP) ===== */
 /* Reusa .updates-section/.update-item; o item é um botêo que abre o parágrafo
-   resumido inline e só entêo oferece o link pro cvip.ARCKHÉ.pro. */
+   resumido inline e só entêo oferece o link pro cvip.ARCKHÉ AI. */
 .novidade {
     border-bottom: 1px solid var(--border-color);
 }

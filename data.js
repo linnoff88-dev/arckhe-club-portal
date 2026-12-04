@@ -258,10 +258,10 @@ const platformsData = [
     },
     {
         id: 99,
-        title: "Prompt Director - Imagens e CARCKHÉ com IA",
+        title: "Prompt Director - Imagens e Cinema com IA",
         description: "Domine a linguagem por trás de imagens e vídeos gerados por IA. Gramática fotográfica, Midjourney, Sora 2, Veo 3, Runway Gen-4, Flux, Seedance, Kling, Nano Banana. 4 trilhas: Fundamentos, Técnicas, Avançado e Biblioteca. 19 módulos, 114 tópicos, +80 prompts prontos.",
         icon: "🎬",
-        tags: ["Prompt", "CARCKHÉ", "Imagens", "Vídeo", "Midjourney", "Sora", "IA"],
+        tags: ["Prompt", "Cinema", "Imagens", "Vídeo", "Midjourney", "Sora", "IA"],
         url: "https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/"
     },
     {
@@ -635,9 +635,9 @@ const platformsData = [
     {
         id: 61,
         title: "FPFilm - Crie Filmes com IA",
-        description: "Criacao cARCKHÉtografica com Freepik Spaces. Do roteiro ao export final usando workflows visuais baseados em nodes. 6 trilhas, 34 modulos, 200+ topicos. Cobre fundamentos de cARCKHÉ, camera, producao e projeto completo.",
+        description: "Criacao cinematografica com Freepik Spaces. Do roteiro ao export final usando workflows visuais baseados em nodes. 6 trilhas, 34 modulos, 200+ topicos. Cobre fundamentos de cinema, camera, producao e projeto completo.",
         icon: "🎬",
-        tags: ["Freepik", "CARCKHÉ", "IA", "Video", "Filmes", "Producao"],
+        tags: ["Freepik", "Cinema", "IA", "Video", "Filmes", "Producao"],
         url: "https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/"
     },
     {
@@ -835,9 +835,9 @@ const platformsData = [
     {
         id: 63,
         title: "Seedance 2.0 Mastery - Video com IA",
-        description: "Curso completo de geracao de video com Seedance 2.0 (ByteDance). 3 trilhas (Iniciante, Aplicado, Tecnico), ~85 aulas. Cobre prompts, cARCKHÉ, storytelling, reverse engineering e pipeline de producao. Audio nativo, faces reais e image references.",
+        description: "Curso completo de geracao de video com Seedance 2.0 (ByteDance). 3 trilhas (Iniciante, Aplicado, Tecnico), ~85 aulas. Cobre prompts, cinema, storytelling, reverse engineering e pipeline de producao. Audio nativo, faces reais e image references.",
         icon: "🎥",
-        tags: ["Seedance", "Video", "IA", "ByteDance", "CARCKHÉ", "Prompts"],
+        tags: ["Seedance", "Video", "IA", "ByteDance", "Cinema", "Prompts"],
         url: "https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/"
     },
     {
@@ -901,7 +901,7 @@ const platformsData = [
         title: "VisionPro - Construção Audiovisual com IA",
         description: "Método Prático de Construção Audiovisual com IA - Crie conteúdo audiovisual profissional usando IA como colaborador criativo.",
         icon: "🎬",
-        tags: ["Audiovisual", "IA", "Filmes", "Curtas", "CARCKHÉ"],
+        tags: ["Audiovisual", "IA", "Filmes", "Curtas", "Cinema"],
         url: "https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-VisionPro"
     },
     {

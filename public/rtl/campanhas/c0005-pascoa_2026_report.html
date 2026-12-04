@@ -1,712 +1,35 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ARCKHÉ — Pesquisa Páscoa 2026</title>
-  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
-  <style>
-    /* ===================== BRAND TOKENS ===================== */
-    :root {
-      --primary:   #0099FF;
-      --primary-glow: rgba(0, 153, 255, 0.25);
-      --accent:    #00FF88;
-      --accent-glow: rgba(0, 255, 136, 0.2);
-      --bg:        #0D0D0D;
-      --surface:   #111827;
-      --card-bg:   rgba(255,255,255,0.04);
-      --card-border: rgba(255,255,255,0.08);
-      --text:      #F0F4FF;
-      --muted:     #8892A4;
-      --danger:    #FF4D6D;
+<!DOCTYPE html> <html lang="pt-BR"> <head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
     }
-
-    /* ===================== SCROLLBAR ===================== */
-    ::-webkit-scrollbar { width: 10px; }
-    ::-webkit-scrollbar-track { background: var(--bg); }
-    ::-webkit-scrollbar-thumb {
-      background: var(--card-bg);
-      border-radius: 6px;
-      border: 2px solid var(--bg);
-    }
-    ::-webkit-scrollbar-thumb:hover { background: var(--primary); }
-
-    /* ===================== BASE ===================== */
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    body {
-      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      min-height: 100vh;
-      overflow-x: hidden;
-    }
-
-    /* ===================== AMBIENT GRADIENT ===================== */
-    body::before {
-      content: '';
-      position: fixed;
-      inset: 0;
-      background:
-        radial-gradient(ellipse 80% 50% at 10% 10%, rgba(0, 153, 255, 0.12) 0%, transparent 60%),
-        radial-gradient(ellipse 60% 40% at 90% 80%, rgba(0, 255, 136, 0.08) 0%, transparent 60%),
-        radial-gradient(ellipse 40% 30% at 50% 50%, rgba(255, 153, 0, 0.04) 0%, transparent 60%);
-      pointer-events: none;
-      z-index: 0;
-    }
-
-    .wrapper {
-      position: relative;
-      z-index: 1;
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 2rem 1.5rem 4rem;
-    }
-
-    /* ===================== HEADER ===================== */
-    header {
-      text-align: center;
-      padding: 3rem 0 2.5rem;
-      border-bottom: 1px solid var(--card-border);
-      margin-bottom: 3rem;
-    }
-
-    .brand-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      background: var(--card-bg);
-      border: 1px solid var(--card-border);
-      border-radius: 999px;
-      padding: 0.4rem 1rem;
-      font-size: 0.75rem;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: 1.5rem;
-    }
-
-    .brand-badge::before {
-      content: '';
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background: var(--accent);
-      box-shadow: 0 0 8px var(--accent);
-    }
-
-    h1 {
-      font-size: clamp(2rem, 5vw, 3.2rem);
-      font-weight: 800;
-      line-height: 1.1;
-      background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
-      -webkit-background-clip: text;
-      background-clip: text;
-      -webkit-text-fill-color: transparent;
-      margin-bottom: 1rem;
-    }
-
-    .subtitle {
-      color: var(--muted);
-      font-size: 1rem;
-      max-width: 600px;
-      margin: 0 auto;
-    }
-
-    .meta-tags {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 0.5rem;
-      margin-top: 1.5rem;
-    }
-
-    .tag {
-      background: var(--card-bg);
-      border: 1px solid var(--card-border);
-      border-radius: 999px;
-      padding: 0.25rem 0.75rem;
-      font-size: 0.8rem;
-      color: var(--muted);
-    }
-
-    /* ===================== KPI STRIP ===================== */
-    .kpi-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-      gap: 1rem;
-      margin-bottom: 3rem;
-    }
-
-    .kpi-card {
-      background: var(--card-bg);
-      border: 1px solid var(--card-border);
-      border-radius: 16px;
-      padding: 1.5rem 1.25rem;
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      text-align: center;
-      transition: border-color 0.2s, box-shadow 0.2s;
-    }
-
-    .kpi-card:hover {
-      border-color: var(--primary);
-      box-shadow: 0 0 24px var(--primary-glow);
-    }
-
-    .kpi-value {
-      font-size: 2rem;
-      font-weight: 800;
-      background: linear-gradient(135deg, var(--primary), var(--accent));
-      -webkit-background-clip: text;
-      background-clip: text;
-      -webkit-text-fill-color: transparent;
-      display: block;
-    }
-
-    .kpi-label {
-      color: var(--muted);
-      font-size: 0.8rem;
-      margin-top: 0.4rem;
-    }
-
-    /* ===================== SECTION ===================== */
-    .section-title {
-      font-size: 1.4rem;
-      font-weight: 700;
-      color: var(--text);
-      margin-bottom: 1.25rem;
-      display: flex;
-      align-items: center;
-      gap: 0.6rem;
-    }
-
-    .section-title .dot {
-      width: 10px;
-      height: 10px;
-      border-radius: 50%;
-      background: var(--primary);
-      box-shadow: 0 0 10px var(--primary);
-      flex-shrink: 0;
-    }
-
-    section {
-      margin-bottom: 3.5rem;
-    }
-
-    /* ===================== GLASS CARD ===================== */
-    .card {
-      background: var(--card-bg);
-      border: 1px solid var(--card-border);
-      border-radius: 20px;
-      padding: 1.75rem;
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      transition: border-color 0.2s, box-shadow 0.2s;
-    }
-
-    .card:hover {
-      border-color: rgba(0, 153, 255, 0.25);
-      box-shadow: 0 4px 30px rgba(0, 153, 255, 0.08);
-    }
-
-    /* ===================== CHARTS ===================== */
-    .chart-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
-      gap: 1.5rem;
-      margin-bottom: 2rem;
-    }
-
-    .chart-card {
-      background: var(--card-bg);
-      border: 1px solid var(--card-border);
-      border-radius: 20px;
-      padding: 1.75rem;
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-    }
-
-    .chart-title {
-      font-size: 0.9rem;
-      font-weight: 600;
-      color: var(--muted);
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      margin-bottom: 1.25rem;
-    }
-
-    canvas {
-      max-height: 280px;
-    }
-
-    /* ===================== TRENDS LIST ===================== */
-    .trend-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 0.75rem;
-    }
-
-    .trend-list li {
-      display: flex;
-      gap: 0.75rem;
-      align-items: flex-start;
-      padding: 1rem 1.25rem;
-      background: var(--card-bg);
-      border: 1px solid var(--card-border);
-      border-radius: 12px;
-      font-size: 0.92rem;
-      line-height: 1.55;
-      transition: border-color 0.2s;
-    }
-
-    .trend-list li:hover {
-      border-color: var(--primary);
-    }
-
-    .trend-list li::before {
-      content: '';
-      flex-shrink: 0;
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background: var(--accent);
-      margin-top: 0.5rem;
-      box-shadow: 0 0 8px var(--accent);
-    }
-
-    /* ===================== HOOKS ===================== */
-    .hook-grid {
-      display: flex;
-      flex-direction: column;
-      gap: 1rem;
-    }
-
-    .hook-card {
-      background: var(--card-bg);
-      border: 1px solid var(--card-border);
-      border-left: 3px solid var(--primary);
-      border-radius: 12px;
-      padding: 1.25rem 1.5rem;
-      font-size: 1rem;
-      font-weight: 600;
-      line-height: 1.5;
-      transition: border-color 0.2s, box-shadow 0.2s;
-    }
-
-    .hook-card:hover {
-      border-color: var(--primary);
-      box-shadow: 0 0 20px var(--primary-glow);
-    }
-
-    .hook-num {
-      font-size: 0.75rem;
-      color: var(--primary);
-      font-weight: 700;
-      letter-spacing: 0.1em;
-      margin-bottom: 0.4rem;
-    }
-
-    /* ===================== ANGLES ===================== */
-    .angle-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 1rem;
-    }
-
-    .angle-card {
-      background: var(--card-bg);
-      border: 1px solid var(--card-border);
-      border-radius: 16px;
-      padding: 1.5rem;
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      transition: border-color 0.2s, box-shadow 0.2s;
-    }
-
-    .angle-card:hover {
-      border-color: var(--accent);
-      box-shadow: 0 0 20px var(--accent-glow);
-    }
-
-    .angle-card h3 {
-      font-size: 0.95rem;
-      font-weight: 700;
-      color: var(--accent);
-      margin-bottom: 0.6rem;
-    }
-
-    .angle-card p {
-      font-size: 0.85rem;
-      color: var(--muted);
-      line-height: 1.6;
-      margin-bottom: 0.75rem;
-    }
-
-    .format-badges {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.4rem;
-    }
-
-    .format-badge {
-      background: rgba(0, 153, 255, 0.1);
-      border: 1px solid rgba(0, 153, 255, 0.2);
-      color: var(--primary);
-      border-radius: 999px;
-      padding: 0.2rem 0.6rem;
-      font-size: 0.75rem;
-    }
-
-    /* ===================== VIDEO CONCEPTS ===================== */
-    .video-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 1.25rem;
-    }
-
-    .video-card {
-      background: var(--card-bg);
-      border: 1px solid var(--card-border);
-      border-radius: 16px;
-      padding: 1.5rem;
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-    }
-
-    .video-card .label {
-      font-size: 0.7rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: var(--primary);
-      margin-bottom: 0.5rem;
-    }
-
-    .video-card h3 {
-      font-size: 1rem;
-      font-weight: 700;
-      margin-bottom: 0.75rem;
-    }
-
-    .video-meta {
-      display: flex;
-      flex-direction: column;
-      gap: 0.4rem;
-      font-size: 0.82rem;
-      color: var(--muted);
-    }
-
-    .video-meta span {
-      display: flex;
-      gap: 0.5rem;
-    }
-
-    .video-meta strong {
-      color: var(--text);
-      min-width: 80px;
-    }
-
-    /* ===================== KEYWORDS ===================== */
-    .keyword-cloud {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-    }
-
-    .keyword-pill {
-      background: var(--card-bg);
-      border: 1px solid var(--card-border);
-      border-radius: 999px;
-      padding: 0.35rem 0.85rem;
-      font-size: 0.82rem;
-      color: var(--text);
-      transition: background 0.2s, border-color 0.2s;
-    }
-
-    .keyword-pill:hover {
-      background: rgba(0, 153, 255, 0.1);
-      border-color: var(--primary);
-      color: var(--primary);
-    }
-
-    /* ===================== FOOTER ===================== */
-    footer {
-      border-top: 1px solid var(--card-border);
-      padding-top: 2rem;
-      text-align: center;
-      color: var(--muted);
-      font-size: 0.8rem;
-    }
-  
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-
-</style>
-</head>
-<body>
-<div class="wrapper">
-
-  <!-- ===== HEADER ===== -->
-  <header>
-    <div class="brand-badge">ARCKHÉ — Inteligência de Mercado</div>
-    <h1>Pesquisa Páscoa 2026</h1>
-    <p class="subtitle">
-      Relatório estratégico de marketing digital para a campanha pascal da ARCKHÉ —
-      carrosseis e Reels para Instagram com tom emocional, festivo e acolhedor.
-    </p>
-    <div class="meta-tags">
-      <span class="tag">c0005-pascoa_2026</span>
-      <span class="tag">28/03/2026</span>
-      <span class="tag">Instagram</span>
-      <span class="tag">Carrossel + Reels</span>
-      <span class="tag">Público: Desenvolvimento Pessoal & IA</span>
-    </div>
-  </header>
-
-  <!-- ===== KPI STRIP ===== -->
-  <div class="kpi-grid">
-    <div class="kpi-card">
-      <span class="kpi-value">R$36,7bi</span>
-      <span class="kpi-label">Setor de chocolates em 2025</span>
-    </div>
-    <div class="kpi-card">
-      <span class="kpi-value">+26%</span>
-      <span class="kpi-label">Crescimento do setor pascal</span>
-    </div>
-    <div class="kpi-card">
-      <span class="kpi-value">+500K</span>
-      <span class="kpi-label">Seguidores ARCKHÉ (todas as redes)</span>
-    </div>
-    <div class="kpi-card">
-      <span class="kpi-value">R$35</span>
-      <span class="kpi-label">ARCKHÉ VIP / mês</span>
-    </div>
-    <div class="kpi-card">
-      <span class="kpi-value">30+</span>
-      <span class="kpi-label">Grupos Telegram especializados</span>
-    </div>
-    <div class="kpi-card">
-      <span class="kpi-value">4</span>
-      <span class="kpi-label">Formatos produzidos na campanha</span>
-    </div>
-  </div>
-
-  <!-- ===== CHARTS ===== -->
-  <section>
-    <h2 class="section-title"><span class="dot"></span>Dados de Mercado</h2>
-    <div class="chart-grid">
-
-      <div class="chart-card">
-        <p class="chart-title">Crescimento do Setor Pascal (R$ bilhões)</p>
-        <canvas id="chartGrowth"></canvas>
-      </div>
-
-      <div class="chart-card">
-        <p class="chart-title">Motivações do Consumidor Pascal 2026</p>
-        <canvas id="chartMotivations"></canvas>
-      </div>
-
-      <div class="chart-card">
-        <p class="chart-title">Ângulos de Campanha — Potencial de Engajamento</p>
-        <canvas id="chartAngles"></canvas>
-      </div>
-
-      <div class="chart-card">
-        <p class="chart-title">Formatos de Conteúdo no Instagram Páscoa 2026</p>
-        <canvas id="chartFormats"></canvas>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ===== TENDÊNCIAS ===== -->
-  <section>
-    <h2 class="section-title"><span class="dot"></span>Tendências do Mercado</h2>
-    <div class="card">
-      <ul class="trend-list">
-        <li>A Páscoa 2026 consolida-se como plataforma estratégica de construção de marca — marcas líderes criam experiências imersivas, não apenas vendem produto</li>
-        <li>O setor de chocolates movimentou R$ 36,7 bilhões em 2025 com crescimento de 26%; colomba pascal cresceu 9,2% em valor (NielsenIQ)</li>
-        <li>Conteúdo pascal no Instagram Reels atingiu altíssimo engajamento orgânico em março/2026 — ovos coloridos, renovação e família lideram</li>
-        <li>Movimento "Páscoa Solidária 2026" explodiu nas redes — comunidades, escolas e empresas engajadas em ações de partilha e doação</li>
-        <li>Ressignificação cultural: marcas inovadoras substituem símbolos tradicionais por elementos nacionais, valorizando brasilidade</li>
-        <li>Campanhas antecipadas ganham vantagem: marcas que ativaram catálogo antes da data reportam maior exposição e conversão</li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- ===== HOOKS ===== -->
-  <section>
-    <h2 class="section-title"><span class="dot"></span>Hooks de Alto Impacto</h2>
-    <div class="hook-grid">
-
-      <div class="hook-card">
-        <div class="hook-num">HOOK 01 — MAIS FORTE</div>
-        "A Páscoa não é só sobre ovos. É sobre quem você quer se tornar depois dela."
-      </div>
-
-      <div class="hook-card">
-        <div class="hook-num">HOOK 02</div>
-        "Cada renascimento começa com uma escolha. A sua começa aqui — de graça."
-      </div>
-
-      <div class="hook-card">
-        <div class="hook-num">HOOK 03</div>
-        "Enquanto o mundo celebra a renovação, o que você está renovando na sua carreira?"
-      </div>
-
-      <div class="hook-card">
-        <div class="hook-num">HOOK 04</div>
-        "Renasça com IA. Novo ciclo, nova versão de você — começa no ARCKHÉ AI."
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ===== ÂNGULOS DE CAMPANHA ===== -->
-  <section>
-    <h2 class="section-title"><span class="dot"></span>Ângulos de Campanha</h2>
-    <div class="angle-grid">
-
-      <div class="angle-card">
-        <h3>A Páscoa do Profissional do Futuro</h3>
-        <p>Conectar o simbolismo do renascimento pascal com a renovação profissional via IA — território completamente inexplorado no mercado de educação tech.</p>
-        <div class="format-badges">
-          <span class="format-badge">Carrossel 3 slides</span>
-          <span class="format-badge">Reel emocional</span>
-        </div>
-      </div>
-
-      <div class="angle-card">
-        <h3>Renasça com IA — Começa Grátis</h3>
-        <p>O presente de Páscoa mais valioso que você pode dar a si mesmo é o acesso gratuito ao ARCKHÉ AI. Novo ciclo começa com novo conhecimento.</p>
-        <div class="format-badges">
-          <span class="format-badge">Carrossel trilha</span>
-          <span class="format-badge">Reel com hook</span>
-        </div>
-      </div>
-
-      <div class="angle-card">
-        <h3>Comunidade que Acolhe e Renova</h3>
-        <p>ARCKHÉ VIP como lar digital para quem quer renascer profissionalmente. +30 grupos especializados, R$ 35/mês — menos que um ovo de Páscoa gourmet.</p>
-        <div class="format-badges">
-          <span class="format-badge">Reel comunidade</span>
-          <span class="format-badge">Stories</span>
-        </div>
-      </div>
-
-      <div class="angle-card">
-        <h3>Doe Conhecimento, Transforme Vidas</h3>
-        <p>Nesta Páscoa, a ARCKHÉ celebra a partilha: dezenas de cursos 100% gratuitos no GitHub. Conhecimento aberto como ato de solidariedade digital.</p>
-        <div class="format-badges">
-          <span class="format-badge">Carrossel temático</span>
-          <span class="format-badge">Stories de impacto</span>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ===== CONCEITOS DE VÍDEO ===== -->
-  <section>
-    <h2 class="section-title"><span class="dot"></span>Conceitos de Vídeo (Reels)</h2>
-    <div class="video-grid">
-
-      <div class="video-card">
-        <div class="label">Reel 01</div>
-        <h3>Renasça em 2026 — O Presente de Páscoa que Muda Carreiras</h3>
-        <div class="video-meta">
-          <span><strong>Hook:</strong> "Essa Páscoa, enquanto o mundo se renova... o que você está renovando na sua carreira?"</span>
-          <span><strong>Arco:</strong> Reflexão → Identificação → Esperança → Ação</span>
-          <span><strong>Visual:</strong> Cenas pascais suaves + aprendizado digital</span>
-          <span><strong>Narração:</strong> Feminina, calorosa, pt-BR</span>
-          <span><strong>Formato:</strong> 1080x1920 | 30-45s</span>
-          <span><strong>CTA:</strong> ARCKHÉ AI</span>
-        </div>
-      </div>
-
-      <div class="video-card">
-        <div class="label">Reel 02</div>
-        <h3>Um Novo Ciclo Começa — Comunidade ARCKHÉ na Páscoa 2026</h3>
-        <div class="video-meta">
-          <span><strong>Hook:</strong> "A Páscoa não é só sobre ovos. É sobre quem você quer se tornar depois dela."</span>
-          <span><strong>Arco:</strong> Simbolismo → Comunidade → Transformação → Pertencimento</span>
-          <span><strong>Visual:</strong> Comunidade vibrante + identidade ARCKHÉ</span>
-          <span><strong>Narração:</strong> Feminina, motivacional, pt-BR</span>
-          <span><strong>Formato:</strong> 1080x1920 | 30-45s</span>
-          <span><strong>CTA:</strong> ARCKHÉ.vip</span>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ===== PALAVRAS-CHAVE ===== -->
-  <section>
-    <h2 class="section-title"><span class="dot"></span>Palavras-chave Prioritárias</h2>
-    <div class="card">
-      <div class="keyword-cloud">
-        <span class="keyword-pill">renovação</span>
-        <span class="keyword-pill">recomeço</span>
-        <span class="keyword-pill">esperança</span>
-        <span class="keyword-pill">comunidade</span>
-        <span class="keyword-pill">transformação</span>
-        <span class="keyword-pill">renascimento</span>
-        <span class="keyword-pill">novo ciclo</span>
-        <span class="keyword-pill">partilha</span>
-        <span class="keyword-pill">solidariedade</span>
-        <span class="keyword-pill">aprendizado</span>
-        <span class="keyword-pill">inteligência artificial</span>
-        <span class="keyword-pill">educação digital</span>
-        <span class="keyword-pill">futuro</span>
-        <span class="keyword-pill">carreira</span>
-        <span class="keyword-pill">gratuito</span>
-        <span class="keyword-pill">Páscoa 2026</span>
-        <span class="keyword-pill">ARCKHÉ</span>
-        <span class="keyword-pill">juntos somos mais fortes</span>
-        <span class="keyword-pill">ARCKHÉ AI</span>
-        <span class="keyword-pill">ARCKHÉ.vip</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== FOOTER ===== -->
-  <footer>
-    <p>ARCKHÉ — Campanha Páscoa 2026 | c0005-pascoa_2026 | 28/03/2026</p>
-    <p style="margin-top: 0.4rem;">Pesquisa realizada via Tavily AI SDK | ATMKT v3.1.1</p>
-  </footer>
-
-</div>
-
-<!-- ===== CHARTS JS ===== -->
-<script>
-  const PRIMARY = '#0099FF';
+  })(); </script> <link rel="icon" href="/capa/favicon.ico" type="image/x-icon"> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <title>ARCKHÉ — Pesquisa Páscoa 2026</title> <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script> <style>:root{--primary:#0099FF;--primary-glow:rgba(0, 153, 255, 0.25);--accent:#00FF88;--accent-glow:rgba(0, 255, 136, 0.2);--bg:#0D0D0D;--surface:#111827;--card-bg:rgba(255,255,255,0.04);--card-border:rgba(255,255,255,0.08);--text:#F0F4FF;--muted:#8892A4;--danger:#FF4D6D}::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:var(--bg)}::-webkit-scrollbar-thumb{background:var(--card-bg);border-radius:6px;border:2px solid var(--bg)}::-webkit-scrollbar-thumb:hover{background:var(--primary)}*,::after,::before{box-sizing:border-box;margin:0;padding:0}body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--text);min-height:100vh;overflow-x:hidden}body::before{content:'';position:fixed;inset:0;background:radial-gradient(ellipse 80% 50% at 10% 10%,rgba(0,153,255,.12) 0,transparent 60%),radial-gradient(ellipse 60% 40% at 90% 80%,rgba(0,255,136,.08) 0,transparent 60%),radial-gradient(ellipse 40% 30% at 50% 50%,rgba(255,153,0,.04) 0,transparent 60%);pointer-events:none;z-index:0}.wrapper{position:relative;z-index:1;max-width:1200px;margin:0 auto;padding:2rem 1.5rem 4rem}header{text-align:center;padding:3rem 0 2.5rem;border-bottom:1px solid var(--card-border);margin-bottom:3rem}.brand-badge{display:inline-flex;align-items:center;gap:.5rem;background:var(--card-bg);border:1px solid var(--card-border);border-radius:999px;padding:.4rem 1rem;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:1.5rem}.brand-badge::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--accent);box-shadow:0 0 8px var(--accent)}h1{font-size:clamp(2rem, 5vw, 3.2rem);font-weight:800;line-height:1.1;background:linear-gradient(135deg,var(--primary) 0,var(--accent) 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:1rem}.subtitle{color:var(--muted);font-size:1rem;max-width:600px;margin:0 auto}.meta-tags{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin-top:1.5rem}.tag{background:var(--card-bg);border:1px solid var(--card-border);border-radius:999px;padding:.25rem .75rem;font-size:.8rem;color:var(--muted)}.kpi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem;margin-bottom:3rem}.kpi-card{background:var(--card-bg);border:1px solid var(--card-border);border-radius:16px;padding:1.5rem 1.25rem;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);text-align:center;transition:border-color .2s,box-shadow .2s}.kpi-card:hover{border-color:var(--primary);box-shadow:0 0 24px var(--primary-glow)}.kpi-value{font-size:2rem;font-weight:800;background:linear-gradient(135deg,var(--primary),var(--accent));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;display:block}.kpi-label{color:var(--muted);font-size:.8rem;margin-top:.4rem}.section-title{font-size:1.4rem;font-weight:700;color:var(--text);margin-bottom:1.25rem;display:flex;align-items:center;gap:.6rem}.section-title .dot{width:10px;height:10px;border-radius:50%;background:var(--primary);box-shadow:0 0 10px var(--primary);flex-shrink:0}section{margin-bottom:3.5rem}.card{background:var(--card-bg);border:1px solid var(--card-border);border-radius:20px;padding:1.75rem;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);transition:border-color .2s,box-shadow .2s}.card:hover{border-color:rgba(0,153,255,.25);box-shadow:0 4px 30px rgba(0,153,255,.08)}.chart-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:1.5rem;margin-bottom:2rem}.chart-card{background:var(--card-bg);border:1px solid var(--card-border);border-radius:20px;padding:1.75rem;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}.chart-title{font-size:.9rem;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin-bottom:1.25rem}canvas{max-height:280px}.trend-list{list-style:none;display:flex;flex-direction:column;gap:.75rem}.trend-list li{display:flex;gap:.75rem;align-items:flex-start;padding:1rem 1.25rem;background:var(--card-bg);border:1px solid var(--card-border);border-radius:12px;font-size:.92rem;line-height:1.55;transition:border-color .2s}.trend-list li:hover{border-color:var(--primary)}.trend-list li::before{content:'';flex-shrink:0;width:6px;height:6px;border-radius:50%;background:var(--accent);margin-top:.5rem;box-shadow:0 0 8px var(--accent)}.hook-grid{display:flex;flex-direction:column;gap:1rem}.hook-card{background:var(--card-bg);border:1px solid var(--card-border);border-left:3px solid var(--primary);border-radius:12px;padding:1.25rem 1.5rem;font-size:1rem;font-weight:600;line-height:1.5;transition:border-color .2s,box-shadow .2s}.hook-card:hover{border-color:var(--primary);box-shadow:0 0 20px var(--primary-glow)}.hook-num{font-size:.75rem;color:var(--primary);font-weight:700;letter-spacing:.1em;margin-bottom:.4rem}.angle-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}.angle-card{background:var(--card-bg);border:1px solid var(--card-border);border-radius:16px;padding:1.5rem;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);transition:border-color .2s,box-shadow .2s}.angle-card:hover{border-color:var(--accent);box-shadow:0 0 20px var(--accent-glow)}.angle-card h3{font-size:.95rem;font-weight:700;color:var(--accent);margin-bottom:.6rem}.angle-card p{font-size:.85rem;color:var(--muted);line-height:1.6;margin-bottom:.75rem}.format-badges{display:flex;flex-wrap:wrap;gap:.4rem}.format-badge{background:rgba(0,153,255,.1);border:1px solid rgba(0,153,255,.2);color:var(--primary);border-radius:999px;padding:.2rem .6rem;font-size:.75rem}.video-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.25rem}.video-card{background:var(--card-bg);border:1px solid var(--card-border);border-radius:16px;padding:1.5rem;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}.video-card .label{font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--primary);margin-bottom:.5rem}.video-card h3{font-size:1rem;font-weight:700;margin-bottom:.75rem}.video-meta{display:flex;flex-direction:column;gap:.4rem;font-size:.82rem;color:var(--muted)}.video-meta span{display:flex;gap:.5rem}.video-meta strong{color:var(--text);min-width:80px}.keyword-cloud{display:flex;flex-wrap:wrap;gap:.5rem}.keyword-pill{background:var(--card-bg);border:1px solid var(--card-border);border-radius:999px;padding:.35rem .85rem;font-size:.82rem;color:var(--text);transition:background .2s,border-color .2s}.keyword-pill:hover{background:rgba(0,153,255,.1);border-color:var(--primary);color:var(--primary)}footer{border-top:1px solid var(--card-border);padding-top:2rem;text-align:center;color:var(--muted);font-size:.8rem}@media (max-width:768px){body{font-size:15px}.container,.maxw,.wrap{padding:0 1rem}h1{font-size:1.8rem}h2{font-size:1.4rem}h3{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.menu,.nav{flex-wrap:wrap}.btn,.cta{width:100%;text-align:center}.banner,.hero{padding:2rem 1rem}table{display:block;overflow-x:auto}pre{font-size:.8rem;overflow-x:auto}img,video{max-width:100%;height:auto}}@media (max-width:480px){body{font-size:14px}h1{font-size:1.5rem}h2{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.btn,.cta{padding:.7rem 1rem}}@media (min-width:1200px){.container,.wrap{max-width:1100px;margin:0 auto}}/* arckhe-reading-controls */html[data-theme=papel] body{background:#F6F1E7;color:#2A2620}html[data-theme=sepia] body{background:#ECE0C9;color:#43331F}html[data-theme=escuro] body{background:#0E0D14;color:#ECE6D9}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-font=serif] body{font-family:var(--serif,Georgia,"Times New Roman",serif)}html[data-font=sans] body{font-family:var(--sans,system-ui,Segoe UI,Roboto,sans-serif)}html[data-line-width="62"],html[data-line-width=estreito] main,html[data-line-width="62"] .wrap,html[data-line-width="62"] .container,html[data-line-width="62"] .content{max-width:54ch;margin-left:auto;margin-right:auto}html[data-line-width="70"],html[data-line-width=largo] main,html[data-line-width="70"] .wrap,html[data-line-width="70"] .container,html[data-line-width="70"] .content{max-width:78ch;margin-left:auto;margin-right:auto}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style> </head> <body> <div class="wrapper"> <header> <div class="brand-badge">ARCKHÉ — Inteligência de Mercado</div> <h1>Pesquisa Páscoa 2026</h1> <p class="subtitle"> Relatório estratégico de marketing digital para a campanha pascal da ARCKHÉ — carrosseis e Reels para Instagram com tom emocional, festivo e acolhedor. </p> <div class="meta-tags"> <span class="tag">c0005-pascoa_2026</span> <span class="tag">28/03/2026</span> <span class="tag">Instagram</span> <span class="tag">Carrossel + Reels</span> <span class="tag">Público: Desenvolvimento Pessoal & IA</span> </div> </header> <div class="kpi-grid"> <div class="kpi-card"> <span class="kpi-value">R$36,7bi</span> <span class="kpi-label">Setor de chocolates em 2025</span> </div> <div class="kpi-card"> <span class="kpi-value">+26%</span> <span class="kpi-label">Crescimento do setor pascal</span> </div> <div class="kpi-card"> <span class="kpi-value">+500K</span> <span class="kpi-label">Seguidores ARCKHÉ (todas as redes)</span> </div> <div class="kpi-card"> <span class="kpi-value">R$35</span> <span class="kpi-label">ARCKHÉ VIP / mês</span> </div> <div class="kpi-card"> <span class="kpi-value">30+</span> <span class="kpi-label">Grupos Telegram especializados</span> </div> <div class="kpi-card"> <span class="kpi-value">4</span> <span class="kpi-label">Formatos produzidos na campanha</span> </div> </div> <section> <h2 class="section-title"><span class="dot"></span>Dados de Mercado</h2> <div class="chart-grid"> <div class="chart-card"> <p class="chart-title">Crescimento do Setor Pascal (R$ bilhões)</p> <canvas id="chartGrowth"></canvas> </div> <div class="chart-card"> <p class="chart-title">Motivações do Consumidor Pascal 2026</p> <canvas id="chartMotivations"></canvas> </div> <div class="chart-card"> <p class="chart-title">Ângulos de Campanha — Potencial de Engajamento</p> <canvas id="chartAngles"></canvas> </div> <div class="chart-card"> <p class="chart-title">Formatos de Conteúdo no Instagram Páscoa 2026</p> <canvas id="chartFormats"></canvas> </div> </div> </section> <section> <h2 class="section-title"><span class="dot"></span>Tendências do Mercado</h2> <div class="card"> <ul class="trend-list"> <li>A Páscoa 2026 consolida-se como plataforma estratégica de construção de marca — marcas líderes criam experiências imersivas, não apenas vendem produto</li> <li>O setor de chocolates movimentou R$ 36,7 bilhões em 2025 com crescimento de 26%; colomba pascal cresceu 9,2% em valor (NielsenIQ)</li> <li>Conteúdo pascal no Instagram Reels atingiu altíssimo engajamento orgânico em março/2026 — ovos coloridos, renovação e família lideram</li> <li>Movimento "Páscoa Solidária 2026" explodiu nas redes — comunidades, escolas e empresas engajadas em ações de partilha e doação</li> <li>Ressignificação cultural: marcas inovadoras substituem símbolos tradicionais por elementos nacionais, valorizando brasilidade</li> <li>Campanhas antecipadas ganham vantagem: marcas que ativaram catálogo antes da data reportam maior exposição e conversão</li> </ul> </div> </section> <section> <h2 class="section-title"><span class="dot"></span>Hooks de Alto Impacto</h2> <div class="hook-grid"> <div class="hook-card"> <div class="hook-num">HOOK 01 — MAIS FORTE</div> "A Páscoa não é só sobre ovos. É sobre quem você quer se tornar depois dela." </div> <div class="hook-card"> <div class="hook-num">HOOK 02</div> "Cada renascimento começa com uma escolha. A sua começa aqui — de graça." </div> <div class="hook-card"> <div class="hook-num">HOOK 03</div> "Enquanto o mundo celebra a renovação, o que você está renovando na sua carreira?" </div> <div class="hook-card"> <div class="hook-num">HOOK 04</div> "Renasça com IA. Novo ciclo, nova versão de você — começa no ARCKHÉ AI." </div> </div> </section> <section> <h2 class="section-title"><span class="dot"></span>Ângulos de Campanha</h2> <div class="angle-grid"> <div class="angle-card"> <h3>A Páscoa do Profissional do Futuro</h3> <p>Conectar o simbolismo do renascimento pascal com a renovação profissional via IA — território completamente inexplorado no mercado de educação tech.</p> <div class="format-badges"> <span class="format-badge">Carrossel 3 slides</span> <span class="format-badge">Reel emocional</span> </div> </div> <div class="angle-card"> <h3>Renasça com IA — Começa Grátis</h3> <p>O presente de Páscoa mais valioso que você pode dar a si mesmo é o acesso gratuito ao ARCKHÉ AI. Novo ciclo começa com novo conhecimento.</p> <div class="format-badges"> <span class="format-badge">Carrossel trilha</span> <span class="format-badge">Reel com hook</span> </div> </div> <div class="angle-card"> <h3>Comunidade que Acolhe e Renova</h3> <p>ARCKHÉ VIP como lar digital para quem quer renascer profissionalmente. +30 grupos especializados, R$ 35/mês — menos que um ovo de Páscoa gourmet.</p> <div class="format-badges"> <span class="format-badge">Reel comunidade</span> <span class="format-badge">Stories</span> </div> </div> <div class="angle-card"> <h3>Doe Conhecimento, Transforme Vidas</h3> <p>Nesta Páscoa, a ARCKHÉ celebra a partilha: dezenas de cursos 100% gratuitos no GitHub. Conhecimento aberto como ato de solidariedade digital.</p> <div class="format-badges"> <span class="format-badge">Carrossel temático</span> <span class="format-badge">Stories de impacto</span> </div> </div> </div> </section> <section> <h2 class="section-title"><span class="dot"></span>Conceitos de Vídeo (Reels)</h2> <div class="video-grid"> <div class="video-card"> <div class="label">Reel 01</div> <h3>Renasça em 2026 — O Presente de Páscoa que Muda Carreiras</h3> <div class="video-meta"> <span><strong>Hook:</strong> "Essa Páscoa, enquanto o mundo se renova... o que você está renovando na sua carreira?"</span> <span><strong>Arco:</strong> Reflexão → Identificação → Esperança → Ação</span> <span><strong>Visual:</strong> Cenas pascais suaves + aprendizado digital</span> <span><strong>Narração:</strong> Feminina, calorosa, pt-BR</span> <span><strong>Formato:</strong> 1080x1920 | 30-45s</span> <span><strong>CTA:</strong> ARCKHÉ AI</span> </div> </div> <div class="video-card"> <div class="label">Reel 02</div> <h3>Um Novo Ciclo Começa — Comunidade ARCKHÉ na Páscoa 2026</h3> <div class="video-meta"> <span><strong>Hook:</strong> "A Páscoa não é só sobre ovos. É sobre quem você quer se tornar depois dela."</span> <span><strong>Arco:</strong> Simbolismo → Comunidade → Transformação → Pertencimento</span> <span><strong>Visual:</strong> Comunidade vibrante + identidade ARCKHÉ</span> <span><strong>Narração:</strong> Feminina, motivacional, pt-BR</span> <span><strong>Formato:</strong> 1080x1920 | 30-45s</span> <span><strong>CTA:</strong> ARCKHÉ.vip</span> </div> </div> </div> </section> <section> <h2 class="section-title"><span class="dot"></span>Palavras-chave Prioritárias</h2> <div class="card"> <div class="keyword-cloud"> <span class="keyword-pill">renovação</span> <span class="keyword-pill">recomeço</span> <span class="keyword-pill">esperança</span> <span class="keyword-pill">comunidade</span> <span class="keyword-pill">transformação</span> <span class="keyword-pill">renascimento</span> <span class="keyword-pill">novo ciclo</span> <span class="keyword-pill">partilha</span> <span class="keyword-pill">solidariedade</span> <span class="keyword-pill">aprendizado</span> <span class="keyword-pill">inteligência artificial</span> <span class="keyword-pill">educação digital</span> <span class="keyword-pill">futuro</span> <span class="keyword-pill">carreira</span> <span class="keyword-pill">gratuito</span> <span class="keyword-pill">Páscoa 2026</span> <span class="keyword-pill">ARCKHÉ</span> <span class="keyword-pill">juntos somos mais fortes</span> <span class="keyword-pill">Arckhé</span> <span class="keyword-pill">ARCKHÉ.vip</span> </div> </div> </section> <footer> <p>ARCKHÉ — Campanha Páscoa 2026 | c0005-pascoa_2026 | 28/03/2026</p> <p style="margin-top:.4rem">Pesquisa realizada via Tavily AI SDK | ATMKT v3.1.1</p> </footer> </div> <script> const PRIMARY = '#0099FF';
   const ACCENT  = '#00FF88';
   const MUTED   = '#8892A4';
   const SURFACE = 'rgba(255,255,255,0.04)';
@@ -852,8 +175,45 @@
         y: { grid: { display: false } }
       }
     }
-  });
-</script>
-
-</body>
-</html>
+  }); </script> <script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
+    });
+    apply();
+  } catch (err) {}
+})(); </script>
+</body> </html> 

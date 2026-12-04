@@ -18,7 +18,7 @@ export const novidadesData: Novidade[] = [
     "titulo": "Estou recuperando um portal q eu criei em 2000,  em 2014 abandonei pq tinha vendido minha empresa mas recuperei mais de 11 milhoes de fotos, 160 mil materia etc,  aos poucos estou fazendo ele voltar",
     "resumo": "",
     "grupo": "ARCKHÉ.VIP",
-    "url": "https://eai.ARCKHÉ AI/cARCKHÉ/"
+    "url": "https://eai.ARCKHÉ AI/cinema/"
   },
   {
     "id": "vip/2026-09-28/A corrida da IA está saindo do “melhor modelo” e indo para q",

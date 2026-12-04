@@ -114,7 +114,7 @@ export const projectUpdatesData: Update[] = [
   { date: '2026-08-17', title: 'recursos de vídeo — Catálogo ampliado: 44 projetos em 7 caminhos, agora com categoria de Imagem', type: 'atualizado', url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/' },
   { date: '2026-08-16', title: 'bench-studio-public — Estúdio criativo local: 37 rotas de imagem e vídeo, prompt editável antes de gastar e custo registrado', type: 'novo', url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/guia/' },
   { date: '2026-08-13', title: 'audit-ablacaocc — Auditoria de ablação do seu Claude Code: o que na config ainda paga o próprio custo', type: 'novo', url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/guia/' },
-  { date: '2026-08-13', title: 'videoanima — História em filme vertical narrado: decupagem cARCKHÉtográfica, keyframes A/B e provedores trocáveis', type: 'novo', url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/guia/' },
+  { date: '2026-08-13', title: 'videoanima — História em filme vertical narrado: decupagem cinematográfica, keyframes A/B e provedores trocáveis', type: 'novo', url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/guia/' },
   { date: '2026-08-13', title: 'cf-dns — DNS do Cloudflare pela linha de comando: um arquivo Python, zero dependências', type: 'novo', url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/guia/' },
   { date: '2026-08-08', title: 'portaflow — Vendedor IA de portas no WhatsApp: orçamento calculado no catálogo, nunca inventado pelo modelo', type: 'novo', url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/guia/' },
   { date: '2026-08-06', title: 'n8n-maker — Sete skills que tornam o Claude Code especialista em workflows do n8n', type: 'novo', url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/guia/' },
@@ -132,7 +132,7 @@ export const projectUpdatesData: Update[] = [
   { date: '2026-07-30', title: 'skillmanager3x — 3 skills de gestão de sessão do Claude Code (handoff, statusline, memory-audit)', type: 'novo', url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/guia/' },
   { date: '2026-07-28', title: 'zocomputer-dicas — Acessar o Zo Computer via SSH (túnel TCP + scripts prontos)', type: 'novo', url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/guia/' },
   { date: '2026-07-28', title: 'Virtual Staging Video — de uma foto de interior ao vídeo de reforma', type: 'novo', url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/guia/' },
-  { date: '2026-07-27', title: 'Scroll-Film Studio — Sites cARCKHÉtográficos guiados pelo scroll', type: 'novo', url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/guia/' },
+  { date: '2026-07-27', title: 'Scroll-Film Studio — Sites cinematográficos guiados pelo scroll', type: 'novo', url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/guia/' },
   { date: '2026-07-27', title: 'Kimi Code — Claude Code rodando em Kimi K3 via OpenRouter (~1/3 do custo)', type: 'novo', url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/guia/' },
   { date: '2026-07-27', title: 'iccmonit v2 — Monitor seguro de sessões Claude Code', type: 'novo', url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/' },
   { date: '2026-07-27', title: 'Personal Benchmark - compare modelos com o seu próprio trabalho no Claude Code', type: 'novo', url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/guia/' },
@@ -306,7 +306,7 @@ export const platformsData: Course[] = [
     id: 184,
     title: 'AI Filmmaking — Parte 1',
     description:
-      'Pensar como diretor antes de gerar. Caderno editorial de estudo sobre filmmaking com IA — pré-produção, linguagem cARCKHÉtográfica e visão de diretor.',
+      'Pensar como diretor antes de gerar. Caderno editorial de estudo sobre filmmaking com IA — pré-produção, linguagem cinematográfica e visão de diretor.',
     icon: '🎬',
     tags: ['Filmmaking', 'IA', 'Vídeo', 'Direção', 'Pré-produção'],
     url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/',
@@ -417,7 +417,7 @@ export const platformsData: Course[] = [
   },
   {
     id: 293,
-    title: "Estilos e CARCKHÉ: Seedance + Higgsfield v6.2",
+    title: "Estilos e Cinema: Seedance + Higgsfield v6.2",
     description: "Compare duas linguagens visuais, organize referências e produza uma sequência curta com decisões de câmera verificáveis.",
     icon: "🎬",
     tags: ["Vídeo", "IA", "Seedance", "Higgsfield", "Intermediário"],
@@ -646,9 +646,9 @@ export const platformsData: Course[] = [
     id: 140,
     title: 'AI FILMMAKING — Do Conceito ao Filme Final',
     description:
-      'Curso completo de filmmaking com IA: pense como diretor, não como usuário de prompt. 7 trilhas, 31 módulos — linguagem e lógica de câmera, roteiro→storyboard→frames, direção e diálogo, composição/iluminação/profundidade, geração de vídeo (Seedance, Kling, Luma, Runway), YAML, efeitos visuais, edição e narrativa visual. Com exemplos cARCKHÉtográficos e prompts reais.',
+      'Curso completo de filmmaking com IA: pense como diretor, não como usuário de prompt. 7 trilhas, 31 módulos — linguagem e lógica de câmera, roteiro→storyboard→frames, direção e diálogo, composição/iluminação/profundidade, geração de vídeo (Seedance, Kling, Luma, Runway), YAML, efeitos visuais, edição e narrativa visual. Com exemplos cinematográficos e prompts reais.',
     icon: '🎬',
-    tags: ['Filmmaking', 'Vídeo IA', 'CARCKHÉ', 'Seedance', 'Kling', 'Runway', 'IA'],
+    tags: ['Filmmaking', 'Vídeo IA', 'Cinema', 'Seedance', 'Kling', 'Runway', 'IA'],
     url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/',
   },
   {
@@ -1176,7 +1176,7 @@ export const platformsData: Course[] = [
     id: 147,
     title: 'Diretor de Animação — Imagens + Narração viram Filme',
     description:
-      'Skill de direção cARCKHÉtográfica para Claude Code: analisa cada imagem com visão, decide câmera, cortes, transições, música e SFX seguindo gramática de cARCKHÉ, e renderiza determinístico via pixflow — sem IA generativa de vídeo.',
+      'Skill de direção cinematográfica para Claude Code: analisa cada imagem com visão, decide câmera, cortes, transições, música e SFX seguindo gramática de cinema, e renderiza determinístico via pixflow — sem IA generativa de vídeo.',
     icon: '🎬',
     tags: ['IA', 'Vídeo', 'Claude Code', 'Skill'],
     url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/',
@@ -1399,11 +1399,11 @@ export const platformsData: Course[] = [
   },
   {
     id: 219,
-    title: 'Formação CARCKHÉ com IA',
+    title: 'Formação Cinema com IA',
     description:
-      'Do primeiro quadro ao filme final: crie imagens com cara de cARCKHÉ e monte um mini-filme de 30-60s com IA, sem base técnica nenhuma. 9 cursos, 58 aulas — fundamentos, laboratório de imagem (Nano Banana e Midjourney), olhar de diretor, pipeline e câmera, ação e performance, do roteiro ao filme, e central de recursos.',
+      'Do primeiro quadro ao filme final: crie imagens com cara de cinema e monte um mini-filme de 30-60s com IA, sem base técnica nenhuma. 9 cursos, 58 aulas — fundamentos, laboratório de imagem (Nano Banana e Midjourney), olhar de diretor, pipeline e câmera, ação e performance, do roteiro ao filme, e central de recursos.',
     icon: '🎬',
-    tags: ['Vídeo', 'CARCKHÉ', 'IA', 'Imagem'],
+    tags: ['Vídeo', 'Cinema', 'IA', 'Imagem'],
     url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/',
   },
   {
@@ -1482,9 +1482,9 @@ export const platformsData: Course[] = [
     id: 61,
     title: 'FPFilm - Crie Filmes com IA',
     description:
-      'Criacao cARCKHÉtografica com Freepik Spaces. Do roteiro ao export final usando workflows visuais baseados em nodes. 6 trilhas, 34 modulos, 200+ topicos. Cobre fundamentos de cARCKHÉ, camera, producao e projeto completo.',
+      'Criacao cinematografica com Freepik Spaces. Do roteiro ao export final usando workflows visuais baseados em nodes. 6 trilhas, 34 modulos, 200+ topicos. Cobre fundamentos de cinema, camera, producao e projeto completo.',
     icon: '🎬',
-    tags: ['Freepik', 'CARCKHÉ', 'IA', 'Video', 'Filmes', 'Producao'],
+    tags: ['Freepik', 'Cinema', 'IA', 'Video', 'Filmes', 'Producao'],
     url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/',
   },
   {
@@ -2167,7 +2167,7 @@ export const platformsData: Course[] = [
     id: 144,
     title: 'PixFlow — Imagens estáticas viram filme',
     description:
-      'Recria a qualidade do pixflow.net em código aberto: transforma imagens estáticas em vídeos cARCKHÉtográficos (parallax 2.5D real, grain, color grade, vinheta, aberração, bloom, câmera e transições) de forma determinística — sem geradores de vídeo por IA. Skill pixflow-motion: movie spec YAML → Depth-Anything → WebGL/GLSL → Remotion → FFmpeg → MP4. Tudo local.',
+      'Recria a qualidade do pixflow.net em código aberto: transforma imagens estáticas em vídeos cinematográficos (parallax 2.5D real, grain, color grade, vinheta, aberração, bloom, câmera e transições) de forma determinística — sem geradores de vídeo por IA. Skill pixflow-motion: movie spec YAML → Depth-Anything → WebGL/GLSL → Remotion → FFmpeg → MP4. Tudo local.',
     icon: '🪄',
     tags: ['Vídeo', 'Parallax', 'Remotion', 'WebGL', 'Código Aberto', 'Skill'],
     url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/',
@@ -2282,11 +2282,11 @@ export const platformsData: Course[] = [
   },
   {
     id: 99,
-    title: 'Prompt Director - Imagens e CARCKHÉ com IA',
+    title: 'Prompt Director - Imagens e Cinema com IA',
     description:
       'Direção de arte com IA. Midjourney, Sora 2, Veo 3, Runway Gen-4, Flux, Seedance, Kling. 4 trilhas, 19 módulos, 114 tópicos, +80 prompts prontos.',
     icon: '🎬',
-    tags: ['Prompt', 'CARCKHÉ', 'Imagens', 'Vídeo', 'Midjourney', 'Sora', 'IA'],
+    tags: ['Prompt', 'Cinema', 'Imagens', 'Vídeo', 'Midjourney', 'Sora', 'IA'],
     url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/',
   },
   {
@@ -2388,9 +2388,9 @@ export const platformsData: Course[] = [
     id: 63,
     title: 'Seedance 2.0 Mastery - Video com IA',
     description:
-      'Curso completo de geracao de video com Seedance 2.0 (ByteDance). 3 trilhas (Iniciante, Aplicado, Tecnico), ~85 aulas. Cobre prompts, cARCKHÉ, storytelling, reverse engineering e pipeline de producao. Audio nativo, faces reais e image references.',
+      'Curso completo de geracao de video com Seedance 2.0 (ByteDance). 3 trilhas (Iniciante, Aplicado, Tecnico), ~85 aulas. Cobre prompts, cinema, storytelling, reverse engineering e pipeline de producao. Audio nativo, faces reais e image references.',
     icon: '🎥',
-    tags: ['Seedance', 'Video', 'IA', 'ByteDance', 'CARCKHÉ', 'Prompts'],
+    tags: ['Seedance', 'Video', 'IA', 'ByteDance', 'Cinema', 'Prompts'],
     url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/',
   },
   {
@@ -2728,7 +2728,7 @@ export const platformsData: Course[] = [
     id: 143,
     title: 'videoprodutor — O Produtor de Vídeo Profissional',
     description:
-      'Skill (Claude Code) que orquestra link/fonte → plano + execução de um vídeo profissional (propaganda ou explicativo), ponta a ponta. Coordena as peças que já existem (plano, direção, imagem, voz, render) numa linha de montagem única, em 3 camadas (cARCKHÉ + texto cinético + ilustração). Saída 16:9 e 9:16, dark premium, tudo local; imagem flux2-klein com fallback SVG automático.',
+      'Skill (Claude Code) que orquestra link/fonte → plano + execução de um vídeo profissional (propaganda ou explicativo), ponta a ponta. Coordena as peças que já existem (plano, direção, imagem, voz, render) numa linha de montagem única, em 3 camadas (cinema + texto cinético + ilustração). Saída 16:9 e 9:16, dark premium, tudo local; imagem flux2-klein com fallback SVG automático.',
     icon: '🏭',
     tags: ['Vídeo', 'Orquestrador', 'Render', 'HyperFrames', 'IA', 'Skill'],
     url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/guia/',
@@ -2757,7 +2757,7 @@ export const platformsData: Course[] = [
     description:
       'Método Prático de Construção Audiovisual com IA - Crie conteúdo audiovisual profissional usando IA como colaborador criativo.',
     icon: '🎬',
-    tags: ['Audiovisual', 'IA', 'Filmes', 'Curtas', 'CARCKHÉ'],
+    tags: ['Audiovisual', 'IA', 'Filmes', 'Curtas', 'Cinema'],
     url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-VisionPro',
   },
   {
@@ -2881,7 +2881,7 @@ export const platformsData: Course[] = [
   },
   {
     id: 237,
-    title: "Sites 3D e CARCKHÉtográficos — Curso Completo",
+    title: "Sites 3D e Cinematográficos — Curso Completo",
     description: "Curso completo com 5 trilhas: skill-scroll, prompts para sites, guia de prompting, prompts para espetáculos e Seedance.",
     icon: "🎬",
     tags: ["Curso", "IA", "2026"],
@@ -2944,7 +2944,7 @@ export const platformsData: Course[] = [
     id: 244,
     title: 'Fabrica de Videos e Anuncios com IA',
     description:
-      'CARCKHÉ com Seedance, prompts de UGC que convertem e sistemas de video ponta a ponta. Tres trilhas, do primeiro plano ate o anuncio publicado.',
+      'Cinema com Seedance, prompts de UGC que convertem e sistemas de video ponta a ponta. Tres trilhas, do primeiro plano ate o anuncio publicado.',
     icon: '🎬',
     tags: ['Vídeo', 'Anúncios', 'Seedance', 'IA'],
     url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/',
@@ -2976,7 +2976,7 @@ export const updatesData: Update[] = [
   { date: '2026-09-25', title: "Visual DNA: Direção de Arte e Branding com IA v6.2", type: 'novo', url: "https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/" },
   { date: '2026-09-25', title: "CapCut para Criadores de Vídeo IA v6.2", type: 'novo', url: "https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/" },
   { date: '2026-09-25', title: "Áudio que Vende: Voz, Música e Sound Design v6.2", type: 'novo', url: "https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/" },
-  { date: '2026-09-25', title: "Estilos e CARCKHÉ: Seedance + Higgsfield v6.2", type: 'novo', url: "https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/" },
+  { date: '2026-09-25', title: "Estilos e Cinema: Seedance + Higgsfield v6.2", type: 'novo', url: "https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/" },
   { date: '2026-09-25', title: "Avatares, Lip Sync e Motion Control v6.2", type: 'novo', url: "https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/" },
   { date: '2026-09-25', title: "Kling AI v6.2 — do Básico ao Multi-Shot", type: 'novo', url: "https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/" },
   { date: '2026-09-25', title: "Seu Primeiro Vídeo com IA em 24 Horas v6.2", type: 'novo', url: "https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/" },
@@ -3042,7 +3042,7 @@ export const updatesData: Update[] = [
   { date: '2026-08-24', title: 'Agentes de Voz Comerciais — Venda o Servico', type: 'novo', url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/' },
   { date: '2026-08-24', title: 'Fabrica de Videos e Anuncios com IA', type: 'novo', url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/' },
   { date: '2026-08-24', title: 'Sites e Apps — Construa e Revenda', type: 'novo', url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/' },
-  { date: '2026-08-24', title: 'Sites 3D e CARCKHÉtográficos — Curso Completo', type: 'novo', url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/' },
+  { date: '2026-08-24', title: 'Sites 3D e Cinematográficos — Curso Completo', type: 'novo', url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/' },
   { date: '2026-08-24', title: 'Times de IA — Curso Completo (6 trilhas: Ads, Trading, Crypto, Imobiliário, Recrutamento, Finanças)', type: 'novo', url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/' },
   { date: '2026-08-18', title: 'Auditoria de Ablação — Enxugue seu Claude Code sem perder qualidade (4 trilhas, 8 módulos, 48 tópicos, formato v2)', type: 'novo', url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/' },
   { date: '2026-08-05', title: 'Seu Funcionário Digital — 7 dias de automação com Claude Code (8 trilhas, 52 módulos, formato v2)', type: 'novo', url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/' },
@@ -3050,7 +3050,7 @@ export const updatesData: Update[] = [
   { date: '2026-08-03', title: 'Workshop Avançado de Engenharia de Software com IA — AI First sem perder o controle (6 trilhas, 15 módulos, exercício prático)', type: 'novo', url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/' },
   { date: '2026-08-03', title: 'Formação IA — Pedir bem já não basta mais (9 aulas, formato v5)', type: 'novo', url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/' },
   { date: '2026-07-23', title: 'Guia de Engenharia de IA Local — Do hardware ao enxame de agentes', type: 'novo', url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/' },
-  { date: '2026-07-13', title: 'Formação CARCKHÉ com IA — 9 cursos, 58 aulas, do primeiro quadro ao filme final (formato v5)', type: 'novo', url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/' },
+  { date: '2026-07-13', title: 'Formação Cinema com IA — 9 cursos, 58 aulas, do primeiro quadro ao filme final (formato v5)', type: 'novo', url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/' },
   { date: '2026-07-13', title: 'Construa seu AI OS — Assistente de IA pessoal sem programar (9 aulas, formato v5)', type: 'novo', url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/' },
   { date: '2026-07-13', title: 'Claude Code para Pessoas Normais — do zero ao AI Native (10 módulos, formato v5)', type: 'novo', url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/' },
   { date: '2026-07-11', title: 'Lives 2026 — 7 vídeos estratégicos de serviços de IA (16:9 + 9:16)', type: 'novo', url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/' },
@@ -3307,7 +3307,7 @@ export const updatesData: Update[] = [
   },
   {
     date: '2026-05-17',
-    title: 'Prompt Director - Imagens e CARCKHÉ com IA',
+    title: 'Prompt Director - Imagens e Cinema com IA',
     type: 'novo',
     url: 'https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/',
   },

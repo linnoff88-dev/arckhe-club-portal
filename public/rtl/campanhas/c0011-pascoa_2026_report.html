@@ -1,698 +1,35 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ARCKHÉ — Pesquisa c0011-pascoa_2026</title>
-  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.2/dist/chart.umd.min.js"></script>
-  <style>
-    /* ─── ARCKHÉ Brand Variables ─── */
-    :root {
-      --bg-primary: #0D0D0D;
-      --bg-secondary: #1A1A2E;
-      --card-bg: rgba(255, 255, 255, 0.04);
-      --card-border: rgba(0, 153, 255, 0.15);
-      --primary-accent: #0099FF;
-      --secondary-accent: #00FF88;
-      --text-primary: #FFFFFF;
-      --text-secondary: rgba(255, 255, 255, 0.65);
-      --text-muted: rgba(255, 255, 255, 0.35);
-      --glow-cyan: rgba(0, 153, 255, 0.25);
-      --glow-green: rgba(0, 255, 136, 0.18);
-      --easter-magenta: #FF3FA4;
-      --easter-yellow: #FFD700;
-      --easter-purple: #9B59B6;
+<!DOCTYPE html> <html lang="pt-BR"> <head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
     }
-
-    /* ─── Custom Scrollbar ─── */
-    ::-webkit-scrollbar { width: 10px; }
-    ::-webkit-scrollbar-track { background: var(--bg-primary); }
-    ::-webkit-scrollbar-thumb {
-      background: var(--card-bg);
-      border-radius: 6px;
-      border: 2px solid var(--bg-primary);
-    }
-    ::-webkit-scrollbar-thumb:hover { background: var(--primary-accent); }
-
-    /* ─── Reset & Base ─── */
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    body {
-      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
-      background: var(--bg-primary);
-      color: var(--text-primary);
-      min-height: 100vh;
-      overflow-x: hidden;
-    }
-
-    /* ─── Ambient Background ─── */
-    body::before {
-      content: '';
-      position: fixed;
-      top: 0; left: 0; right: 0; bottom: 0;
-      background:
-        radial-gradient(ellipse 60% 40% at 15% 20%, var(--glow-cyan), transparent),
-        radial-gradient(ellipse 50% 35% at 85% 75%, var(--glow-green), transparent),
-        radial-gradient(ellipse 40% 30% at 50% 50%, rgba(255, 63, 164, 0.06), transparent);
-      pointer-events: none;
-      z-index: 0;
-    }
-
-    .container {
-      position: relative;
-      z-index: 1;
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 0 24px 60px;
-    }
-
-    /* ─── Header ─── */
-    header {
-      padding: 48px 0 32px;
-      border-bottom: 1px solid var(--card-border);
-      margin-bottom: 40px;
-    }
-
-    .header-badge {
-      display: inline-block;
-      padding: 4px 14px;
-      border-radius: 20px;
-      background: linear-gradient(135deg, var(--primary-accent), var(--secondary-accent));
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
-      margin-bottom: 16px;
-    }
-
-    header h1 {
-      font-size: clamp(28px, 5vw, 48px);
-      font-weight: 800;
-      line-height: 1.1;
-      background: linear-gradient(135deg, var(--text-primary) 0%, var(--primary-accent) 50%, var(--secondary-accent) 100%);
-      -webkit-background-clip: text;
-      background-clip: text;
-      -webkit-text-fill-color: transparent;
-      margin-bottom: 12px;
-    }
-
-    .header-meta {
-      display: flex;
-      gap: 24px;
-      flex-wrap: wrap;
-      margin-top: 16px;
-    }
-
-    .meta-item {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 13px;
-      color: var(--text-secondary);
-    }
-
-    .meta-dot {
-      width: 8px; height: 8px;
-      border-radius: 50%;
-      background: var(--secondary-accent);
-      box-shadow: 0 0 8px var(--secondary-accent);
-    }
-
-    /* ─── Section Titles ─── */
-    .section-title {
-      font-size: 13px;
-      font-weight: 700;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      color: var(--primary-accent);
-      margin-bottom: 20px;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-    .section-title::after {
-      content: '';
-      flex: 1;
-      height: 1px;
-      background: linear-gradient(to right, var(--card-border), transparent);
-    }
-
-    section { margin-bottom: 48px; }
-
-    /* ─── KPI Cards ─── */
-    .kpi-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-      gap: 16px;
-      margin-bottom: 48px;
-    }
-
-    .kpi-card {
-      background: var(--card-bg);
-      border: 1px solid var(--card-border);
-      border-radius: 16px;
-      padding: 24px 20px;
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      text-align: center;
-      transition: border-color 0.3s, transform 0.3s;
-    }
-    .kpi-card:hover {
-      border-color: var(--primary-accent);
-      transform: translateY(-4px);
-    }
-
-    .kpi-value {
-      font-size: 42px;
-      font-weight: 900;
-      background: linear-gradient(135deg, var(--primary-accent), var(--secondary-accent));
-      -webkit-background-clip: text;
-      background-clip: text;
-      -webkit-text-fill-color: transparent;
-      line-height: 1;
-      margin-bottom: 8px;
-    }
-
-    .kpi-label {
-      font-size: 12px;
-      color: var(--text-secondary);
-      line-height: 1.4;
-    }
-
-    /* ─── Chart Cards ─── */
-    .charts-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
-      gap: 24px;
-    }
-
-    .chart-card {
-      background: var(--card-bg);
-      border: 1px solid var(--card-border);
-      border-radius: 20px;
-      padding: 28px;
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-    }
-
-    .chart-card h3 {
-      font-size: 15px;
-      font-weight: 700;
-      margin-bottom: 6px;
-    }
-
-    .chart-card p {
-      font-size: 12px;
-      color: var(--text-secondary);
-      margin-bottom: 20px;
-    }
-
-    .chart-wrapper {
-      position: relative;
-      height: 260px;
-    }
-
-    /* ─── Angles Grid ─── */
-    .angles-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 20px;
-    }
-
-    .angle-card {
-      background: var(--card-bg);
-      border: 1px solid var(--card-border);
-      border-radius: 16px;
-      padding: 24px;
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      transition: border-color 0.3s, box-shadow 0.3s;
-    }
-    .angle-card:hover {
-      border-color: var(--secondary-accent);
-      box-shadow: 0 0 24px var(--glow-green);
-    }
-
-    .angle-number {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 32px; height: 32px;
-      border-radius: 10px;
-      background: linear-gradient(135deg, var(--primary-accent), var(--secondary-accent));
-      font-weight: 900;
-      font-size: 14px;
-      margin-bottom: 14px;
-    }
-
-    .angle-title {
-      font-size: 16px;
-      font-weight: 700;
-      margin-bottom: 10px;
-    }
-
-    .angle-hook {
-      font-style: italic;
-      font-size: 13px;
-      color: var(--secondary-accent);
-      margin-bottom: 12px;
-      line-height: 1.5;
-      padding-left: 12px;
-      border-left: 2px solid var(--secondary-accent);
-    }
-
-    .angle-desc {
-      font-size: 12px;
-      color: var(--text-secondary);
-      line-height: 1.6;
-    }
-
-    /* ─── Video Concepts ─── */
-    .videos-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-      gap: 24px;
-    }
-
-    .video-card {
-      background: var(--card-bg);
-      border: 1px solid var(--card-border);
-      border-radius: 20px;
-      padding: 28px;
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      position: relative;
-      overflow: hidden;
-    }
-
-    .video-card::before {
-      content: '';
-      position: absolute;
-      top: 0; left: 0; right: 0;
-      height: 3px;
-      background: linear-gradient(90deg, var(--primary-accent), var(--secondary-accent), var(--easter-magenta));
-    }
-
-    .video-version {
-      display: inline-block;
-      padding: 3px 12px;
-      border-radius: 20px;
-      background: linear-gradient(135deg, var(--primary-accent), var(--secondary-accent));
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 1px;
-      margin-bottom: 14px;
-    }
-
-    .video-title {
-      font-size: 18px;
-      font-weight: 800;
-      margin-bottom: 10px;
-    }
-
-    .video-hook {
-      font-style: italic;
-      font-size: 13px;
-      color: var(--secondary-accent);
-      margin-bottom: 16px;
-      line-height: 1.5;
-      padding: 10px 14px;
-      background: rgba(0, 255, 136, 0.06);
-      border-radius: 8px;
-      border-left: 3px solid var(--secondary-accent);
-    }
-
-    .video-meta {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-    }
-
-    .video-meta-item {
-      font-size: 11px;
-      color: var(--text-muted);
-    }
-    .video-meta-item strong {
-      display: block;
-      color: var(--text-primary);
-      font-size: 12px;
-      margin-bottom: 2px;
-    }
-
-    .video-cta {
-      margin-top: 16px;
-      padding: 10px 16px;
-      background: linear-gradient(135deg, rgba(0, 153, 255, 0.15), rgba(0, 255, 136, 0.1));
-      border: 1px solid rgba(0, 153, 255, 0.3);
-      border-radius: 10px;
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--primary-accent);
-    }
-
-    /* ─── Hooks Table ─── */
-    .hooks-list {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-
-    .hook-item {
-      background: var(--card-bg);
-      border: 1px solid var(--card-border);
-      border-radius: 12px;
-      padding: 16px 20px;
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      display: flex;
-      align-items: flex-start;
-      gap: 16px;
-      transition: border-color 0.3s;
-    }
-    .hook-item:hover { border-color: var(--easter-magenta); }
-
-    .hook-rank {
-      flex-shrink: 0;
-      width: 28px; height: 28px;
-      border-radius: 8px;
-      background: linear-gradient(135deg, var(--easter-magenta), var(--primary-accent));
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 12px;
-      font-weight: 900;
-    }
-
-    .hook-text {
-      font-style: italic;
-      font-size: 14px;
-      line-height: 1.5;
-      color: var(--text-primary);
-    }
-
-    /* ─── Keywords ─── */
-    .keywords-cloud {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-
-    .keyword-tag {
-      padding: 6px 16px;
-      border-radius: 20px;
-      background: var(--card-bg);
-      border: 1px solid var(--card-border);
-      font-size: 12px;
-      color: var(--text-secondary);
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
-      transition: all 0.3s;
-    }
-    .keyword-tag:hover {
-      border-color: var(--primary-accent);
-      color: var(--primary-accent);
-      background: rgba(0, 153, 255, 0.08);
-    }
-    .keyword-tag.featured {
-      border-color: var(--secondary-accent);
-      color: var(--secondary-accent);
-      background: rgba(0, 255, 136, 0.08);
-    }
-
-    /* ─── Footer ─── */
-    footer {
-      margin-top: 60px;
-      padding-top: 24px;
-      border-top: 1px solid var(--card-border);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: gap;
-      gap: 12px;
-    }
-
-    footer p {
-      font-size: 12px;
-      color: var(--text-muted);
-    }
-
-    .footer-brand {
-      font-size: 12px;
-      font-weight: 700;
-      background: linear-gradient(135deg, var(--primary-accent), var(--secondary-accent));
-      -webkit-background-clip: text;
-      background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-  
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-
-</style>
-</head>
-<body>
-<div class="container">
-
-  <!-- ─── Header ─── -->
-  <header>
-    <div class="header-badge">Marketing Research · ARCKHÉ</div>
-    <h1>Páscoa 2026 × Tecnologia</h1>
-    <p style="color: var(--text-secondary); font-size: 15px; max-width: 560px; line-height: 1.6;">
-      Inteligência de mercado para a campanha <strong style="color:var(--primary-accent)">c0011-pascoa_2026</strong> — estética tech-futurista pascal, 2 Reels + 2 Carrosséis para Instagram e Threads.
-    </p>
-    <div class="header-meta">
-      <div class="meta-item"><div class="meta-dot"></div> 2026-03-28</div>
-      <div class="meta-item"><div class="meta-dot" style="background:var(--easter-magenta);box-shadow:0 0 8px var(--easter-magenta)"></div> Instagram + Threads</div>
-      <div class="meta-item"><div class="meta-dot" style="background:var(--secondary-accent);box-shadow:0 0 8px var(--secondary-accent)"></div> ATMKT v3.3.1</div>
-    </div>
-  </header>
-
-  <!-- ─── KPIs ─── -->
-  <div class="kpi-grid">
-    <div class="kpi-card">
-      <div class="kpi-value">92%</div>
-      <div class="kpi-label">dos brasileiros querem receber Reels sobre promoções na Páscoa</div>
-    </div>
-    <div class="kpi-card">
-      <div class="kpi-value">92%</div>
-      <div class="kpi-label">descobriram uma marca nova no Reels durante a Páscoa</div>
-    </div>
-    <div class="kpi-card">
-      <div class="kpi-value">90%</div>
-      <div class="kpi-label">afirmam que o Reels gera entusiasmo para compras pascais</div>
-    </div>
-    <div class="kpi-card">
-      <div class="kpi-value">84%</div>
-      <div class="kpi-label">compartilham Reels de Páscoa com amigos e familiares</div>
-    </div>
-    <div class="kpi-card">
-      <div class="kpi-value">500K+</div>
-      <div class="kpi-label">seguidores no ecossistema ARCKHÉ (alcance total)</div>
-    </div>
-    <div class="kpi-card">
-      <div class="kpi-value">R$35</div>
-      <div class="kpi-label">o "melhor ovo de Páscoa" — ARCKHÉ.VIP por mês</div>
-    </div>
-  </div>
-
-  <!-- ─── Charts ─── -->
-  <section>
-    <div class="section-title">Dados e Métricas</div>
-    <div class="charts-grid">
-
-      <div class="chart-card">
-        <h3>Engajamento com Reels na Páscoa</h3>
-        <p>Percentual de brasileiros que interagem com Reels pascal (Meta Brasil, 2025)</p>
-        <div class="chart-wrapper">
-          <canvas id="reelsChart"></canvas>
-        </div>
-      </div>
-
-      <div class="chart-card">
-        <h3>Drivers de Engajamento — Público ARCKHÉ</h3>
-        <p>Motivações primárias que conectam o público ARCKHÉ ao tema pascal</p>
-        <div class="chart-wrapper">
-          <canvas id="driversChart"></canvas>
-        </div>
-      </div>
-
-      <div class="chart-card">
-        <h3>Prioridade dos Ângulos de Campanha</h3>
-        <p>Score estratégico para cada ângulo (relevância + diferenciação + conversão)</p>
-        <div class="chart-wrapper">
-          <canvas id="anglesChart"></canvas>
-        </div>
-      </div>
-
-      <div class="chart-card">
-        <h3>Mix de Formatos Recomendado</h3>
-        <p>Distribuição de esforço criativo para máximo impacto no Instagram 2026</p>
-        <div class="chart-wrapper">
-          <canvas id="formatsChart"></canvas>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ─── Ângulos ─── -->
-  <section>
-    <div class="section-title">Ângulos de Marketing</div>
-    <div class="angles-grid">
-      <div class="angle-card">
-        <div class="angle-number">1</div>
-        <div class="angle-title">Renascimento Profissional</div>
-        <div class="angle-hook">"Essa Páscoa, o que vai nascer em você?"</div>
-        <div class="angle-desc">Metáfora do ovo que eclode mapeada para transformação de carreira. Emocional + aspiracional. Principal ângulo para os Reels narrados.</div>
-      </div>
-      <div class="angle-card">
-        <div class="angle-number">2</div>
-        <div class="angle-title">O Melhor Presente de Páscoa</div>
-        <div class="angle-hook">"O melhor ovo de Páscoa custa R$ 35/mês."</div>
-        <div class="angle-desc">Comparação de valor concreta e memorável. Posiciona ARCKHÉ.VIP como presente de alto valor acessível. Ideal para conversão direta.</div>
-      </div>
-      <div class="angle-card">
-        <div class="angle-number">3</div>
-        <div class="angle-title">Páscoa Tech Futurista</div>
-        <div class="angle-hook">"Páscoa no mundo da IA: colorida, vibrante e futurista."</div>
-        <div class="angle-desc">Diferenciação visual total. Ovos neon ciano/verde, fundo dark grafite. Impacto visual que para o scroll — sem precedentes no nicho.</div>
-      </div>
-      <div class="angle-card">
-        <div class="angle-number">4</div>
-        <div class="angle-title">Comunidade que Renasce Junta</div>
-        <div class="angle-hook">"Quem aprende junto, vai mais longe."</div>
-        <div class="angle-desc">Em 2026, comunidades superam audiências. Reforça pertencimento à tribo ARCKHÉ. Ideal para fidelização e engajamento da base existente.</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ─── Conceitos de Vídeo ─── -->
-  <section>
-    <div class="section-title">Conceitos de Vídeo — Reels</div>
-    <div class="videos-grid">
-      <div class="video-card">
-        <div class="video-version">v1 · 30s</div>
-        <div class="video-title">O Ovo que Muda sua Carreira</div>
-        <div class="video-hook">"E se o melhor presente de Páscoa fosse... um curso de IA gratuito?"</div>
-        <div class="video-meta">
-          <div class="video-meta-item"><strong>Arco Emocional</strong>Surpresa → Curiosidade → Desejo → Ação</div>
-          <div class="video-meta-item"><strong>Narração</strong>Voz feminina calorosa e energizante</div>
-          <div class="video-meta-item"><strong>Música</strong>Festiva com batida futurista leve</div>
-          <div class="video-meta-item"><strong>Plataforma</strong>Instagram Reels (9:16)</div>
-        </div>
-        <div class="video-cta">CTA → "Comece grátis: ARCKHÉ AI"</div>
-      </div>
-      <div class="video-card">
-        <div class="video-version">v2 · 30s</div>
-        <div class="video-title">Páscoa de Renovação Digital</div>
-        <div class="video-hook">"Essa Páscoa, enquanto o mundo come chocolate, a comunidade ARCKHÉ está construindo o futuro."</div>
-        <div class="video-meta">
-          <div class="video-meta-item"><strong>Arco Emocional</strong>Provocação → Identificação → Inspiração → Pertencimento</div>
-          <div class="video-meta-item"><strong>Narração</strong>Voz feminina inspiracional e firme</div>
-          <div class="video-meta-item"><strong>Música</strong>Eletrônica suave com sinos digitais festivos</div>
-          <div class="video-meta-item"><strong>Plataforma</strong>Instagram Reels (9:16)</div>
-        </div>
-        <div class="video-cta">CTA → "Entre para a comunidade: ARCKHÉ.vip — R$ 35/mês"</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ─── Hooks ─── -->
-  <section>
-    <div class="section-title">Hooks de Alto Impacto</div>
-    <div class="hooks-list">
-      <div class="hook-item">
-        <div class="hook-rank">1</div>
-        <div class="hook-text">"E se o melhor ovo de Páscoa fosse um curso de IA gratuito?"</div>
-      </div>
-      <div class="hook-item">
-        <div class="hook-rank">2</div>
-        <div class="hook-text">"Essa Páscoa, o que vai nascer em você?"</div>
-      </div>
-      <div class="hook-item">
-        <div class="hook-rank">3</div>
-        <div class="hook-text">"O ovo mais valioso dessa Páscoa não é de chocolate — é de conhecimento."</div>
-      </div>
-      <div class="hook-item">
-        <div class="hook-rank">4</div>
-        <div class="hook-text">"Essa Páscoa, enquanto o mundo come chocolate, você pode estar aprendendo o que vai mudar sua carreira."</div>
-      </div>
-      <div class="hook-item">
-        <div class="hook-rank">5</div>
-        <div class="hook-text">"R$ 35/mês. O melhor presente de Páscoa que você pode se dar."</div>
-      </div>
-      <div class="hook-item">
-        <div class="hook-rank">6</div>
-        <div class="hook-text">"Páscoa é tempo de renovo. Que carreira vai nascer em você esse ano?"</div>
-      </div>
-      <div class="hook-item">
-        <div class="hook-rank">7</div>
-        <div class="hook-text">"Ovos coloridos, chocolate, alegria... e IA. Feliz Páscoa da comunidade ARCKHÉ 🚀🥚"</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ─── Keywords ─── -->
-  <section>
-    <div class="section-title">Palavras-Chave Estratégicas</div>
-    <div class="keywords-cloud">
-      <span class="keyword-tag featured">páscoa 2026</span>
-      <span class="keyword-tag featured">renovação profissional</span>
-      <span class="keyword-tag featured">comunidade ARCKHÉ</span>
-      <span class="keyword-tag featured">IA páscoa</span>
-      <span class="keyword-tag">transformação digital</span>
-      <span class="keyword-tag">ARCKHÉ.vip</span>
-      <span class="keyword-tag">ARCKHÉ AI</span>
-      <span class="keyword-tag">ovos tech</span>
-      <span class="keyword-tag">profissional do futuro</span>
-      <span class="keyword-tag">renascimento carreira</span>
-      <span class="keyword-tag featured">páscoa futurista</span>
-      <span class="keyword-tag">comunidade de IA</span>
-      <span class="keyword-tag">reels páscoa</span>
-      <span class="keyword-tag">carrossel educativo</span>
-      <span class="keyword-tag">easter tech</span>
-      <span class="keyword-tag">inteligência artificial festiva</span>
-      <span class="keyword-tag">prompt engineering</span>
-      <span class="keyword-tag">automação empreendedora</span>
-    </div>
-  </section>
-
-  <!-- ─── Footer ─── -->
-  <footer>
-    <p>Campanha c0011-pascoa_2026 · ARCKHÉ · 2026-03-28</p>
-    <p class="footer-brand">ATMKT v3.3.1 · Marketing Research Agent</p>
-  </footer>
-
-</div>
-
-<!-- ─── Chart.js Scripts ─── -->
-<script>
-  const brand = {
+  })(); </script> <link rel="icon" href="/capa/favicon.ico" type="image/x-icon"> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <title>ARCKHÉ — Pesquisa c0011-pascoa_2026</title> <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.2/dist/chart.umd.min.js"></script> <style>:root{--bg-primary:#0D0D0D;--bg-secondary:#1A1A2E;--card-bg:rgba(255, 255, 255, 0.04);--card-border:rgba(0, 153, 255, 0.15);--primary-accent:#0099FF;--secondary-accent:#00FF88;--text-primary:#FFFFFF;--text-secondary:rgba(255, 255, 255, 0.65);--text-muted:rgba(255, 255, 255, 0.35);--glow-cyan:rgba(0, 153, 255, 0.25);--glow-green:rgba(0, 255, 136, 0.18);--easter-magenta:#FF3FA4;--easter-yellow:#FFD700;--easter-purple:#9B59B6}::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:var(--bg-primary)}::-webkit-scrollbar-thumb{background:var(--card-bg);border-radius:6px;border:2px solid var(--bg-primary)}::-webkit-scrollbar-thumb:hover{background:var(--primary-accent)}*,::after,::before{box-sizing:border-box;margin:0;padding:0}body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--bg-primary);color:var(--text-primary);min-height:100vh;overflow-x:hidden}body::before{content:'';position:fixed;top:0;left:0;right:0;bottom:0;background:radial-gradient(ellipse 60% 40% at 15% 20%,var(--glow-cyan),transparent),radial-gradient(ellipse 50% 35% at 85% 75%,var(--glow-green),transparent),radial-gradient(ellipse 40% 30% at 50% 50%,rgba(255,63,164,.06),transparent);pointer-events:none;z-index:0}.container{position:relative;z-index:1;max-width:1200px;margin:0 auto;padding:0 24px 60px}header{padding:48px 0 32px;border-bottom:1px solid var(--card-border);margin-bottom:40px}.header-badge{display:inline-block;padding:4px 14px;border-radius:20px;background:linear-gradient(135deg,var(--primary-accent),var(--secondary-accent));font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:16px}header h1{font-size:clamp(28px, 5vw, 48px);font-weight:800;line-height:1.1;background:linear-gradient(135deg,var(--text-primary) 0,var(--primary-accent) 50%,var(--secondary-accent) 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:12px}.header-meta{display:flex;gap:24px;flex-wrap:wrap;margin-top:16px}.meta-item{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--text-secondary)}.meta-dot{width:8px;height:8px;border-radius:50%;background:var(--secondary-accent);box-shadow:0 0 8px var(--secondary-accent)}.section-title{font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--primary-accent);margin-bottom:20px;display:flex;align-items:center;gap:10px}.section-title::after{content:'';flex:1;height:1px;background:linear-gradient(to right,var(--card-border),transparent)}section{margin-bottom:48px}.kpi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-bottom:48px}.kpi-card{background:var(--card-bg);border:1px solid var(--card-border);border-radius:16px;padding:24px 20px;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);text-align:center;transition:border-color .3s,transform .3s}.kpi-card:hover{border-color:var(--primary-accent);transform:translateY(-4px)}.kpi-value{font-size:42px;font-weight:900;background:linear-gradient(135deg,var(--primary-accent),var(--secondary-accent));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;line-height:1;margin-bottom:8px}.kpi-label{font-size:12px;color:var(--text-secondary);line-height:1.4}.charts-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:24px}.chart-card{background:var(--card-bg);border:1px solid var(--card-border);border-radius:20px;padding:28px;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}.chart-card h3{font-size:15px;font-weight:700;margin-bottom:6px}.chart-card p{font-size:12px;color:var(--text-secondary);margin-bottom:20px}.chart-wrapper{position:relative;height:260px}.angles-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}.angle-card{background:var(--card-bg);border:1px solid var(--card-border);border-radius:16px;padding:24px;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);transition:border-color .3s,box-shadow .3s}.angle-card:hover{border-color:var(--secondary-accent);box-shadow:0 0 24px var(--glow-green)}.angle-number{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:10px;background:linear-gradient(135deg,var(--primary-accent),var(--secondary-accent));font-weight:900;font-size:14px;margin-bottom:14px}.angle-title{font-size:16px;font-weight:700;margin-bottom:10px}.angle-hook{font-style:italic;font-size:13px;color:var(--secondary-accent);margin-bottom:12px;line-height:1.5;padding-left:12px;border-left:2px solid var(--secondary-accent)}.angle-desc{font-size:12px;color:var(--text-secondary);line-height:1.6}.videos-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px}.video-card{background:var(--card-bg);border:1px solid var(--card-border);border-radius:20px;padding:28px;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);position:relative;overflow:hidden}.video-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--primary-accent),var(--secondary-accent),var(--easter-magenta))}.video-version{display:inline-block;padding:3px 12px;border-radius:20px;background:linear-gradient(135deg,var(--primary-accent),var(--secondary-accent));font-size:11px;font-weight:700;letter-spacing:1px;margin-bottom:14px}.video-title{font-size:18px;font-weight:800;margin-bottom:10px}.video-hook{font-style:italic;font-size:13px;color:var(--secondary-accent);margin-bottom:16px;line-height:1.5;padding:10px 14px;background:rgba(0,255,136,.06);border-radius:8px;border-left:3px solid var(--secondary-accent)}.video-meta{display:grid;grid-template-columns:1fr 1fr;gap:10px}.video-meta-item{font-size:11px;color:var(--text-muted)}.video-meta-item strong{display:block;color:var(--text-primary);font-size:12px;margin-bottom:2px}.video-cta{margin-top:16px;padding:10px 16px;background:linear-gradient(135deg,rgba(0,153,255,.15),rgba(0,255,136,.1));border:1px solid rgba(0,153,255,.3);border-radius:10px;font-size:12px;font-weight:700;color:var(--primary-accent)}.hooks-list{display:flex;flex-direction:column;gap:12px}.hook-item{background:var(--card-bg);border:1px solid var(--card-border);border-radius:12px;padding:16px 20px;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);display:flex;align-items:flex-start;gap:16px;transition:border-color .3s}.hook-item:hover{border-color:var(--easter-magenta)}.hook-rank{flex-shrink:0;width:28px;height:28px;border-radius:8px;background:linear-gradient(135deg,var(--easter-magenta),var(--primary-accent));display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:900}.hook-text{font-style:italic;font-size:14px;line-height:1.5;color:var(--text-primary)}.keywords-cloud{display:flex;flex-wrap:wrap;gap:10px}.keyword-tag{padding:6px 16px;border-radius:20px;background:var(--card-bg);border:1px solid var(--card-border);font-size:12px;color:var(--text-secondary);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);transition:all .3s}.keyword-tag:hover{border-color:var(--primary-accent);color:var(--primary-accent);background:rgba(0,153,255,.08)}.keyword-tag.featured{border-color:var(--secondary-accent);color:var(--secondary-accent);background:rgba(0,255,136,.08)}footer{margin-top:60px;padding-top:24px;border-top:1px solid var(--card-border);display:flex;justify-content:space-between;align-items:center;flex-wrap:gap;gap:12px}footer p{font-size:12px;color:var(--text-muted)}.footer-brand{font-size:12px;font-weight:700;background:linear-gradient(135deg,var(--primary-accent),var(--secondary-accent));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}@media (max-width:768px){body{font-size:15px}.container,.maxw,.wrap{padding:0 1rem}h1{font-size:1.8rem}h2{font-size:1.4rem}h3{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.menu,.nav{flex-wrap:wrap}.btn,.cta{width:100%;text-align:center}.banner,.hero{padding:2rem 1rem}table{display:block;overflow-x:auto}pre{font-size:.8rem;overflow-x:auto}img,video{max-width:100%;height:auto}}@media (max-width:480px){body{font-size:14px}h1{font-size:1.5rem}h2{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.btn,.cta{padding:.7rem 1rem}}@media (min-width:1200px){.container,.wrap{max-width:1100px;margin:0 auto}}/* arckhe-reading-controls */html[data-theme=papel] body{background:#F6F1E7;color:#2A2620}html[data-theme=sepia] body{background:#ECE0C9;color:#43331F}html[data-theme=escuro] body{background:#0E0D14;color:#ECE6D9}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-font=serif] body{font-family:var(--serif,Georgia,"Times New Roman",serif)}html[data-font=sans] body{font-family:var(--sans,system-ui,Segoe UI,Roboto,sans-serif)}html[data-line-width="62"],html[data-line-width=estreito] main,html[data-line-width="62"] .wrap,html[data-line-width="62"] .container,html[data-line-width="62"] .content{max-width:54ch;margin-left:auto;margin-right:auto}html[data-line-width="70"],html[data-line-width=largo] main,html[data-line-width="70"] .wrap,html[data-line-width="70"] .container,html[data-line-width="70"] .content{max-width:78ch;margin-left:auto;margin-right:auto}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style> </head> <body> <div class="container"> <header> <div class="header-badge">Marketing Research · ARCKHÉ</div> <h1>Páscoa 2026 × Tecnologia</h1> <p style="color:var(--text-secondary);font-size:15px;max-width:560px;line-height:1.6"> Inteligência de mercado para a campanha <strong style="color:var(--primary-accent)">c0011-pascoa_2026</strong> — estética tech-futurista pascal, 2 Reels + 2 Carrosséis para Instagram e Threads. </p> <div class="header-meta"> <div class="meta-item"><div class="meta-dot"></div> 2026-03-28</div> <div class="meta-item"><div class="meta-dot" style="background:var(--easter-magenta);box-shadow:0 0 8px var(--easter-magenta)"></div> Instagram + Threads</div> <div class="meta-item"><div class="meta-dot" style="background:var(--secondary-accent);box-shadow:0 0 8px var(--secondary-accent)"></div> ATMKT v3.3.1</div> </div> </header> <div class="kpi-grid"> <div class="kpi-card"> <div class="kpi-value">92%</div> <div class="kpi-label">dos brasileiros querem receber Reels sobre promoções na Páscoa</div> </div> <div class="kpi-card"> <div class="kpi-value">92%</div> <div class="kpi-label">descobriram uma marca nova no Reels durante a Páscoa</div> </div> <div class="kpi-card"> <div class="kpi-value">90%</div> <div class="kpi-label">afirmam que o Reels gera entusiasmo para compras pascais</div> </div> <div class="kpi-card"> <div class="kpi-value">84%</div> <div class="kpi-label">compartilham Reels de Páscoa com amigos e familiares</div> </div> <div class="kpi-card"> <div class="kpi-value">500K+</div> <div class="kpi-label">seguidores no ecossistema ARCKHÉ (alcance total)</div> </div> <div class="kpi-card"> <div class="kpi-value">R$35</div> <div class="kpi-label">o "melhor ovo de Páscoa" — ARCKHÉ.VIP por mês</div> </div> </div> <section> <div class="section-title">Dados e Métricas</div> <div class="charts-grid"> <div class="chart-card"> <h3>Engajamento com Reels na Páscoa</h3> <p>Percentual de brasileiros que interagem com Reels pascal (Meta Brasil, 2025)</p> <div class="chart-wrapper"> <canvas id="reelsChart"></canvas> </div> </div> <div class="chart-card"> <h3>Drivers de Engajamento — Público ARCKHÉ</h3> <p>Motivações primárias que conectam o público ARCKHÉ ao tema pascal</p> <div class="chart-wrapper"> <canvas id="driversChart"></canvas> </div> </div> <div class="chart-card"> <h3>Prioridade dos Ângulos de Campanha</h3> <p>Score estratégico para cada ângulo (relevância + diferenciação + conversão)</p> <div class="chart-wrapper"> <canvas id="anglesChart"></canvas> </div> </div> <div class="chart-card"> <h3>Mix de Formatos Recomendado</h3> <p>Distribuição de esforço criativo para máximo impacto no Instagram 2026</p> <div class="chart-wrapper"> <canvas id="formatsChart"></canvas> </div> </div> </div> </section> <section> <div class="section-title">Ângulos de Marketing</div> <div class="angles-grid"> <div class="angle-card"> <div class="angle-number">1</div> <div class="angle-title">Renascimento Profissional</div> <div class="angle-hook">"Essa Páscoa, o que vai nascer em você?"</div> <div class="angle-desc">Metáfora do ovo que eclode mapeada para transformação de carreira. Emocional + aspiracional. Principal ângulo para os Reels narrados.</div> </div> <div class="angle-card"> <div class="angle-number">2</div> <div class="angle-title">O Melhor Presente de Páscoa</div> <div class="angle-hook">"O melhor ovo de Páscoa custa R$ 35/mês."</div> <div class="angle-desc">Comparação de valor concreta e memorável. Posiciona ARCKHÉ.VIP como presente de alto valor acessível. Ideal para conversão direta.</div> </div> <div class="angle-card"> <div class="angle-number">3</div> <div class="angle-title">Páscoa Tech Futurista</div> <div class="angle-hook">"Páscoa no mundo da IA: colorida, vibrante e futurista."</div> <div class="angle-desc">Diferenciação visual total. Ovos neon ciano/verde, fundo dark grafite. Impacto visual que para o scroll — sem precedentes no nicho.</div> </div> <div class="angle-card"> <div class="angle-number">4</div> <div class="angle-title">Comunidade que Renasce Junta</div> <div class="angle-hook">"Quem aprende junto, vai mais longe."</div> <div class="angle-desc">Em 2026, comunidades superam audiências. Reforça pertencimento à tribo ARCKHÉ. Ideal para fidelização e engajamento da base existente.</div> </div> </div> </section> <section> <div class="section-title">Conceitos de Vídeo — Reels</div> <div class="videos-grid"> <div class="video-card"> <div class="video-version">v1 · 30s</div> <div class="video-title">O Ovo que Muda sua Carreira</div> <div class="video-hook">"E se o melhor presente de Páscoa fosse... um curso de IA gratuito?"</div> <div class="video-meta"> <div class="video-meta-item"><strong>Arco Emocional</strong>Surpresa → Curiosidade → Desejo → Ação</div> <div class="video-meta-item"><strong>Narração</strong>Voz feminina calorosa e energizante</div> <div class="video-meta-item"><strong>Música</strong>Festiva com batida futurista leve</div> <div class="video-meta-item"><strong>Plataforma</strong>Instagram Reels (9:16)</div> </div> <div class="video-cta">CTA → "Comece grátis: ARCKHÉ AI"</div> </div> <div class="video-card"> <div class="video-version">v2 · 30s</div> <div class="video-title">Páscoa de Renovação Digital</div> <div class="video-hook">"Essa Páscoa, enquanto o mundo come chocolate, a comunidade ARCKHÉ está construindo o futuro."</div> <div class="video-meta"> <div class="video-meta-item"><strong>Arco Emocional</strong>Provocação → Identificação → Inspiração → Pertencimento</div> <div class="video-meta-item"><strong>Narração</strong>Voz feminina inspiracional e firme</div> <div class="video-meta-item"><strong>Música</strong>Eletrônica suave com sinos digitais festivos</div> <div class="video-meta-item"><strong>Plataforma</strong>Instagram Reels (9:16)</div> </div> <div class="video-cta">CTA → "Entre para a comunidade: ARCKHÉ.vip — R$ 35/mês"</div> </div> </div> </section> <section> <div class="section-title">Hooks de Alto Impacto</div> <div class="hooks-list"> <div class="hook-item"> <div class="hook-rank">1</div> <div class="hook-text">"E se o melhor ovo de Páscoa fosse um curso de IA gratuito?"</div> </div> <div class="hook-item"> <div class="hook-rank">2</div> <div class="hook-text">"Essa Páscoa, o que vai nascer em você?"</div> </div> <div class="hook-item"> <div class="hook-rank">3</div> <div class="hook-text">"O ovo mais valioso dessa Páscoa não é de chocolate — é de conhecimento."</div> </div> <div class="hook-item"> <div class="hook-rank">4</div> <div class="hook-text">"Essa Páscoa, enquanto o mundo come chocolate, você pode estar aprendendo o que vai mudar sua carreira."</div> </div> <div class="hook-item"> <div class="hook-rank">5</div> <div class="hook-text">"R$ 35/mês. O melhor presente de Páscoa que você pode se dar."</div> </div> <div class="hook-item"> <div class="hook-rank">6</div> <div class="hook-text">"Páscoa é tempo de renovo. Que carreira vai nascer em você esse ano?"</div> </div> <div class="hook-item"> <div class="hook-rank">7</div> <div class="hook-text">"Ovos coloridos, chocolate, alegria... e IA. Feliz Páscoa da comunidade ARCKHÉ 🚀🥚"</div> </div> </div> </section> <section> <div class="section-title">Palavras-Chave Estratégicas</div> <div class="keywords-cloud"> <span class="keyword-tag featured">páscoa 2026</span> <span class="keyword-tag featured">renovação profissional</span> <span class="keyword-tag featured">comunidade ARCKHÉ</span> <span class="keyword-tag featured">IA páscoa</span> <span class="keyword-tag">transformação digital</span> <span class="keyword-tag">ARCKHÉ.vip</span> <span class="keyword-tag">Arckhé</span> <span class="keyword-tag">ovos tech</span> <span class="keyword-tag">profissional do futuro</span> <span class="keyword-tag">renascimento carreira</span> <span class="keyword-tag featured">páscoa futurista</span> <span class="keyword-tag">comunidade de IA</span> <span class="keyword-tag">reels páscoa</span> <span class="keyword-tag">carrossel educativo</span> <span class="keyword-tag">easter tech</span> <span class="keyword-tag">inteligência artificial festiva</span> <span class="keyword-tag">prompt engineering</span> <span class="keyword-tag">automação empreendedora</span> </div> </section> <footer> <p>Campanha c0011-pascoa_2026 · ARCKHÉ · 2026-03-28</p> <p class="footer-brand">ATMKT v3.3.1 · Marketing Research Agent</p> </footer> </div> <script> const brand = {
     cyan: '#0099FF',
     green: '#00FF88',
     magenta: '#FF3FA4',
@@ -855,7 +192,45 @@
         r: { grid: { color: brand.grid }, ticks: { display: false } }
       }
     }
-  });
-</script>
-</body>
-</html>
+  }); </script> <script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
+    });
+    apply();
+  } catch (err) {}
+})(); </script>
+</body> </html> 

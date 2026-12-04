@@ -137,7 +137,7 @@
     {
       "id": 184,
       "title": "AI Filmmaking — Parte 1",
-      "description": "Pensar como diretor antes de gerar. Caderno editorial de estudo sobre filmmaking com IA — pré-produção, linguagem cARCKHÉtográfica e visão de diretor.",
+      "description": "Pensar como diretor antes de gerar. Caderno editorial de estudo sobre filmmaking com IA — pré-produção, linguagem cinematográfica e visão de diretor.",
       "icon": "🎬",
       "tags": [
         "Filmmaking",
@@ -313,7 +313,7 @@
     },
     {
       "id": 293,
-      "title": "Estilos e CARCKHÉ: Seedance + Higgsfield v6.2",
+      "title": "Estilos e Cinema: Seedance + Higgsfield v6.2",
       "description": "Compare duas linguagens visuais, organize referências e produza uma sequência curta com decisões de câmera verificáveis.",
       "icon": "🎬",
       "tags": [
@@ -684,12 +684,12 @@
     {
       "id": 140,
       "title": "AI FILMMAKING — Do Conceito ao Filme Final",
-      "description": "Curso completo de filmmaking com IA: pense como diretor, não como usuário de prompt. 7 trilhas, 31 módulos — linguagem e lógica de câmera, roteiro→storyboard→frames, direção e diálogo, composição/iluminação/profundidade, geração de vídeo (Seedance, Kling, Luma, Runway), YAML, efeitos visuais, edição e narrativa visual. Com exemplos cARCKHÉtográficos e prompts reais.",
+      "description": "Curso completo de filmmaking com IA: pense como diretor, não como usuário de prompt. 7 trilhas, 31 módulos — linguagem e lógica de câmera, roteiro→storyboard→frames, direção e diálogo, composição/iluminação/profundidade, geração de vídeo (Seedance, Kling, Luma, Runway), YAML, efeitos visuais, edição e narrativa visual. Com exemplos cinematográficos e prompts reais.",
       "icon": "🎬",
       "tags": [
         "Filmmaking",
         "Vídeo IA",
-        "CARCKHÉ",
+        "Cinema",
         "Seedance",
         "Kling",
         "Runway",
@@ -1544,7 +1544,7 @@
     {
       "id": 147,
       "title": "Diretor de Animação — Imagens + Narração viram Filme",
-      "description": "Skill de direção cARCKHÉtográfica para Claude Code: analisa cada imagem com visão, decide câmera, cortes, transições, música e SFX seguindo gramática de cARCKHÉ, e renderiza determinístico via pixflow — sem IA generativa de vídeo.",
+      "description": "Skill de direção cinematográfica para Claude Code: analisa cada imagem com visão, decide câmera, cortes, transições, música e SFX seguindo gramática de cinema, e renderiza determinístico via pixflow — sem IA generativa de vídeo.",
       "icon": "🎬",
       "tags": [
         "IA",
@@ -1882,12 +1882,12 @@
     },
     {
       "id": 219,
-      "title": "Formação CARCKHÉ com IA",
-      "description": "Do primeiro quadro ao filme final: crie imagens com cara de cARCKHÉ e monte um mini-filme de 30-60s com IA, sem base técnica nenhuma. 9 cursos, 58 aulas — fundamentos, laboratório de imagem (Nano Banana e Midjourney), olhar de diretor, pipeline e câmera, ação e performance, do roteiro ao filme, e central de recursos.",
+      "title": "Formação Cinema com IA",
+      "description": "Do primeiro quadro ao filme final: crie imagens com cara de cinema e monte um mini-filme de 30-60s com IA, sem base técnica nenhuma. 9 cursos, 58 aulas — fundamentos, laboratório de imagem (Nano Banana e Midjourney), olhar de diretor, pipeline e câmera, ação e performance, do roteiro ao filme, e central de recursos.",
       "icon": "🎬",
       "tags": [
         "Vídeo",
-        "CARCKHÉ",
+        "Cinema",
         "IA",
         "Imagem"
       ],
@@ -2004,11 +2004,11 @@
     {
       "id": 61,
       "title": "FPFilm - Crie Filmes com IA",
-      "description": "Criacao cARCKHÉtografica com Freepik Spaces. Do roteiro ao export final usando workflows visuais baseados em nodes. 6 trilhas, 34 modulos, 200+ topicos. Cobre fundamentos de cARCKHÉ, camera, producao e projeto completo.",
+      "description": "Criacao cinematografica com Freepik Spaces. Do roteiro ao export final usando workflows visuais baseados em nodes. 6 trilhas, 34 modulos, 200+ topicos. Cobre fundamentos de cinema, camera, producao e projeto completo.",
       "icon": "🎬",
       "tags": [
         "Freepik",
-        "CARCKHÉ",
+        "Cinema",
         "IA",
         "Video",
         "Filmes",
@@ -3085,7 +3085,7 @@
     {
       "id": 144,
       "title": "PixFlow — Imagens estáticas viram filme",
-      "description": "Recria a qualidade do pixflow.net em código aberto: transforma imagens estáticas em vídeos cARCKHÉtográficos (parallax 2.5D real, grain, color grade, vinheta, aberração, bloom, câmera e transições) de forma determinística — sem geradores de vídeo por IA. Skill pixflow-motion: movie spec YAML → Depth-Anything → WebGL/GLSL → Remotion → FFmpeg → MP4. Tudo local.",
+      "description": "Recria a qualidade do pixflow.net em código aberto: transforma imagens estáticas em vídeos cinematográficos (parallax 2.5D real, grain, color grade, vinheta, aberração, bloom, câmera e transições) de forma determinística — sem geradores de vídeo por IA. Skill pixflow-motion: movie spec YAML → Depth-Anything → WebGL/GLSL → Remotion → FFmpeg → MP4. Tudo local.",
       "icon": "🪄",
       "tags": [
         "Vídeo",
@@ -3267,12 +3267,12 @@
     },
     {
       "id": 99,
-      "title": "Prompt Director - Imagens e CARCKHÉ com IA",
+      "title": "Prompt Director - Imagens e Cinema com IA",
       "description": "Direção de arte com IA. Midjourney, Sora 2, Veo 3, Runway Gen-4, Flux, Seedance, Kling. 4 trilhas, 19 módulos, 114 tópicos, +80 prompts prontos.",
       "icon": "🎬",
       "tags": [
         "Prompt",
-        "CARCKHÉ",
+        "Cinema",
         "Imagens",
         "Vídeo",
         "Midjourney",
@@ -3427,14 +3427,14 @@
     {
       "id": 63,
       "title": "Seedance 2.0 Mastery - Video com IA",
-      "description": "Curso completo de geracao de video com Seedance 2.0 (ByteDance). 3 trilhas (Iniciante, Aplicado, Tecnico), ~85 aulas. Cobre prompts, cARCKHÉ, storytelling, reverse engineering e pipeline de producao. Audio nativo, faces reais e image references.",
+      "description": "Curso completo de geracao de video com Seedance 2.0 (ByteDance). 3 trilhas (Iniciante, Aplicado, Tecnico), ~85 aulas. Cobre prompts, cinema, storytelling, reverse engineering e pipeline de producao. Audio nativo, faces reais e image references.",
       "icon": "🎥",
       "tags": [
         "Seedance",
         "Video",
         "IA",
         "ByteDance",
-        "CARCKHÉ",
+        "Cinema",
         "Prompts"
       ],
       "url": "https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/"
@@ -3973,7 +3973,7 @@
     {
       "id": 143,
       "title": "videoprodutor — O Produtor de Vídeo Profissional",
-      "description": "Skill (Claude Code) que orquestra link/fonte → plano + execução de um vídeo profissional (propaganda ou explicativo), ponta a ponta. Coordena as peças que já existem (plano, direção, imagem, voz, render) numa linha de montagem única, em 3 camadas (cARCKHÉ + texto cinético + ilustração). Saída 16:9 e 9:16, dark premium, tudo local; imagem flux2-klein com fallback SVG automático.",
+      "description": "Skill (Claude Code) que orquestra link/fonte → plano + execução de um vídeo profissional (propaganda ou explicativo), ponta a ponta. Coordena as peças que já existem (plano, direção, imagem, voz, render) numa linha de montagem única, em 3 camadas (cinema + texto cinético + ilustração). Saída 16:9 e 9:16, dark premium, tudo local; imagem flux2-klein com fallback SVG automático.",
       "icon": "🏭",
       "tags": [
         "Vídeo",
@@ -4022,7 +4022,7 @@
         "IA",
         "Filmes",
         "Curtas",
-        "CARCKHÉ"
+        "Cinema"
       ],
       "url": "https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-VisionPro"
     },
@@ -4214,7 +4214,7 @@
     },
     {
       "id": 237,
-      "title": "Sites 3D e CARCKHÉtográficos — Curso Completo",
+      "title": "Sites 3D e Cinematográficos — Curso Completo",
       "description": "Curso completo com 5 trilhas: skill-scroll, prompts para sites, guia de prompting, prompts para espetáculos e Seedance.",
       "icon": "🎬",
       "tags": [
@@ -4304,7 +4304,7 @@
     {
       "id": 244,
       "title": "Fabrica de Videos e Anuncios com IA",
-      "description": "CARCKHÉ com Seedance, prompts de UGC que convertem e sistemas de video ponta a ponta. Tres trilhas, do primeiro plano ate o anuncio publicado.",
+      "description": "Cinema com Seedance, prompts de UGC que convertem e sistemas de video ponta a ponta. Tres trilhas, do primeiro plano ate o anuncio publicado.",
       "icon": "🎬",
       "tags": [
         "Vídeo",
@@ -4421,7 +4421,7 @@
     },
     {
       "date": "2026-09-25",
-      "title": "Estilos e CARCKHÉ: Seedance + Higgsfield v6.2",
+      "title": "Estilos e Cinema: Seedance + Higgsfield v6.2",
       "type": "novo",
       "url": "https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/"
     },
@@ -4811,7 +4811,7 @@
     },
     {
       "date": "2026-08-24",
-      "title": "Sites 3D e CARCKHÉtográficos — Curso Completo",
+      "title": "Sites 3D e Cinematográficos — Curso Completo",
       "type": "novo",
       "url": "https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/"
     },
@@ -4859,7 +4859,7 @@
     },
     {
       "date": "2026-07-13",
-      "title": "Formação CARCKHÉ com IA — 9 cursos, 58 aulas, do primeiro quadro ao filme final (formato v5)",
+      "title": "Formação Cinema com IA — 9 cursos, 58 aulas, do primeiro quadro ao filme final (formato v5)",
       "type": "novo",
       "url": "https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/"
     },
@@ -5519,7 +5519,7 @@
     },
     {
       "date": "2026-05-17",
-      "title": "Prompt Director - Imagens e CARCKHÉ com IA",
+      "title": "Prompt Director - Imagens e Cinema com IA",
       "type": "novo",
       "url": "https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/"
     },
@@ -6613,7 +6613,7 @@
     },
     {
       "date": "2026-08-13",
-      "title": "videoanima — História em filme vertical narrado: decupagem cARCKHÉtográfica, keyframes A/B e provedores trocáveis",
+      "title": "videoanima — História em filme vertical narrado: decupagem cinematográfica, keyframes A/B e provedores trocáveis",
       "type": "novo",
       "url": "https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/guia/"
     },
@@ -6721,7 +6721,7 @@
     },
     {
       "date": "2026-07-27",
-      "title": "Scroll-Film Studio — Sites cARCKHÉtográficos guiados pelo scroll",
+      "title": "Scroll-Film Studio — Sites cinematográficos guiados pelo scroll",
       "type": "novo",
       "url": "https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/guia/"
     },
@@ -7505,7 +7505,7 @@
     {
       "icon": "🎬",
       "name": "analisevideo",
-      "desc": "Analise visual e cARCKHÉtografica de video com Gemini: camera bloco a bloco, luz e paleta, ritmo de montagem, trilha e som, grafismo e um passo a passo de como refazer — arquivado num banco local pesquisavel.",
+      "desc": "Analise visual e cinematografica de video com Gemini: camera bloco a bloco, luz e paleta, ritmo de montagem, trilha e som, grafismo e um passo a passo de como refazer — arquivado num banco local pesquisavel.",
       "url": "https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/guia/",
       "badge": "Guia"
     },
@@ -7666,7 +7666,7 @@
     {
       "icon": "🎨",
       "name": "Open-Generative-AI",
-      "desc": "Plataforma open source de IA generativa: imagem, vídeo, áudio, agentes, workflows, lip sync e cARCKHÉ studio — roda local ou na nuvem.",
+      "desc": "Plataforma open source de IA generativa: imagem, vídeo, áudio, agentes, workflows, lip sync e cinema studio — roda local ou na nuvem.",
       "url": "https://github.com/linnoff88-dev/Open-Generative-AI",
       "badge": "GitHub"
     },
@@ -7771,7 +7771,7 @@
     {
       "icon": "🎬",
       "name": "videoanima",
-      "desc": "Pipeline que transforma uma história em decupagem cARCKHÉtográfica, keyframes A/B, clipes e filme vertical narrado — provedor de imagem e de vídeo escolhível por parâmetro.",
+      "desc": "Pipeline que transforma uma história em decupagem cinematográfica, keyframes A/B, clipes e filme vertical narrado — provedor de imagem e de vídeo escolhível por parâmetro.",
       "url": "https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/guia/",
       "badge": "Guia"
     },
@@ -7918,7 +7918,7 @@
     {
       "icon": "🎞️",
       "name": "scroll-film-studio",
-      "desc": "Skill para criar sites cARCKHÉtográficos contínuos controlados pelo scroll, com motion em código ou footage gerado.",
+      "desc": "Skill para criar sites cinematográficos contínuos controlados pelo scroll, com motion em código ou footage gerado.",
       "url": "https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/guia/",
       "badge": "Guia"
     },
@@ -8336,7 +8336,7 @@
     {
       "icon": "🎬",
       "name": "fontefilm",
-      "desc": "Ferramenta de direção de cARCKHÉ com IA para filmes em quadrinhos — storyboard, prompts e linguagem visual.",
+      "desc": "Ferramenta de direção de cinema com IA para filmes em quadrinhos — storyboard, prompts e linguagem visual.",
       "url": "https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/",
       "badge": "Guia"
     },
@@ -8511,7 +8511,7 @@
     {
       "icon": "🎬",
       "name": "mkvideos",
-      "desc": "Factory de vídeos (reels/narrativos) a partir de imagens IA + motion cARCKHÉtográfico via ffmpeg, com TTS e geração de imagem externos.",
+      "desc": "Factory de vídeos (reels/narrativos) a partir de imagens IA + motion cinematográfico via ffmpeg, com TTS e geração de imagem externos.",
       "url": "https://github.com/linnoff88-dev/mkvideos",
       "badge": "GitHub"
     },
@@ -8581,7 +8581,7 @@
     {
       "icon": "🎙️",
       "name": "promptprof",
-      "desc": "Pipeline de prompts (KairoBoost): transforma intenção em prompt cARCKHÉtográfico e gera vídeos com imagens e narração TTS.",
+      "desc": "Pipeline de prompts (KairoBoost): transforma intenção em prompt cinematográfico e gera vídeos com imagens e narração TTS.",
       "url": "https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/",
       "badge": "Guia"
     },
@@ -9008,7 +9008,7 @@
     {
       "icon": "🎞️",
       "name": "fable5skill",
-      "desc": "Skill de Claude Code que constrói sites scroll-film (a página inteira é um plano-sequência cARCKHÉtográfico que se dissolve no conteúdo ao rolar), com 3 lanes: GSAP puro, Higgsfield/Kie.ai/fal e Agnes AI (US$0).",
+      "desc": "Skill de Claude Code que constrói sites scroll-film (a página inteira é um plano-sequência cinematográfico que se dissolve no conteúdo ao rolar), com 3 lanes: GSAP puro, Higgsfield/Kie.ai/fal e Agnes AI (US$0).",
       "url": "https://linnoff88-dev.github.io/arckhe-arckheclub-portal/arckhe-/guia/",
       "badge": "Guia"
     },

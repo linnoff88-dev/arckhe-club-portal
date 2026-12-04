@@ -62,7 +62,7 @@ const trailDefinitions = [
   ['Dados & IA', 'dados'],
   ['Desenvolvedor IA', 'desenvolv'],
   ['Transformação Digital', 'transformacao digital'],
-  ['Vídeos, Filmes e CARCKHÉ', 'video'],
+  ['Vídeos, Filmes e Cinema', 'video'],
   ['Frameworks & Assistentes', 'assistente'],
   ['Claude Code', 'claude code'],
   ['Agentic OS', 'agentic os'],

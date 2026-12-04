@@ -8,7 +8,7 @@ const updatesToggle = document.getElementById('updatesToggle');
 // Estado da lista de atualizações
 let updatesExpanded = false;
 
-// Funçêo para criar um card
+// Função para criar um card
 function createCard(platform) {
     const card = document.createElement('div');
     card.className = 'card';
@@ -27,13 +27,13 @@ function createCard(platform) {
         <a href="${platform.url}" class="card-link" target="_blank" rel="noopener noreferrer">Acessar plataforma</a>
     `;
 
-    // Adicionar animaçêo de entrada
+    // Adicionar animação de entrada
     card.style.animation = 'fadeIn 0.5s ease';
 
     return card;
 }
 
-// Funçêo para renderizar todos os cards
+// Função para renderizar todos os cards
 function renderCards(platforms) {
     cardsGrid.innerHTML = '';
 
@@ -53,7 +53,7 @@ function renderCards(platforms) {
     });
 }
 
-// Funçêo de busca e filtro
+// Função de busca e filtro
 function filterCards(searchTerm) {
     const term = searchTerm.toLowerCase().trim();
 
@@ -85,7 +85,7 @@ searchInput.addEventListener('keypress', (e) => {
     }
 });
 
-// Adicionar animaçêo suave ao clicar nos cards
+// Adicionar animação suave ao clicar nos cards
 cardsGrid.addEventListener('click', (e) => {
     const card = e.target.closest('.card');
     if (card) {
@@ -96,13 +96,13 @@ cardsGrid.addEventListener('click', (e) => {
     }
 });
 
-// Funçêo para formatar data
+// Função para formatar data
 function formatDate(dateStr) {
     const date = new Date(dateStr + 'T00:00:00');
     return date.toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit' });
 }
 
-// Funçêo para criar item de atualizaçêo
+// Função para criar item de atualização
 function createUpdateItem(update) {
     const item = document.createElement('a');
     item.className = 'update-item';
@@ -120,7 +120,7 @@ function createUpdateItem(update) {
     return item;
 }
 
-// Funçêo para renderizar atualizações
+// Função para renderizar atualizações
 function renderUpdates(expanded = false) {
     if (!updatesList || !updatesData) return;
 
@@ -179,7 +179,7 @@ document.addEventListener('DOMContentLoaded', () => {
     console.log(`Total de plataformas: ${platformsData.length}`);
 });
 
-// Funçêo auxiliar para adicionar novas plataformas dinamicamente
+// Função auxiliar para adicionar novas plataformas dinamicamente
 function addPlatform(platform) {
     platformsData.push(platform);
     renderCards(platformsData);

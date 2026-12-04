@@ -7,7 +7,7 @@ const TITLES: Record<Locale, { title: string; og: string; alt: string; descripti
     title: 'Aprender Inteligência Artificial na prática | ARCKHÉ AI',
     og: 'ARCKHÉ AI — Aprenda, pratique e evolua com IA',
     alt: 'ARCKHÉ AI — Aprenda, pratique e evolua com inteligência artificial',
-    description: 'Formaçêo prática em inteligência artificial, agentes e automaçêo.',
+    description: 'Formação prática em inteligência artificial, agentes e automação.',
   },
   en: {
     title: 'Learn Artificial Intelligence in practice | ARCKHÉ AI',

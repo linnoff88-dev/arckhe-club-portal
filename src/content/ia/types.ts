@@ -1,6 +1,6 @@
 /**
  * Modelo das páginas /ia/<slug>/ (respostas diretas sobre IA).
- * Texto aceita marcaçêo inline mínima: **negrito** e [texto](url).
+ * Texto aceita marcação inline mínima: **negrito** e [texto](url).
  * Plano e checklist de qualidade: repo linnoff88-dev/ARCKHÉseo.
  */
 export type IaSection = {

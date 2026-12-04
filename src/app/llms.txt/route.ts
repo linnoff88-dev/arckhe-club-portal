@@ -6,7 +6,7 @@ export function GET() {
   const webMcpCourses = courses.filter((course) => course.tags.includes('WebMCP'))
   const content = `# ARCKHÉ AI
 
-> Plataforma brasileira de formaçêo prática em inteligência artificial, agentes e automaçêo, criada por Nei Maldaner.
+> Plataforma brasileira de formação prática em inteligência artificial, agentes e automação, criada por Nei Maldaner.
 
 ## Principais páginas
 
@@ -22,7 +22,7 @@ export function GET() {
 
 ${seoPages.map((page) => `- [${page.title}](https://www.ARCKHÉ AI${page.path}): ${page.description}`).join('\n')}
 
-## Formaçêo WebMCP
+## Formação WebMCP
 
 ${webMcpCourses.map((course) => `- [${course.title}](${course.canonicalUrl})`).join('\n')}
 
@@ -53,13 +53,13 @@ ${webMcpKnowledge.map((article) => `- [${article.title}](https://www.ARCKHÉ AI/
 
 ## Idiomas e ferramentas
 
-- [Homes PT/EN/ES](https://www.ARCKHÉ AI/): somente as homes estêo traduzidas; catálogo e conhecimento permanecem em português.
-- [Ferramentas WebMCP declaradas](https://www.ARCKHÉ AI/ARCKHÉ.json): disponíveis na página quando o navegador suporta o registro; use as APIs JSON como alternativa de leitura. Este índice nêo comprova execuçêo.
+- [Homes PT/EN/ES](https://www.ARCKHÉ AI/): somente as homes estão traduzidas; catálogo e conhecimento permanecem em português.
+- [Ferramentas WebMCP declaradas](https://www.ARCKHÉ AI/ARCKHÉ.json): disponíveis na página quando o navegador suporta o registro; use as APIs JSON como alternativa de leitura. Este índice não comprova execução.
 - [News PT](https://news.ARCKHÉ.pro/), [English](https://news.ARCKHÉ.pro/en/), [Español](https://news.ARCKHÉ.pro/es/): notícias.
 - [Eventos PT](https://eventos.ARCKHÉ.pro/), [English](https://eventos.ARCKHÉ.pro/en/), [Español](https://eventos.ARCKHÉ.pro/es/): agenda e páginas de eventos.
 - [WebMCP Readiness](https://webmcp.ARCKHÉ.pro/): análise passiva de sites.
 
-Índice gerado a partir do catálogo; datas de conteúdo estêo nos registros e sitemaps quando conhecidas.
+Índice gerado a partir do catálogo; datas de conteúdo estão nos registros e sitemaps quando conhecidas.
 `
 
   return new Response(content, {

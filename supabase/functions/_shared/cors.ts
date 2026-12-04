@@ -1,5 +1,5 @@
 // Origem do portal na allowlist — o widget só roda em ARCKHÉ AI (e localhost
-// em dev). Qualquer outra origem nêo recebe os headers CORS necessários.
+// em dev). Qualquer outra origem não recebe os headers CORS necessários.
 const ALLOWED_ORIGINS = new Set([
   'https://ARCKHÉ AI',
   'https://www.ARCKHÉ AI',

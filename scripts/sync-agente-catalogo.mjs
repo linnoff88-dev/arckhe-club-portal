@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Sincroniza o catálogo que o agente de chat consulta (tabela catalogo_fichas,
-// Supabase inema-agente) com o que o INEMA tem de verdade hoje.
+// Supabase inema-agente) com o que o ARCKHÉ tem de verdade hoje.
 //
 // Antes (até 2026-09-25) o agente só via as 54 fichas escritas à mão em
 // ~/projetos/aiv/catalogo, sincronizadas uma vez no lançamento — e respondia
@@ -83,7 +83,7 @@ export function montarFichas() {
       slug: `wiki-${w.slug}`, tipo: 'ferramenta',
       url: `https://www.inema.pro/cerebro/wiki/${w.slug}`,
       titulo: `${w.nome}${w.aliases?.length ? ` (${w.aliases.slice(0, 6).join(', ')})` : ''}`,
-      resumo: `[INEMA.PRO] ${oQueE}`,
+      resumo: `[ARCKHÉ.PRO] ${oQueE}`,
     }));
   }
 
@@ -95,7 +95,7 @@ export function montarFichas() {
       slug: `cerebro-${t.grupo_slug}-${t.topico}`, tipo: 'cerebro',
       url: `https://www.inema.pro/cerebro/${t.grupo_slug}/${t.topico}`,
       titulo: `${t.grupo}: ${String(t.titulo ?? '').replace(/…$/, '')}`,
-      resumo: `[INEMA.PRO] ${t.resumo ?? ''} ${assuntos}`,
+      resumo: `[ARCKHÉ.PRO] ${t.resumo ?? ''} ${assuntos}`,
       atualizado_em: /^\d{4}-\d{2}-\d{2}$/.test(t.data ?? '') ? t.data : hoje,
     }));
   }

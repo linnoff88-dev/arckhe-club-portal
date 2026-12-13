@@ -12,7 +12,7 @@ export default function RootShell({ lang, children }: { lang: string; children: 
     <html lang={lang}>
       <head>
         <link rel="describedby" href="/llms.txt" type="text/plain" />
-        <link rel="alternate" href="/inema.json" type="application/json" title="INEMA discovery" />
+        <link rel="alternate" href="/arckhe.json" type="application/json" title="ARCKHÉ AI discovery" />
         {originTrialToken && originTrialMode === 'third-party' ? (
           <Script src="/api/webmcp-origin-trial/" strategy="beforeInteractive" />
         ) : originTrialToken ? (

@@ -1,14 +1,14 @@
-# Portal INEMA
+# Portal ARCKHÉ AI
 
-Portal centralizado de acesso a cursos e plataformas educacionais do INEMA.
+Portal centralizado de acesso a cursos e plataformas educacionais do ARCKHÉ AI.
 
 ## WebMCP Origin Trial
 
 - Cadastro oficial: https://developer.chrome.com/origintrials/#/view_trial/4163014905550602241
-- Em 30/08/2026, a mesma conta cadastrou `https://www.inema.club`,
-  `https://inema.pro` (com subdomínios) e `https://inema.vip` (com subdomínios).
+- Em 30/08/2026, a mesma conta cadastrou `https://linnoff88-dev.github.io/arckhe-club-portal/arckhe-club-portal`,
+  `https://arckhe.pro` (com subdomínios) e `https://arckhe.vip` (com subdomínios).
 - Os três tokens atuais expiram em 17/11/2026.
-- O token do INEMA.club foi emitido para `https://www.inema.club` com
+- O token do ARCKHÉ AI foi emitido para `https://linnoff88-dev.github.io/arckhe-club-portal/arckhe-club-portal` com
   Third-party matching e é entregue por `/api/webmcp-origin-trial/`.
 - O valor fica em `.env.local`/Vercel e não deve ser commitado.
 
@@ -81,7 +81,7 @@ git init
 git add .
 
 # Fazer commit
-git commit -m "Initial commit: Portal INEMA"
+git commit -m "Initial commit: Portal ARCKHÉ AI"
 
 # Adicionar remote
 git remote add origin https://github.com/seu-usuario/nome-do-repo.git
@@ -156,7 +156,7 @@ Sugestões e melhorias são bem-vindas!
 
 ---
 
-**Portal INEMA** - Desenvolvido com ❤️ para educação
+**Portal ARCKHÉ AI** - Desenvolvido com ❤️ para educação
 
 ## Descoberta entre sistemas
 

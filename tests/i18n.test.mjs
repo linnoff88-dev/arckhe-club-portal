@@ -50,6 +50,6 @@ test('translated-courses.ts: ids únicos por locale e url github.io ou inema', (
     const key = `${locale}:${id}`
     assert.ok(!seen.has(key), `duplicado ${key}`)
     seen.add(key)
-    assert.match(url, /^https:\/\/(inematds\.github\.io|[a-z.]*inema\.(pro|club))\//, `url fora do padrão: ${url}`)
+    assert.match(url, /^https:\/\/(linnoff88-dev\.github\.io|[a-z.]*inema\.(pro|club))\//, `url fora do padrão: ${url}`)
   }
 })

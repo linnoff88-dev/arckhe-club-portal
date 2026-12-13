@@ -121,7 +121,7 @@ let totalCost = 0
 const report = []
 for (const url of urls) {
   try {
-    const res = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0 INEMA-syllabus' }, redirect: 'follow' })
+    const res = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0 ARCKHÉ-syllabus' }, redirect: 'follow' })
     if (!res.ok) throw new Error(`HTTP ${res.status}`)
     // O bloco de link de volta (inema-backlink:v1, posto pelo inemaseo) não é conteúdo do curso:
     // sai antes do hash, senão toda ficha "muda" e é re-extraída (o LLM varia a cada rodada).

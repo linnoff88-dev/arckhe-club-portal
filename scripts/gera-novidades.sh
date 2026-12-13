@@ -1,5 +1,5 @@
 #!/bin/bash
-# Últimas Novidades do portal: lê o tópico de anúncios do INEMA.VIP no Telegram
+# Últimas Novidades do portal: lê o tópico de anúncios do ARCKHÉ AI.VIP no Telegram
 # e regenera src/data/novidades.ts, commitando + pushando quando muda.
 #
 # Roda às 01:45 — no fim da cadeia noturna (cerebro-vip 00:30 termina ~01:15,
@@ -11,7 +11,7 @@
 #   45 1 * * * /home/nmaldaner/projetos/portal/scripts/gera-novidades.sh >> /home/nmaldaner/projetos/portal/logs/novidades.log 2>&1
 
 set -e
-trap '/home/nmaldaner/bin/inema-notify "🚨 portal (01:45): geração das Últimas Novidades FALHOU na linha $LINENO. Ver logs/novidades.log" || true' ERR
+trap '/home/nmaldaner/bin/arckhe-notify "🚨 portal (01:45): geração das Últimas Novidades FALHOU na linha $LINENO. Ver logs/novidades.log" || true' ERR
 
 # cron não herda env
 export PATH="/usr/local/bin:/usr/bin:/bin:$HOME/.local/bin"
@@ -21,7 +21,7 @@ cd "$PORTAL"
 mkdir -p logs
 
 echo ""
-echo "═══════ NOVIDADES INEMA.VIP — $(date '+%Y-%m-%d %H:%M:%S') ═══════"
+echo "═══════ NOVIDADES ARCKHÉ AI.VIP — $(date '+%Y-%m-%d %H:%M:%S') ═══════"
 
 /usr/bin/node scripts/gera-novidades.mjs
 # Traduz os títulos/resumos novos pra EN/ES (cache em src/data/feeds-i18n.json); sem key/rede, mantém PT.
@@ -36,6 +36,6 @@ fi
 # roda headless e não pode depender do git config local estar correto.
 git add src/data/novidades.ts src/data/feeds-i18n.json
 git -c user.name=NeiMaldaner -c user.email=nei.maldaner2014@gmail.com \
-    commit -q -m "chore: últimas novidades do INEMA.VIP ($(date '+%Y-%m-%d'))"
+    commit -q -m "chore: últimas novidades do ARCKHÉ AI.VIP ($(date '+%Y-%m-%d'))"
 git push -q origin main
 echo "push ok — $(git log --oneline -1)"

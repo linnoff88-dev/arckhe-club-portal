@@ -18,7 +18,7 @@ test('legacy knowledge snapshot is unique and does not collide with local articl
   assert.equal(new Set(pages.map(p => p.url)).size, pages.length)
   const local = [...read('src/data/webmcp-knowledge.ts').matchAll(/slug: '([^']+)'/g)].map(m => m[1])
   for (const page of pages) {
-    assert.ok(page.url.startsWith('https://www.inema.club/conhecimento/'))
+    assert.ok(page.url.startsWith('https://www.ARCKHÉ/conhecimento/'))
     assert.ok(!local.some(slug => page.url.endsWith(`/${slug}/`)))
     if (page.lastModified) assert.match(page.lastModified, /^\d{4}-\d{2}-\d{2}$/)
   }

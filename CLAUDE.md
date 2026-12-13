@@ -1,4 +1,4 @@
-# Portal INEMA — Guia de Atualizações
+# Portal ARCKHÉ AI — Guia de Atualizações
 
 ## Conta / autor dos commits
 
@@ -12,7 +12,7 @@ Este é o autor deste repo em qualquer situação — não existe default ou fal
 
 ## Arquitetura
 
-App **Next.js 16 (App Router)** hospedado no **Vercel**, servindo `inema.club`. Deploy é automático via webhook GitHub → Vercel ao dar push em `main`.
+App **Next.js 16 (App Router)** hospedado no **Vercel**, servindo `arckhe`. Deploy é automático via webhook GitHub → Vercel ao dar push em `main`.
 
 **Arquivos legados (NÃO EDITAR mais — ignorados em produção):**
 - `data.js`, `index.html`, `styles.css`, `script.js` — vestígios da versão estática antiga. O Vercel/Next ignora.
@@ -27,11 +27,11 @@ App **Next.js 16 (App Router)** hospedado no **Vercel**, servindo `inema.club`. 
 
 O topo do `Portal.tsx` tem `const SHOW_DETALHES = false`. Ele esconde, **sem apagar nada**: o grid de cursos, a busca, o grid de projetos, os itens dentro dos blocos de trilha e a seção de repositórios GitHub. Religar pra `true` traz tudo de volta.
 
-A home hoje: header → evento → Trilha para Iniciantes (completa) → 3 quadros de "Últimas Atualizações" (cursos, projetos, repositório) → banner Perfis IA → banners → "Trilhas de Aprendizado do INEMA.PRO" (só títulos, em grade) → Projetos (chamada única "+400", botão pro `inema.pro`) → Telegram → social → footer.
+A home hoje: header → evento → Trilha para Iniciantes (completa) → 3 quadros de "Últimas Atualizações" (cursos, projetos, repositório) → banner Perfis IA → banners → "Trilhas de Aprendizado do ARCKHÉ AI.PRO" (só títulos, em grade) → Projetos (chamada única "+400", botão pro `arckhe.pro`) → Telegram → social → footer.
 
-**Os arrays continuam sendo mantidos normalmente** — `platformsData` e `communityProjects` alimentam o `pro.inema.club` via `courses.data.json` → `cursos.json`/`projetos.json` → `base.json`. Não pare de atualizá-los só porque não renderizam mais aqui.
+**Os arrays continuam sendo mantidos normalmente** — `platformsData` e `communityProjects` alimentam o `pro.arckhe` via `courses.data.json` → `cursos.json`/`projetos.json` → `base.json`. Não pare de atualizá-los só porque não renderizam mais aqui.
 
-Snapshot estático da home anterior: `public/index2.html` → `https://inema.club/index2.html`.
+Snapshot estático da home anterior: `public/index2.html` → `https://arckhe/index2.html`.
 
 ## Idiomas (i18n) — desde 2026-09-14
 
@@ -46,19 +46,19 @@ Portal único, um idioma por rota: `/` (PT), `/en/`, `/es/`. Sem redirect por `A
 - Widget do chat: textos do launcher, placeholder, botão e avisos em `WIDGET_TEXT` dentro de `src/components/AgenteChat/widget.ts` (pt/en/es), lidos de `document.documentElement.lang`.
 - **Links para Eventos:** `src/i18n/eventos.ts` centraliza as 22 páginas PT/EN/ES do `inemaeventos`. Menu, banners, feeds e cliques rastreados passam por `localizedEventUrl()`, preservando parâmetros e âncoras. Diretórios usam `<área>/<idioma>/`; arquivos HTML usam `<pasta>/<idioma>/<arquivo>.html`. Ao criar uma área, acompanhar o mapa `inemaeventos/i18n/routes.json` (repo irmão `inemaeventos`). URLs desconhecidas permanecem intactas, sem inventar tradução.
 - **Banners por idioma:** `public/doc/<en|es>/<mesmo nome>` com o mesmo tamanho e formato do PT; a lista do que tem versão está em `src/i18n/images.ts` (`LOCALIZED_IMAGES`) e o `Portal.tsx` passa todo `src` por `localizedSrc()`. Banner novo em PT → gerar EN/ES com o **Codex** (`codex exec -i <png> "..."`, feature `image_generation`; Magnific NÃO é autorizada pra isso), ajustar ao tamanho original e adicionar o nome no set. Sem versão, cai no PT.
-- **Telegram e redes sociais em EN/ES:** enquanto não existem grupos/perfis por idioma, as seções mostram só um aviso + link (`inema.vip` e os perfis principais). Quando o usuário passar os grupos EN/ES, trocar o bloco `locale !== 'pt'` dessas seções por listas por idioma (dicionário).
+- **Telegram e redes sociais em EN/ES:** enquanto não existem grupos/perfis por idioma, as seções mostram só um aviso + link (`arckhe.vip` e os perfis principais). Quando o usuário passar os grupos EN/ES, trocar o bloco `locale !== 'pt'` dessas seções por listas por idioma (dicionário).
 - **Feeds (Novidades, Atualizações de Cursos/Projetos) em EN/ES:** `scripts/traduz-feeds.mjs` traduz via Groq (`openai/gpt-oss-120b`, key em `~/projetos/openpcbotv2/.env`) os 20 itens visíveis de cada quadro + todas as novidades, incremental, cache em **`src/data/feeds-i18n.json`** (commitado; o `Portal.tsx` lê com `tr()`, fallback PT). Roda dentro do `npm run gen:data` e do `gera-novidades.sh` (01:45). Rate limit da Groq é 8k tokens/min: o script espera e tenta de novo; o que não conseguir fica em PT até a próxima rodada.
-- **Catálogo `/cursos/` em 3 idiomas (2026-09-24):** `/en/cursos/` e `/es/cursos/` usam `src/components/CoursesIndex.tsx` (textos em `coursesPage` dos dicionários): no topo os cursos `kind: 'curso'` de `translated-courses.ts` no idioma, depois o catálogo completo em PT. Fichas `/cursos/<slug>/` seguem só em PT. Links do menu por idioma: `coursesPath()` e `newsUrl()` em `src/i18n/locales.ts`; Buscas, INEMA.PRO e Aprender IA não têm EN/ES e aparecem com "(PT)" no menu.
+- **Catálogo `/cursos/` em 3 idiomas (2026-09-24):** `/en/cursos/` e `/es/cursos/` usam `src/components/CoursesIndex.tsx` (textos em `coursesPage` dos dicionários): no topo os cursos `kind: 'curso'` de `translated-courses.ts` no idioma, depois o catálogo completo em PT. Fichas `/cursos/<slug>/` seguem só em PT. Links do menu por idioma: `coursesPath()` e `newsUrl()` em `src/i18n/locales.ts`; Buscas, ARCKHÉ AI.PRO e Aprender IA não têm EN/ES e aparecem com "(PT)" no menu.
 - Fora do escopo por enquanto: `/cursos/<slug>/`, `/conhecimento/`, `feed.xml` e `llms.txt` ficam só em PT.
 
-## Últimas Novidades (feed do INEMA.VIP) — automático
+## Últimas Novidades (feed do ARCKHÉ AI.VIP) — automático
 
 Seção da home logo **antes** de "Últimas Atualizações de Cursos". Vem do tópico
-`306` do grupo INEMA.VIP no Telegram, que já é um feed curado pelo Nei: cada
+`306` do grupo ARCKHÉ AI.VIP no Telegram, que já é um feed curado pelo Nei: cada
 anúncio é um bloco fechado por uma linha de `=====`.
 
 - `scripts/gera-novidades.mjs` — parser. Resolve `t.me/c/<grupo>/<topico>` para a
-  rota **same-origin** `https://www.inema.pro/cerebro/<slug>/<id>`, **só emite o
+  rota **same-origin** `https://www.arckhe.pro/cerebro/<slug>/<id>`, **só emite o
   item se a chave já existe no `cerebro.json`** (senão espera o ciclo seguinte,
   nada de 404), e puxa o `**Resumo curto**` do
   `out2/<grupo>/<topico>/resumo.md`. Bloco sem link do Cérebro também vira
@@ -66,7 +66,7 @@ anúncio é um bloco fechado por uma linha de `=====`.
 
   **Três filtros, e só** (a curadoria é do Nei, não nossa):
   1. *fonte do Nei* — mensagem de membro nunca entra no item. `AUTORES_NEI` =
-     `Desconhecido` (ele posta como admin anônimo) e `INEMA`; qualquer autor
+     `Desconhecido` (ele posta como admin anônimo) e `ARCKHÉ AI`; qualquer autor
      nomeado é membro ou bot.
   2. *não é resposta* — bloco em que um membro falou e que não anuncia nada
      (sem link do Cérebro) é conversa: o que o Nei escreveu ali é resposta dele.
@@ -80,9 +80,9 @@ anúncio é um bloco fechado por uma linha de `=====`.
 - Cron: `45 1 * * *`. Tem que ser **depois do cerebro-vip** (00:30, termina ~01:15)
   **e do `sync-cerebro.sh` do inemapro-mono** (01:30), que baka o `cerebro.json`.
 
-**Não linkar pro `cvip.inema.pro/<slug>/<id>.html` direto**: aquele host responde
-`307 -> inema.pro/` e o assinante cai no `/entrar` sem retorno, perdendo o destino.
-O link certo é sempre a rota `/cerebro` do `inema.pro` — mesmo motivo do fix
+**Não linkar pro `cvip.arckhe.pro/<slug>/<id>.html` direto**: aquele host responde
+`307 -> arckhe.pro/` e o assinante cai no `/entrar` sem retorno, perdendo o destino.
+O link certo é sempre a rota `/cerebro` do `arckhe.pro` — mesmo motivo do fix
 `c561bd7` no inemapro-mono.
 
 Mexeu no id `#novidades`? Ele está em `PORTAL_ANCHORS` (desde 2026-09-25) — se
@@ -95,7 +95,7 @@ renomear, atualize lá e rode `npx supabase functions deploy chat`.
 - `_shared/tools.ts` → `PORTAL_ANCHORS`, enum fechado de rotas do `navigate_to`. Hoje: `#novidades`, `#trilha-iniciantes`, `#trilhas`, `#projetos`, `#comunidade`, `#telegram`, `#social` (+ as páginas-guia). Tools: `navigate_to`, `registrar_pedido`, `capture_lead`. **Mexeu em seção da home? Atualize aqui**, senão o agente leva o visitante pra âncora morta.
 - `_shared/prompts.ts` → system prompt, com o mapa do site e a arquitetura de ofertas.
 
-O catálogo que o agente cita vive na tabela `catalogo_fichas` (Supabase `inema-agente`, ref `tmhtudrhvidjdnessnrd`). Dois tipos de linha:
+O catálogo que o agente cita vive na tabela `catalogo_fichas` (Supabase `arckhe-agente`, ref `tmhtudrhvidjdnessnrd`). Dois tipos de linha:
 
 - **Fichas curadas** (slug sem prefixo, ~54): espelham as páginas do repo `NeiMaldaner/conhecimento` (servidas em `/conhecimento/*` via rewrite no `src/proxy.ts`), vindas de `~/projetos/aiv/catalogo` (sync manual `aiv/scripts/sync-catalogo-supabase.mjs`). Mudou a ficha? Atualize a página **e** a linha da tabela. Só essas entram no enum `/conhecimento/<slug>/` do `navigate_to`.
 - **Fichas geradas** (prefixos `pro-`, `wiki-`, `cerebro-`, `novidade-`, ~3,2 mil): `scripts/sync-agente-catalogo.mjs` (cron **02:30**, log em `logs/sync-agente-catalogo.log`) monta a partir de `inemapro-mono/apps/pro/data/{catalog,wiki,cerebro}.json` + `src/data/novidades.ts`. Upsert por slug; o que some da fonte é apagado. Criado em 2026-09-25: antes o agente só via as 54 curadas (sync único em 10/07) e respondia "não tenho registro" pra Hermes, Agnes, NVIDIA, avatar…
@@ -125,7 +125,7 @@ Entrar em **ordem alfabética por title**. ID = `MAX(id) + 1`.
   description: 'Descrição breve, 1-2 frases.',
   icon: '📚',
   tags: ['Tag1', 'Tag2', 'IA'],
-  url: 'https://inematds.github.io/repo/',
+  url: 'https://linnoff88-dev.github.io/arckhe-club-portal/repo/',
 },
 ```
 
@@ -134,7 +134,7 @@ Entrar em **ordem alfabética por title**. ID = `MAX(id) + 1`.
 Adicionar no **topo** (mais recente primeiro):
 
 ```ts
-{ date: '2026-MM-DD', title: 'NOME — Subtítulo', type: 'novo', url: 'https://inematds.github.io/repo/' },
+{ date: '2026-MM-DD', title: 'NOME — Subtítulo', type: 'novo', url: 'https://linnoff88-dev.github.io/arckhe-club-portal/repo/' },
 ```
 
 `type` ∈ `'novo' | 'atualizado'`.
@@ -144,7 +144,7 @@ Adicionar no **topo** (mais recente primeiro):
 Se o curso pertence a uma trilha existente (Claude Code, Agentes Jarvis, etc), adicionar o item à lista hardcoded no `Portal.tsx`. Procurar pelo bloco da trilha e inserir:
 
 ```ts
-{ href: 'https://inematds.github.io/repo/', label: 'nome-curto', desc: 'Descrição curta' },
+{ href: 'https://linnoff88-dev.github.io/arckhe-club-portal/repo/', label: 'nome-curto', desc: 'Descrição curta' },
 ```
 
 Desde 2026-08-01 os itens de trilha **não renderizam** na home (só os títulos das trilhas aparecem) — mas continue adicionando: o dado fica preservado e volta com `SHOW_DETALHES = true`.
@@ -161,13 +161,13 @@ Vercel detecta o push e dispara build automaticamente. Build leva ~1-2 min. Cach
 
 ## Como verificar que apareceu no ar
 
-1. Vercel dashboard: https://vercel.com/dashboard → projeto portal-inema → Deployments. Confirmar que o último deploy está `Ready`.
-2. `fetch('https://inema.club/')` no terminal e procurar pelo slug do repo.
+1. Vercel dashboard: https://vercel.com/dashboard → projeto portal-arckhe → Deployments. Confirmar que o último deploy está `Ready`.
+2. `fetch('https://arckhe/')` no terminal e procurar pelo slug do repo.
 3. Se Vercel falhar, ler o build log. Erro comum: TypeScript fora de tipo em `courses.ts` (faltou vírgula, tag duplicada).
 
 ## Buscar dados de um curso novo
 
-Quando o user manda só a URL do curso (`https://inematds.github.io/X/`), usar WebFetch / fetch direto pra extrair:
+Quando o user manda só a URL do curso (`https://linnoff88-dev.github.io/arckhe-club-portal/X/`), usar WebFetch / fetch direto pra extrair:
 - Título completo
 - Descrição (primeira frase do hero ou meta description)
 - Trilhas / módulos / duração (se aparecer)
@@ -179,7 +179,7 @@ Fonte única: `src/data/videos.ts`. Vídeo novo publicado (explicavideos, shorts
 - Escopo: tudo o que o **Explicavideos** publicou desde o início (versão final v2), cada vídeo com link do MP4 por idioma. Nada reprovado pelo Nei.
 - 16:9 com player próprio → entrada em `videosExplicativos` (card com link pro player + `videos` com os MP4 por idioma; conferir os nomes reais no release, ex.: LOOP-R usa `-en-en.mp4`); vertical 9:16 → vídeo numa série de `seriesShorts` (toca na página; MP4 em GitHub Release).
 - Pôster em `public/videos/<id>.jpg`: `ffmpeg -ss 40 -i <url-do-mp4> -frames:v 1 -vf scale=960:-2 -q:v 4 <id>.jpg` (shorts: `-ss 1.5`, `scale=540:-2`). Conferir que o quadro não saiu preto.
-- Atualizar `VIDEOS_UPDATED` (vai pro sitemap). Lista das produções do Explicavideos: seção "Tudo o que o Explicavideos já produziu" do guia `inematds.github.io/explicavideos/guia/`.
+- Atualizar `VIDEOS_UPDATED` (vai pro sitemap). Lista das produções do Explicavideos: seção "Tudo o que o Explicavideos já produziu" do guia `https://linnoff88-dev.github.io/arckhe-club-portal/guia/`.
 - Só PT por enquanto (não há `/en/videos` nem `/es/videos`).
 
 ## Comunidade — repositórios GitHub
@@ -191,20 +191,20 @@ Listagem no portal: 12 mais recentes (excluindo `portal`) + 6 com mais estrelas.
 - Topo esquerdo do header
 - Imagem: `public/doc/conviteinemap.png` (120px)
 - Texto: "Participe da Comunidade" (1.1rem)
-- Link: https://inema.vip
+- Link: https://arckhe.vip
 
 ## GUIAS DE PROJETO (≠ cursos)
 
-Guia de projeto = página landing+guia (padrão INEMA, skill `projetos-landing-guia`) de um **projeto** da comunidade. **Nunca entra em cursos** (`platformsData`/`updatesData`). Entra na seção **Projetos** e no quadro **"Últimas Atualizações de Projetos"**.
+Guia de projeto = página landing+guia (padrão ARCKHÉ AI, skill `projetos-landing-guia`) de um **projeto** da comunidade. **Nunca entra em cursos** (`platformsData`/`updatesData`). Entra na seção **Projetos** e no quadro **"Últimas Atualizações de Projetos"**.
 
 **Onde fica no código:**
 - `src/components/Portal.tsx` → array `communityProjects` (seção "Projetos"). Renderizado em **ordem alfabética** (`sortedProjects` com `localeCompare`). Card do guia: `badge: 'Guia'`, `url` = a URL do guia.
 - `src/data/courses.ts` → `projectUpdatesData` (tipo `Update`) alimenta o quadro "Últimas Atualizações de Projetos" no `Portal.tsx`. Adicionar no topo.
 
-**Hospedagem (GitHub Pages, org `inematds`):** decidir por repo:
-- Repo do projeto **sem** Pages → publicar o guia num branch **`gh-pages`** do próprio repo (não toca o `main`/app). URL limpa: `inematds.github.io/<slug>/`.
-- Repo que **já serve** Pages, ou repo **externo**, ou **sem** repo → repo dedicado **`inematds/<slug>-guia`** (Pages do `main`). URL: `inematds.github.io/<slug>-guia/`.
-- Checar antes: `gh api repos/inematds/<slug>/pages` (200 = já tem Pages).
+**Hospedagem (GitHub Pages, org `linnoff88-dev`):** decidir por repo:
+- Repo do projeto **sem** Pages → publicar o guia num branch **`gh-pages`** do próprio repo (não toca o `main`/app). URL limpa: `https://linnoff88-dev.github.io/arckhe-club-portal/<slug>/`.
+- Repo que **já serve** Pages, ou repo **externo**, ou **sem** repo → repo dedicado **`linnoff88-dev/<slug>-guia`** (Pages do `main`). URL: `https://linnoff88-dev.github.io/arckhe-club-portal/<slug>-guia/`.
+- Checar antes: `gh api repos/linnoff88-dev/<slug>/pages` (200 = já tem Pages).
 
 **Ferramentas reutilizáveis** (build feito em 2026-06-20, ~34 guias):
 - `~/projetos/guias-build/` — uma subpasta por guia (`<slug>/index.html` + `.nojekyll`), fonte local para editar/re-publicar.

@@ -17,9 +17,9 @@ export function coursesPath(locale: Locale): string {
   return `${localeHome(locale)}cursos/`
 }
 
-/** news.inema.pro tem /en/ e /es/; PT fica na raiz. */
+/** news.arckhe.pro tem /en/ e /es/; PT fica na raiz. */
 export function newsUrl(locale: Locale): string {
-  return locale === DEFAULT_LOCALE ? 'https://news.inema.pro' : `https://news.inema.pro/${locale}/`
+  return locale === DEFAULT_LOCALE ? 'https://news.arckhe.pro' : `https://news.arckhe.pro/${locale}/`
 }
 
 export function isLocale(value: string): value is Locale {

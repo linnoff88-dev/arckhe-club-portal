@@ -1,34 +1,34 @@
 {
   "schema_version": "1.0",
-  "id": "inema.portal",
-  "name": "INEMA.club",
-  "url": "https://www.inema.club/",
+  "id": "arckhe.portal",
+  "name": "ARCKHÉ AI",
+  "url": "https://linnoff88-dev.github.io/arckhe-club-portal/",
   "languages": [
     "pt-BR",
     "en",
     "es"
   ],
   "access": "public",
-  "description": "Cursos, projetos, trilhas e conhecimento público sobre inteligência artificial do INEMA.",
+  "description": "Cursos, projetos, trilhas e conhecimento público sobre inteligência artificial do ARCKHÉ AI.",
   "discovery": {
-    "llms": "https://www.inema.club/llms.txt",
-    "robots": "https://www.inema.club/robots.txt",
+    "llms": "https://linnoff88-dev.github.io/arckhe-club-portal/llms.txt",
+    "robots": "https://linnoff88-dev.github.io/arckhe-club-portal/robots.txt",
     "sitemaps": [
-      "https://www.inema.club/sitemap.xml",
-      "https://www.inema.club/courses-sitemap.xml"
+      "https://linnoff88-dev.github.io/arckhe-club-portal/sitemap.xml",
+      "https://linnoff88-dev.github.io/arckhe-club-portal/courses-sitemap.xml"
     ],
     "catalogs": [
-      "https://www.inema.club/api/courses/",
-      "https://www.inema.club/api/projects/",
-      "https://www.inema.club/api/trails/",
-      "https://www.inema.club/api/knowledge/",
-      "https://www.inema.club/api/updates/"
+      "https://linnoff88-dev.github.io/arckhe-club-portal/api/courses/",
+      "https://linnoff88-dev.github.io/arckhe-club-portal/api/projects/",
+      "https://linnoff88-dev.github.io/arckhe-club-portal/api/trails/",
+      "https://linnoff88-dev.github.io/arckhe-club-portal/api/knowledge/",
+      "https://linnoff88-dev.github.io/arckhe-club-portal/api/updates/"
     ]
   },
   "related_systems": [
     {
-      "id": "inema.news",
-      "url": "https://news.inema.pro/",
+      "id": "arckhe.news",
+      "url": "https://news.arckhe.pro/",
       "languages": [
         "pt-BR",
         "en",
@@ -36,8 +36,8 @@
       ]
     },
     {
-      "id": "inema.eventos",
-      "url": "https://eventos.inema.pro/",
+      "id": "arckhe.eventos",
+      "url": "https://eventos.arckhe.pro/",
       "languages": [
         "pt-BR",
         "en",
@@ -45,21 +45,21 @@
       ]
     },
     {
-      "id": "inema.webmcp-readiness",
-      "url": "https://webmcp.inema.pro/",
+      "id": "arckhe.webmcp-readiness",
+      "url": "https://webmcp.arckhe.pro/",
       "languages": [
         "pt-BR"
       ]
     },
     {
-      "id": "inema.cerebro-vip",
-      "url": "https://cvip.inema.pro/",
+      "id": "arckhe.cerebro-vip",
+      "url": "https://cvip.arckhe.pro/",
       "access": "subscription"
     }
   ],
   "webmcp": {
     "status": "declared_in_source",
-    "page": "https://www.inema.club/",
+    "page": "https://linnoff88-dev.github.io/arckhe-club-portal/",
     "requires": "Browser support and successful page registration",
     "tools": [
       "buscar_cursos",
@@ -74,10 +74,10 @@
     "runtime_verified": false
   },
   "localized_urls": {
-    "pt-BR": "https://www.inema.club/",
-    "en": "https://www.inema.club/en/",
-    "es": "https://www.inema.club/es/"
+    "pt-BR": "https://linnoff88-dev.github.io/arckhe-club-portal/",
+    "en": "https://linnoff88-dev.github.io/arckhe-club-portal/en/",
+    "es": "https://linnoff88-dev.github.io/arckhe-club-portal/es/"
   },
-  "manifest_note": "Manifesto de descoberta próprio do INEMA; não é um registro de ferramentas WebMCP.",
+  "manifest_note": "Manifesto de descoberta próprio do ARCKHÉ AI; não é um registro de ferramentas WebMCP.",
   "repository": "https://github.com/NeiMaldaner/portal"
 }

@@ -1,13 +1,13 @@
-// Origem do portal na allowlist — o widget só roda em inema.club (e localhost
+// Origem do portal na allowlist — o widget só roda em arckhe (e localhost
 // em dev). Qualquer outra origem não recebe os headers CORS necessários.
 const ALLOWED_ORIGINS = new Set([
-  'https://inema.club',
-  'https://www.inema.club',
+  'https://arckhe',
+  'https://linnoff88-dev.github.io/arckhe-club-portal/arckhe-club-portal',
   'http://localhost:3000',
 ]);
 
 export function corsHeaders(origin: string | null): HeadersInit {
-  const allowOrigin = origin && ALLOWED_ORIGINS.has(origin) ? origin : 'https://inema.club';
+  const allowOrigin = origin && ALLOWED_ORIGINS.has(origin) ? origin : 'https://arckhe';
   return {
     'Access-Control-Allow-Origin': allowOrigin,
     'Access-Control-Allow-Headers': 'authorization, x-client-info, apikey, content-type',

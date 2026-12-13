@@ -12,10 +12,10 @@ export default function robots(): MetadataRoute.Robots {
         allow: '/',
       },
     ],
-    host: 'https://www.inema.club',
+    host: 'https://linnoff88-dev.github.io/arckhe-club-portal/arckhe-club-portal',
     sitemap: [
-      'https://www.inema.club/sitemap.xml',
-      'https://www.inema.club/courses-sitemap.xml',
+      'https://linnoff88-dev.github.io/arckhe-club-portal/sitemap.xml',
+      'https://linnoff88-dev.github.io/arckhe-club-portal/courses-sitemap.xml',
     ],
   }
 }

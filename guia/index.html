@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portal ARCKHÉ AI — ARCKHÉ AI</title>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-club-portal/capa/favicon.ico" type="image/x-icon">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
+.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:3rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
+.hero h1{font-size:2.3rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#AA85B1;margin:1rem auto;max-width:700px}
+.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
+.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
+.nav a:hover{border-color:#6C67BD;color:#6C67BD}
+.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}
+.wrap h2{color:#6C67BD;font-size:1.3rem;margin:1.8rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
+.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
+.wrap p{margin:.8rem 0}
+.wrap strong{color:#AA85B1}
+.wrap a{color:#697B93}
+.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.3rem}
+.wrap li{margin:.4rem 0}
+pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
+code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
+th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
+td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
+img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}
+.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
+.rodape a{color:#697B93}
+</style>
+</head>
+<body>
+<div class="hero"><h1>Portal ARCKHÉ AI</h1><p>Portal centralizado de acesso a cursos e plataformas educacionais do ARCKHÉ AI.</p></div>
+<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-club-portal/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-club-portal/guia/">Guia</a></div>
+<div class="wrap">
+<h1>Portal ARCKHÉ AI</h1>
+<p>Portal centralizado de acesso a cursos e plataformas educacionais do ARCKHÉ AI.</p>
+<h2>WebMCP Origin Trial</h2>
+<ul>
+<li>Cadastro oficial: https://developer.chrome.com/origintrials/#/view_trial/4163014905550602241</li>
+<li>Em 30/08/2026, a mesma conta cadastrou <code>https://linnoff88-dev.github.io/arckhe-club-portal/arckhe-club-portal</code>,</li>
+</ul>
+<p><code>https://arckhe.pro</code> (com subdomínios) e <code>https://arckhe.vip</code> (com subdomínios).</p>
+<ul>
+<li>Os três tokens atuais expiram em 17/11/2026.</li>
+<li>O token do ARCKHÉ AI foi emitido para <code>https://linnoff88-dev.github.io/arckhe-club-portal/arckhe-club-portal</code> com</li>
+</ul>
+<p>Third-party matching e é entregue por <code>/api/webmcp-origin-trial/</code>.</p>
+<ul>
+<li>O valor fica em <code>.env.local</code>/Vercel e não deve ser commitado.</li>
+</ul>
+<h2>🚀 Características</h2>
+<ul>
+<li>✅ <strong>100% HTML/CSS/JS puro</strong> - Sem dependências</li>
+<li>✅ <strong>Responsivo</strong> - Funciona em desktop, tablet e mobile</li>
+<li>✅ <strong>Busca em tempo real</strong> - Filtre plataformas por nome, descrição ou tags</li>
+<li>✅ <strong>Design moderno</strong> - Interface limpa e profissional</li>
+<li>✅ <strong>Pronto para GitHub Pages</strong> - Deploy direto</li>
+</ul>
+<h2>📁 Estrutura do Projeto</h2>
+<pre>
+Portal/
+├── index.html      # Estrutura principal do portal
+├── styles.css      # Estilos e design responsivo
+├── data.js         # Dados dos cursos e plataformas
+├── script.js       # Interatividade e funcionalidades
+└── README.md       # Este arquivo
+</pre>
+<h2>🎨 Personalização</h2>
+<h3>Editar Plataformas</h3>
+<p>Abra o arquivo <code>data.js</code> e edite o array <code>platformsData</code>:</p>
+<pre>
+{
+    id: 1,
+    title: &quot;Nome da Plataforma&quot;,
+    description: &quot;Descrição da plataforma...&quot;,
+    icon: &quot;📚&quot;,  // Emoji do card
+    tags: [&quot;Tag1&quot;, &quot;Tag2&quot;, &quot;Tag3&quot;],
+    url: &quot;https://url-da-plataforma.com&quot;
+}
+</pre>
+<h3>Personalizar Cores</h3>
+<p>Edite as variáveis CSS no arquivo <code>styles.css</code>:</p>
+<pre>
+:root {
+    --primary-color: #2563eb;
+    --primary-hover: #1d4ed8;
+    /* ... outras cores */
+}
+</pre>
+<h2>🌐 Deploy no GitHub Pages</h2>
+<h3>Método 1: Usando a Interface Web</h3>
+<p>1. Crie um repositório no GitHub</p>
+<p>2. Faça upload dos arquivos do portal</p>
+<p>3. Vá em <strong>Settings</strong> > <strong>Pages</strong></p>
+<p>4. Em <strong>Source</strong>, selecione a branch <code>main</code> e a pasta <code>/root</code></p>
+<p>5. Clique em <strong>Save</strong></p>
+<p>6. Aguarde alguns minutos e acesse: <code>https://seu-usuario.github.io/nome-do-repo/</code></p>
+<h3>Método 2: Usando Git (Linha de Comando)</h3>
+<pre>
+# Inicializar repositório
+git init
+
+# Adicionar arquivos
+git add .
+
+# Fazer commit
+git commit -m &quot;Initial commit: Portal ARCKHÉ AI&quot;
+
+# Adicionar remote
+git remote add origin https://github.com/seu-usuario/nome-do-repo.git
+
+# Enviar para GitHub
+git branch -M main
+git push -u origin main
+</pre>
+<p>Depois, ative o GitHub Pages nas configurações do repositório.</p>
+<h2>🔍 Funcionalidades</h2>
+<h3>Busca</h3>
+<ul>
+<li>Digite no campo de busca para filtrar plataformas</li>
+<li>Pressione <code>/</code> para focar no campo de busca</li>
+<li>Pressione <code>ESC</code> para limpar a busca</li>
+</ul>
+<h3>Cards Interativos</h3>
+<ul>
+<li>Hover para efeito de elevação</li>
+<li>Clique para acessar a plataforma</li>
+<li>Tags coloridas para categorização</li>
+</ul>
+<h2>📱 Responsividade</h2>
+<p>O portal se adapta automaticamente a:</p>
+<ul>
+<li>📱 <strong>Mobile</strong> (< 480px)</li>
+<li>📱 <strong>Tablet</strong> (481px - 768px)</li>
+<li>💻 <strong>Desktop</strong> (> 768px)</li>
+</ul>
+<h2>🛠️ Desenvolvimento Local</h2>
+<p>Para testar localmente, você pode:</p>
+<p>1. <strong>Abrir diretamente no navegador</strong></p>
+<ul>
+<li>Basta abrir o arquivo <code>index.html</code> no navegador</li>
+</ul>
+<p>2. <strong>Usar um servidor local</strong> (recomendado)</p>
+<pre>
+   # Python 3
+   python -m http.server 8000
+
+   # Node.js
+   npx serve
+</pre>
+<p>Depois acesse: <code>http://localhost:8000</code></p>
+<h2>✨ Recursos Adicionais</h2>
+<h3>Adicionar Novas Plataformas via Console</h3>
+<p>Abra o console do navegador (F12) e use:</p>
+<pre>
+PortalINEMA.addPlatform({
+    id: 13,
+    title: &quot;Nova Plataforma&quot;,
+    description: &quot;Descrição...&quot;,
+    icon: &quot;🎯&quot;,
+    tags: [&quot;Nova&quot;, &quot;Tag&quot;],
+    url: &quot;#&quot;
+});
+</pre>
+<h2>📄 Licença</h2>
+<p>Este projeto é de código aberto para uso educacional.</p>
+<h2>🤝 Contribuições</h2>
+<p>Sugestões e melhorias são bem-vindas!</p>
+<p>---</p>
+<p><strong>Portal ARCKHÉ AI</strong> - Desenvolvido com ❤️ para educação</p>
+<h2>Descoberta entre sistemas</h2>
+<p>Ver <a href="docs/DESCOBERTA-ECOSSISTEMA.md">docs/DESCOBERTA-ECOSSISTEMA.md</a>.</p>
+</div>
+<div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-club-portal">arckhe-club-portal</a></div>
+</body>
+</html>

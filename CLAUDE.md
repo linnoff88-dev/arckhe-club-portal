@@ -108,7 +108,7 @@ Busca: rpc `buscar_fichas(consulta, n)` (termos em OR, `ts_rank_cd`, peso maior 
 
 **Modelo**: Agnes (grátis, limite de taxa → 429) com fallback OpenRouter (secret `OPENROUTER_API_KEY` do Supabase). Falhas ficam em `messages` com `role='tool'` e `content` começando por `erro_llm:` — o radar conta. Em 2026-09-25 a key do OpenRouter estava com **limite total estourado (403)**: com o Agnes em 429, o chat devolvia `model_unavailable`.
 
-Widget: respostas do assistente renderizam `[rótulo](url)`, URLs soltas e `**negrito**` como nós DOM (`renderRich` em `widget.ts`, sem `innerHTML`).
+Widget: respostas do assistente renderizam `[rótulo](https://linnoff88-dev.github.io/arckhe-club-portal/)`, URLs soltas e `**negrito**` como nós DOM (`renderRich` em `widget.ts`, sem `innerHTML`).
 
 **Edge Function não sai no deploy do Vercel** — depois de editar `supabase/functions/`, rode `npx supabase functions deploy chat`.
 
@@ -125,7 +125,7 @@ Entrar em **ordem alfabética por title**. ID = `MAX(id) + 1`.
   description: 'Descrição breve, 1-2 frases.',
   icon: '📚',
   tags: ['Tag1', 'Tag2', 'IA'],
-  url: 'https://linnoff88-dev.github.io/arckhe-club-portal/repo/',
+  https://linnoff88-dev.github.io/arckhe-club-portal/: 'https://linnoff88-dev.github.io/arckhe-club-portal/repo/',
 },
 ```
 
@@ -134,7 +134,7 @@ Entrar em **ordem alfabética por title**. ID = `MAX(id) + 1`.
 Adicionar no **topo** (mais recente primeiro):
 
 ```ts
-{ date: '2026-MM-DD', title: 'NOME — Subtítulo', type: 'novo', url: 'https://linnoff88-dev.github.io/arckhe-club-portal/repo/' },
+{ date: '2026-MM-DD', title: 'NOME — Subtítulo', type: 'novo', https://linnoff88-dev.github.io/arckhe-club-portal/: 'https://linnoff88-dev.github.io/arckhe-club-portal/repo/' },
 ```
 
 `type` ∈ `'novo' | 'atualizado'`.
@@ -178,7 +178,7 @@ Quando o user manda só a URL do curso (`https://linnoff88-dev.github.io/arckhe-
 Fonte única: `src/data/videos.ts`. Vídeo novo publicado (explicavideos, shorts, reels) → **entra aqui no mesmo dia**:
 - Escopo: tudo o que o **Explicavideos** publicou desde o início (versão final v2), cada vídeo com link do MP4 por idioma. Nada reprovado pelo Nei.
 - 16:9 com player próprio → entrada em `videosExplicativos` (card com link pro player + `videos` com os MP4 por idioma; conferir os nomes reais no release, ex.: LOOP-R usa `-en-en.mp4`); vertical 9:16 → vídeo numa série de `seriesShorts` (toca na página; MP4 em GitHub Release).
-- Pôster em `public/videos/<id>.jpg`: `ffmpeg -ss 40 -i <url-do-mp4> -frames:v 1 -vf scale=960:-2 -q:v 4 <id>.jpg` (shorts: `-ss 1.5`, `scale=540:-2`). Conferir que o quadro não saiu preto.
+- Pôster em `public/videos/<id>.jpg`: `ffmpeg -ss 40 -i <https://linnoff88-dev.github.io/arckhe-club-portal/-do-mp4> -frames:v 1 -vf scale=960:-2 -q:v 4 <id>.jpg` (shorts: `-ss 1.5`, `scale=540:-2`). Conferir que o quadro não saiu preto.
 - Atualizar `VIDEOS_UPDATED` (vai pro sitemap). Lista das produções do Explicavideos: seção "Tudo o que o Explicavideos já produziu" do guia `https://linnoff88-dev.github.io/arckhe-club-portal/guia/`.
 - Só PT por enquanto (não há `/en/videos` nem `/es/videos`).
 
@@ -198,7 +198,7 @@ Listagem no portal: 12 mais recentes (excluindo `portal`) + 6 com mais estrelas.
 Guia de projeto = página landing+guia (padrão ARCKHÉ AI, skill `projetos-landing-guia`) de um **projeto** da comunidade. **Nunca entra em cursos** (`platformsData`/`updatesData`). Entra na seção **Projetos** e no quadro **"Últimas Atualizações de Projetos"**.
 
 **Onde fica no código:**
-- `src/components/Portal.tsx` → array `communityProjects` (seção "Projetos"). Renderizado em **ordem alfabética** (`sortedProjects` com `localeCompare`). Card do guia: `badge: 'Guia'`, `url` = a URL do guia.
+- `src/components/Portal.tsx` → array `communityProjects` (seção "Projetos"). Renderizado em **ordem alfabética** (`sortedProjects` com `localeCompare`). Card do guia: `badge: 'Guia'`, `https://linnoff88-dev.github.io/arckhe-club-portal/` = a URL do guia.
 - `src/data/courses.ts` → `projectUpdatesData` (tipo `Update`) alimenta o quadro "Últimas Atualizações de Projetos" no `Portal.tsx`. Adicionar no topo.
 
 **Hospedagem (GitHub Pages, org `linnoff88-dev`):** decidir por repo:

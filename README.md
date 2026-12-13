@@ -1,4 +1,6 @@
 # Portal ARCKHÉ AI
+[![ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-club-portal/)
+
 
 Portal centralizado de acesso a cursos e plataformas educacionais do ARCKHÉ AI.
 

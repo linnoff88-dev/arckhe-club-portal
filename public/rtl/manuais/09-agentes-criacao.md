@@ -88,7 +88,7 @@ Stage 5: Distribution (guardar + agendar + publicar)
 So rodam os agentes cujas plataformas estao em `platform_targets`.
 Selecao pode ser alterada pelo usuario na aprovacao do Stage 3.
 
-Ver documentacao detalhada em [agentes-distribuicao.md](agentes-distribuicao.md).
+Ver documentacao detalhada em [https://linnoff88-dev.github.io/arckhe-club-portal/public/rtl/](https://linnoff88-dev.github.io/arckhe-club-portal/public/rtl/).
 
 | Agente | Conteudo | Formatos |
 |---|---|---|
@@ -110,4 +110,4 @@ Cada agente pode pedir retrabalho via `rework_needed` e `video_format_request`.
 
 Passos 1-2 automaticos. Passo 3 so com aprovacao explicita (referenciar o Publish MD).
 
-Ver documentacao detalhada em [agentes-distribuicao.md](agentes-distribuicao.md).
+Ver documentacao detalhada em [https://linnoff88-dev.github.io/arckhe-club-portal/public/rtl/](https://linnoff88-dev.github.io/arckhe-club-portal/public/rtl/).

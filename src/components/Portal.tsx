@@ -1644,7 +1644,7 @@ export default function Portal({
             </a>
           </div>
 
-          <div style={{ textAlign: 'center', fontWeight: 700, letterSpacing: '.08em', textTransform: 'uppercase', fontSize: '.82rem', color: '#fbbf24', margin: '1.6rem 0 .9rem' }}>5 · Filmes &amp; Vídeos — crie conteúdo profissional</div>
+          <div style={{ textAlign: 'center', fontWeight: 700, letterSpacing: '.08em', textTransform: 'uppercase', fontSize: '.82rem', color: '#AA85B1', margin: '1.6rem 0 .9rem' }}>5 · Filmes &amp; Vídeos — crie conteúdo profissional</div>
           <div className="learning-path-cards">
             {[
               { href: 'https://linnoff88-dev.github.io/arckhe-club-portal/yt-pub-livesx/',    label: 'YT Pub LivesX', desc: 'Corte lives em clips com IA',        n: 1 },

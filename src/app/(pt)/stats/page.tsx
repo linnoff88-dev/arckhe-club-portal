@@ -91,7 +91,7 @@ export default async function StatsPage() {
   const sectionColor: Record<string, string> = {
     cursos: '#6366f1',
     trilha: '#22c55e',
-    github: '#f59e0b',
+    github: '#6C67BD',
     atualizacoes: '#3b82f6',
     comunidade: '#ec4899',
     header: '#8b5cf6',

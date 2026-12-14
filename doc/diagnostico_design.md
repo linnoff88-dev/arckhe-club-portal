@@ -257,7 +257,7 @@ Os itens do Telegram são **divs sem link**. Usuários que clicam não vão a lu
 <div className="telegram-btn">
 
 // DEVERIA SER — com link real
-<a href="https://t.me/inema_tds" className="telegram-btn" target="_blank">
+<a href="https://t.me/arckhe-tds" className="telegram-btn" target="_blank">
 ```
 
 ### Ação necessária

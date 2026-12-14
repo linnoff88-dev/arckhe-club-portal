@@ -28,7 +28,7 @@ com **um** teste pago pequeno e medido no mês 2. Detalhes na seção 7.
 | **pay.arckhe.pro / arckhe.vip** | Assinatura R$ 42/mês, R$ 327 ou R$ 300/ano (riscado R$ 67 / R$ 543) | Único produto pago. O portal é o topo desse funil |
 | **Comunidade (arckhe.pro, Telegram ARCKHÉ AI.VIP, t.me/apoioinema)** | Curadoria diária do Nei no tópico 306 | Matéria-prima do "briefing diário" já existe, com custo zero |
 | **Fábrica de conteúdo** | inemaccbot (fila durável, fluxos com portão humano), inemapromover (1 assunto → 11 reels por público → 11 canais YouTube lives21–31), content2video, musicavideo, inemavox (TTS), HeyGen (avatar), Codex image_gen (banners), Agnes (vídeo a US$ 0) | Cada formato viral abaixo mapeia num pipeline que já roda. Vantagem que os concorrentes não têm |
-| **Público** | Primário: 40+ leigo (formato-curso-v5). Secundário: 11 personas do inemapromover | Filtro pra escolher canal: WhatsApp, YouTube, e-mail, Facebook, não Threads/X |
+| **Público** | Primário: 40+ leigo (formato-curso-v5). Secundário: 11 personas do ARCKHÉ AI Promover | Filtro pra escolher canal: WhatsApp, YouTube, e-mail, Facebook, não Threads/X |
 
 Baseline de audiência: **não há número confiável além do contador do Supabase.** Medir na semana 1
 antes de qualquer meta.
@@ -54,7 +54,7 @@ pela fábrica atual:
    evento, publica o artigo editorial (o que muda, tese, como aplicar, gravação, oferta).
 2. **Notícias / Briefing de IA** — um "IA em 3 minutos" diário ou 3× por semana, escrito para leigo
    40+, com a mesma curadoria que o Nei já faz no tópico 306. Cada edição vira: página no portal
-   (Discover), e-mail (beehiiv), post no Canal do WhatsApp, reel narrado (inemapromover) e áudio
+   (Discover), e-mail (beehiiv), post no Canal do WhatsApp, reel narrado (ARCKHÉ AI Promover) e áudio
    (inemavox). **Um insumo, seis saídas, sem trabalho novo de curadoria.**
 3. **Educação** — as trilhas e cursos gratuitos que já existem, mais dois imãs: **quiz "Que
    nível de IA você está?"** com resultado compartilhável e **certificado com nome** ao terminar
@@ -120,7 +120,7 @@ Estrutura editorial de cada área, herdada do eventos.arckhe.pro:
 | 4 | **Cobertura quente (<1 h) de lançamentos de IA** mirando o Discover | Único canal Google que cresce | agi-newprof / content2video geram análise + vídeo | Médio |
 | 5 | **Quiz "Que nível de IA você está?"** com card de resultado pra compartilhar no WhatsApp | 2× conversão, 5× pageviews | Página no portal + imagem gerada (Codex/flux) | Baixo |
 | 6 | **Certificado com nome grande** ao concluir trilha | +300% compartilhamento no case | Supabase (já tem login) + PDF/PNG | Baixo |
-| 7 | **Reels por público** de cada edição (11 canais YouTube) | Já existe, só falta ligar ao briefing | inemapromover | Zero novo |
+| 7 | **Reels por público** de cada edição (11 canais YouTube) | Já existe, só falta ligar ao briefing | ARCKHÉ AI Promover | Zero novo |
 | 8 | **SEO programático híbrido**: uma página por ferramenta de IA e por tema, cada uma com FAQ própria escrita, não clonada | Cauda longa contínua | Skill de geração + revisão humana | Médio |
 | 9 | **PWA + push web** no portal | Retenção sem depender de algoritmo | Next PWA | Médio |
 | 10 | **Evento online gratuito trimestral** (desafio de 5 dias ou summit) com inscrição via newsletter | Ímã de lista + venda de VIP no fim | Já se faz imersões; só formalizar o funil | Médio |
@@ -136,7 +136,7 @@ Valores abaixo são **estimativas externas**, não dados ARCKHÉ AI.
 
 | Nível | Verba/mês | Onde | Objetivo | Expectativa (a validar) |
 |---|---|---|---|---|
-| **Piloto** | R$ 500 | Meta Ads, objetivo Leads, 40+ BR, criativo = reel do inemapromover | Descobrir o CPL real do nicho | Com CPL de US$ 15 a 30 (Meta BR barato): 90 a 180 assinantes/mês |
+| **Piloto** | R$ 500 | Meta Ads, objetivo Leads, 40+ BR, criativo = reel do ARCKHÉ AI Promover | Descobrir o CPL real do nicho | Com CPL de US$ 15 a 30 (Meta BR barato): 90 a 180 assinantes/mês |
 | **Crescimento** | R$ 2.000 | Meta 70% + YouTube 30% (canais lives) | Escalar o criativo vencedor do piloto | 400 a 700 assinantes/mês |
 | **Aceleração** | R$ 5.000 | Meta + YouTube + patrocínio de 1 newsletter BR do nicho | Encher o evento trimestral | 1.000+ assinantes/mês |
 
@@ -159,7 +159,7 @@ listagem paga de ferramentas no diretório programático, afiliados de ferrament
 - Rota `/hoje` (briefing) e `/eventos` no portal, no visual do eventos.arckhe.pro.
 - Quiz de nível de IA com card compartilhável.
 - Referral do beehiiv ligado com as duas recompensas.
-- Ligar o briefing ao inemapromover: cada edição gera reels pros 11 canais.
+- Ligar o briefing ao ARCKHÉ AI Promover: cada edição gera reels pros 11 canais.
 
 **Mês 2 — teste pago + certificado**
 - Piloto Meta Ads R$ 500 com 3 criativos em vídeo. Meta: CPL medido.
